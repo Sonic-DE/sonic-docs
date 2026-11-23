@@ -11,7 +11,7 @@ checked_against: "sonic-network-manager b75aeba0e (applet/main.qml, Toolbar.qml,
 
 SonicDE uses the NetworkManager service for your network connections. You connect to networks with the **Networks** widget in the system tray, and set connections up in the **Wi-Fi & Networking** module, under **Wi-Fi & Internet** in System Settings.
 
-If something doesn't work, see [Network troubleshooting](../applications/network-troubleshooting.md).
+If something doesn't work, see [Network troubleshooting](../applications/network-troubleshooting.md). On FreeBSD and GhostBSD, SonicDE's own network service takes NetworkManager's place; see [Networking on FreeBSD](../administration/freebsd-networking.md).
 
 ## The Networks widget
 

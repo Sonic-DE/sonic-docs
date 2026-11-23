@@ -52,6 +52,27 @@ Useful options:
 | `--clean-first` | Clean before building |
 | `--install` | Install to the system after the full build succeeds |
 
+## FreeBSD and GhostBSD
+
+The builder builds Sonic-DE on FreeBSD and FreeBSD-based systems such as GhostBSD; it has been
+built on GhostBSD 26.3 (FreeBSD 15.1) with Qt 6.11. It works out what it's running on, so the
+commands are the same as on Linux, with these differences:
+
+- Packages are built for `/usr/local`, as FreeBSD's own packages are.
+- Install the build tools with `pkg install py312-pyyaml cmake-core ninja llvm21`. The builder
+  uses Ninja, and finds libclang in `/usr/local/llvm21`.
+- `./install-deps` prints the FreeBSD package names to install.
+- Packages that need Linux-only parts are left out: Thunderbolt, Bluetooth and ModemManager
+  support (sonic-thunderbolt, sonic-frameworks-bluetooth, sonic-bluetooth-runtime and
+  sonic-frameworks-modemmanager). The network applet and the mobile interface build without
+  mobile broadband.
+- Sonic-DE's Frameworks install the same library names as FreeBSD's `kf6-*` packages, so don't
+  have those installed alongside.
+
+After installing, turn on the network and firewall services; see
+[Networking on FreeBSD](../user/administration/freebsd-networking.md) and
+[Firewall](../user/settings/firewall.md#freebsd).
+
 ## Leaving Night Light out of SonicWin
 
 SonicWin (`sonic-win`) builds Night Light, with its `org.kde.KWin.NightLight` D-Bus

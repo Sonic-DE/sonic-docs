@@ -72,6 +72,8 @@ sysrc sddm_enable="NO"
 sysrc soniclogin_enable="YES"
 ```
 
+GhostBSD starts LightDM instead of SDDM, so there it's `sysrc lightdm_enable="NO"`.
+
 Your distribution may install the service in a different place; its package documentation has the details.
 
 The first time it starts, the login manager sets itself up: it creates its own `soniclogin` system account, whose home folder is `/var/lib/soniclogin`, and the folders it needs. If you used Plasma Login Manager before, its settings in `/etc/plasmalogin.conf` and `/etc/plasmalogin.conf.d` are copied over, as long as Sonic Login Manager has no settings of its own yet.

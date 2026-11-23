@@ -34,7 +34,7 @@ The first time you start the mobile session, a setup wizard walks you through th
 - **Time and Date:** your time zone and **24-Hour Format**.
 - **System Navigation:** for now there's nothing to choose here. You move around with the buttons on the navigation panel, because gestures don't work yet.
 - **Network:** connect to a Wi-Fi network.
-- **Cellular:** if your device has a modem, turn **Mobile Data** on and set up an APN with **Add APN**. Your carrier can tell you what to enter.
+- **Cellular:** if your device has a modem, turn **Mobile Data** on and set up an APN with **Add APN**. Your carrier can tell you what to enter. FreeBSD has no modem support, so this step isn't there.
 
 ## Home screen
 

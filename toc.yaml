@@ -57,6 +57,7 @@ sections:
       user/administration/session-environment-variables: Session environment variables
       user/administration/startup: Desktop startup sequence
       user/administration/login-manager: Login manager administration
+      user/administration/freebsd-networking: Networking on FreeBSD
       user/administration/caches: Caches
       user/administration/logs: Logs
       user/tutorials/compose-key: Using the Compose key
