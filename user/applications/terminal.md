@@ -10,7 +10,7 @@ checked_against: "sonic-terminal 342e7db0a (konsoleui.rc, sessionui.rc, main.cpp
 
 # Terminal
 
-Terminal is SonicDE's terminal emulator, often referred to as a terminal or a shell. It emulates a command line interface in a text only window. Its command is `konsole`, and you'll also see that name in its settings files and in its D-Bus names. The application launcher lists it as **Konsole** (Terminal), and its window and menus use the name Konsole too, for example in **Settings > Configure Konsole…**.
+Terminal is SonicDE's terminal emulator, often referred to as a terminal or a shell. It emulates a command line interface in a text only window. Its command is `konsole`, and you'll also see that name in its settings files and in its D-Bus names. The application launcher, its window and its menus call it **Terminal**, for example in **Settings > Configure Terminal…**.
 
 Terminal typically runs a command shell, an application that executes commands that you type. The shell it runs depends on your account settings. Consult your operating system documentation to find out what the shell is, how to configure it and how to use it.
 
@@ -69,7 +69,7 @@ On the **General Settings** tab, besides the profile name, icon, **Command:** an
 - **Enter same container as current session:** when you open a new tab or split from a session inside a Toolbox or Distrobox container, the new one enters the same container.
 - **Always start in container:** starts every session of this profile inside the container you pick. If containers can't be used, a message above the list says why.
 - **Environment:** with **Edit...** sets environment variables for sessions of this profile.
-- **Initial terminal size:** sets the number of columns and rows of a new window. These only take effect when **Remember window size** is turned off in **Settings > Configure Konsole… > General**.
+- **Initial terminal size:** sets the number of columns and rows of a new window. These only take effect when **Remember window size** is turned off in **Settings > Configure Terminal… > General**.
 - **Terminal bell mode:** chooses what happens when a program rings the bell: **System Bell**, **System Notifications**, **Visual Bell** or **Ignore Bell Events**.
 
 The **Semantic Integration** tab is described in [Semantic shell integration](#semantic-shell-integration).
@@ -373,7 +373,7 @@ This lists the installed plugins, which include **Quick Commands** and **SSH Man
 
 - **Configure Toolbars…:** Opens the [toolbar configuration window](../dialogs/shortcuts-and-toolbars.md#configure-toolbars).
 - **Configure Notifications…:** Opens the [notifications editor](../dialogs/application-menus.md#configure-notifications).
-- **Configure Konsole…:** Opens the settings dialog, which has these pages:
+- **Configure Terminal…:** Opens the settings dialog, which has these pages:
   - **General:** Remembering the window size, running all windows in a single process, re-using an existing process, enabling menu accelerators, showing the window title on the titlebar, removing the window titlebar and frame, focusing terminals when the mouse pointer moves over them, enabling the security sensitive parts of the D-Bus API, forcing new tabs, and showing progress in the taskbar. It also configures search: case sensitivity, regular expressions, highlighting all matches, searching backwards and not wrapping. You can also enable all “Don't Ask Again” messages again here.
   - **Profiles:** Creating and handling [profiles](#profiles).
   - **Tab Bar / Splitters:**
