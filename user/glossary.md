@@ -26,12 +26,6 @@ A launch menu in which applications are sorted into functional groups. Right-cli
 
 More information: [Application Launcher](desktop/kickoff.md)
 
-## Baloo
-
-A file indexing and search service that [Ecco](#ecco) uses to get information about files and allow searches. In a terminal, `balooctl6 status` shows whether an index exists, and `balooctl6 check` and `balooctl6 disable` are helpful too.
-
-More information: [File indexing and tags](applications/file-indexing.md)
-
 ## Containment
 
 A top-level grouping of widgets. Each containment manages the layout and configuration data of its widgets independently of other containments. This lets you group widgets according to how you work.
@@ -47,6 +41,12 @@ More information: [D-Bus on freedesktop.org](https://www.freedesktop.org/wiki/So
 SonicDE's default file manager. It has a side panel, Places, but you mainly navigate with the breadcrumb trail above the main window. It has advanced features such as split views and tabs. You can mount and unmount USB devices in the side panel.
 
 More information: [Ecco file manager](applications/ecco.md)
+
+## File search
+
+How SonicDE finds files by name or content. It searches the folders themselves when you ask, without a file indexer running in the background.
+
+More information: [Finding files and keeping tags safe](applications/file-search.md)
 
 ## Get Hot New Stuff
 

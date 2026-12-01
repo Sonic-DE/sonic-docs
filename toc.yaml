@@ -98,7 +98,7 @@ sections:
       user/applications/info-center-overview: Info Center overview
       user/applications/system-monitor: System Monitor
       user/applications/bluetooth-overview: Bluetooth overview
-      user/applications/file-indexing: File indexing and tags
+      user/applications/file-search: Finding files and keeping tags safe
       user/applications/browser-integration: Browser integration
       user/applications/network-troubleshooting: Network troubleshooting
       user/applications/sonicwin: SonicWin window manager
@@ -166,7 +166,6 @@ sections:
       user/settings/drawing-tablet: Drawing Tablet
       user/applications/tablet-finder: Registering a drawing tablet
       user/settings/file-associations: File Associations
-      user/settings/file-search: File Search
       user/settings/font-management: Font Management
       user/settings/fonts: Fonts
       user/settings/game-controller: Game Controller

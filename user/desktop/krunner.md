@@ -100,7 +100,7 @@ KRunner can open files and folders on your computer, and browse remote machines 
 | `fish:you@server.com` | Opens `fish:/you@server.com/` through the fish protocol, file transfer over SSH |
 | `smb:myWindowsBox` | Opens `smb:/myWindowsBox` through Samba |
 
-If you don't know the path to a file, type its name. If it's a recently opened file, KRunner lists it. If you've turned on [File Search](../settings/file-search.md), it can also find the file by its indexed contents. Found files offer **Open Containing Folder**, which opens the folder the file is in. KRunner opens folders you've bookmarked in Ecco's Places panel if you type their name; the keyword `places` lists all of them. It can also reach devices on your system, whether mounted or not, and offers options specific to each device.
+If you don't know the path to a file, type its name. If it's a recently opened file, KRunner lists it, and once you pause typing for a second it also finds files and folders in your home folder by name (see [Finding files and keeping tags safe](../applications/file-search.md)). Found files offer **Open Containing Folder**, which opens the folder the file is in. KRunner opens folders you've bookmarked in Ecco's Places panel if you type their name; the keyword `places` lists all of them. It can also reach devices on your system, whether mounted or not, and offers options specific to each device.
 
 | Input | Output |
 | --- | --- |

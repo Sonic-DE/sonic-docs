@@ -5,7 +5,7 @@ source_url: https://invent.kde.org/system/dolphin/-/blob/master/doc/index.docboo
 source_authors: [Peter Penz, Orville Bennett, Michael Austin, David Edmundson, Alan Blanchflower, Frank Reininghaus]
 license: GFDL 1.2 or later
 license_url: https://www.gnu.org/licenses/old-licenses/fdl-1.2.html
-checked_against: "sonic-ecco e905af7d5 (dolphinui.rc, dolphinmainwindow.cpp, dolphinviewactionhandler.cpp, settings/, search/, kitemviews/), sonic-frameworks-io (renamefiledialog.cpp, knewfilemenu.cpp); read from code, not clicked through"
+checked_against: "sonic-ecco e905af7d5 (dolphinui.rc, dolphinmainwindow.cpp, dolphinviewactionhandler.cpp, settings/, search/, kitemviews/), sonic-frameworks-io (renamefiledialog.cpp, knewfilemenu.cpp, kfileplacesmodel.cpp), sonic-frameworks-io-extras (filenamesearch/); read from code, not clicked through"
 ---
 
 # Ecco file manager
@@ -26,7 +26,7 @@ The elements of the default user interface are:
 
 - **The location bar**, which always displays the path to the current folder. See [Location bar](#location-bar).
 - **The view**, which shows all files and folders in the current folder. See [The view](#the-view).
-- **The Places panel**, which provides quick access to bookmarked locations and disks or other media. If file indexing is enabled in System Settings' File Search module, the panel also offers recent items and searches for documents, images, audio files and videos.
+- **The Places panel**, which provides quick access to bookmarked locations, recent files and locations, and disks or other media.
 - **The status bar**, which displays the name, size and type of the file under the mouse, or the number and size of the selected files. At the right is a zoom slider that adjusts the size of the icons in the view.
 - **The menu bar**, hidden by default, which provides access to all commands and configuration options. See the [command reference](#command-reference). Toggle it with **Show Menubar** (Ctrl+M). While it's hidden, its actions are available from the menu button on the toolbar.
 - **The Information, Folders and Terminal panels**, hidden by default. See [Panels](#panels).
@@ -150,7 +150,7 @@ Ecco allows a number of panels to be placed next to the view. Enable them in **V
 
 ### Places
 
-The Places panel (F9) is at the left of the window by default. It shows any locations you have bookmarked and any disk or media attached to the computer, and with file indexing it also shows recently accessed items and lets you search for certain types of files. The order of these entries can be changed by dragging them.
+The Places panel (F9) is at the left of the window by default. It shows any locations you have bookmarked, your recent files and recent locations, and any disk or media attached to the computer. The order of these entries can be changed by dragging them, and Ecco remembers it.
 
 The easiest way to add a folder is to drag it to the panel. You can also click inside the panel with the right mouse button and choose **Add Entry…**. A dialog opens where label, location and icon can be edited and the entry can be limited to Ecco.
 
@@ -186,20 +186,20 @@ Enable the filter bar by pressing Ctrl+I or `/`, or via **Edit > Filter…**, th
 
 ### Finding files and searching in files
 
-Press Ctrl+F or use **Edit > Search…** to open the search bar, set up to search within the current folder and any subfolders. Start typing and the search starts immediately.
+Press Ctrl+F or use **Edit > Search…** to open the search bar, set up to search within the current folder and any subfolders. Start typing and the search starts immediately. Ecco searches the folders themselves, so there's no index to set up or wait for.
 
-![Searching files and for content in files](images/ecco/baloo-search.png)
-
-The search is case insensitive and doesn't require surrounding wildcards (`*foo*` and `foo` are equivalent), but you can use wildcards inside the search term: `*` matches zero or more characters, and `?` matches one single character.
+The search is case insensitive and finds the text anywhere in a name: `report` finds `Annual report.odt`. The text is read as a regular expression, so a few characters have a special meaning: `.` matches any character, and `*` and `?` repeat the character before them.
 
 The search bar's options choose:
 
-- **Search in:** **Here** limits the search to the current folder and its subfolders. **Everywhere** searches all indexed locations with file indexing, and all directories from the root up with simple search.
-- **Search using:** **File Indexing** or **Simple search**. File indexing is set up in System Settings' File Search module.
-- Whether to search file names, file contents, or both.
-- With file indexing, filters for **File Type**, **Modified since**, **Rating** and **Tags**. You can also search for a tag by typing `tag:foo`.
+- **Here** limits the search to the current folder and its subfolders. **Everywhere** searches all folders from the root up.
+- **Filter** chooses whether to search **File names** or **File contents**, and offers [KFind](https://apps.kde.org/kfind/) for more advanced searches.
 
-![Searching with more options](images/ecco/baloo-search-more-options.png)
+Searches are faster with a few optional programs, which your distribution may already include:
+
+- `fd` speeds up searching file names.
+- `ripgrep`, or `ripgrep-all` (which also looks inside documents such as PDFs), speeds up searching file contents.
+- A `locate` database that's kept up to date, such as `plocate`'s, lets **Everywhere** answer almost at once when you search for plain words.
 
 Use the save button to save a search to the Places panel so you can quickly access it again.
 

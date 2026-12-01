@@ -5,7 +5,7 @@ source_url: https://userbase.kde.org/Dolphin
 source_authors: [KDE UserBase contributors]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "sonic-ecco 06ee9f8c2, sonic-frameworks-io e3f55ceb, sonic-frameworks-file-search (tools/balooctl/main.cpp), sonic-workspace (kcms/notifications/ui/main.qml); read from code, not clicked through"
+checked_against: "sonic-ecco 06ee9f8c2, sonic-frameworks-io e3f55ceb, sonic-frameworks-io-extras (filenamesearch/kio_filenamesearch.cpp), sonic-workspace (kcms/notifications/ui/main.qml); read from code, not clicked through"
 ---
 
 # Ecco overview and troubleshooting
@@ -22,7 +22,7 @@ The [guided tour](ecco-guide.md) explains how to use it, and the [Ecco file mana
 - A breadcrumb location bar
 - Optional panels for convenient navigation and information
 - Remote and special file systems through [network and file protocols](../protocols/index.md)
-- Tag files and folders, and find files by content, using [file search](../settings/file-search.md)
+- Tag and rate files and folders, and find files by name or content, without a file indexer (see [Finding files and keeping tags safe](file-search.md))
 - Split view, to see and use two folders at the same time
 - View settings that can be remembered independently for each folder
 - Tabs
@@ -47,11 +47,11 @@ The [guided tour](ecco-guide.md) explains how to use it, and the [Ecco file mana
 
 **Problem:** Searching in Ecco doesn't find files you know are on your computer.
 
-**Solution:** Update the file index. Ecco uses the file indexer to search for files, and it needs an up-to-date index to work. In a [terminal](terminal.md), type:
+**Solution:** Ecco searches the folders themselves, so there's no index to update. Check these instead:
 
-```sh
-balooctl6 check
-```
+- **Here** only searches the current folder and its subfolders. Use **Everywhere** to search from the root up.
+- Hidden files and folders, whose names start with a period (`.`), are left out of the search.
+- For plain words, **Everywhere** answers from your distribution's `locate` database when it was updated in the last two days. That database is usually refreshed once a day, so a file created since then may be missing. Search its folder with **Here**, or update the database (for `plocate`, run `sudo updatedb`).
 
 **Problem:** There is no file transfer dialog.
 

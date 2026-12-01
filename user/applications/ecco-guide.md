@@ -5,7 +5,7 @@ source_url: https://userbase.kde.org/Dolphin/File_Management
 source_authors: [KDE UserBase contributors]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "sonic-ecco 06ee9f8c2 (dolphinmainwindow.cpp, views/dolphinviewactionhandler.cpp, settings/viewmodes/, panels/information/), sonic-frameworks-io e3f55ceb (kfileplacesmodel.cpp, kfileplaceeditdialog.cpp, kfilebookmarkhandler.cpp, kfilewidget.cpp, kpropertiesdialogbuiltin_p.cpp), sonic-frameworks-file-search (kioworkers/timeline); read from code, not clicked through"
+checked_against: "sonic-ecco 06ee9f8c2 (dolphinmainwindow.cpp, views/dolphinviewactionhandler.cpp, settings/viewmodes/, panels/information/), sonic-frameworks-io e3f55ceb (kfileplacesmodel.cpp, kfileplaceeditdialog.cpp, kfilebookmarkhandler.cpp, kfilewidget.cpp, kpropertiesdialogbuiltin_p.cpp), sonic-frameworks-io-extras (recentlyused/); read from code, not clicked through"
 ---
 
 # Getting around Ecco
@@ -149,7 +149,7 @@ Places are the starting points of the breadcrumb location bar. Each address is s
 
 The Information panel (F11) shows a preview or icon of the selected file or folder, or of the one under the mouse pointer, along with details such as its modification date and size. Turn it on with **View > Show Panels > Information**.
 
-When file indexing is available, the panel also lets you rate a file, add a comment or tag it. You can then search by those tags.
+The panel also lets you rate a file, add a comment or tag it. These are stored with the file itself; see [Finding files and keeping tags safe](file-search.md) for how to keep them when you copy files.
 
 ![The Information panel](images/ecco-guide/information-panel.png)
 
@@ -243,6 +243,6 @@ The **Actions** submenu opens up more things you can do from Ecco. Some actions 
 
 ### Show your recent files at startup
 
-You can open a view of recently modified files with file indexing running. Go to `timeline:/today/` by pasting it into the location bar, or use it as the home location under **Show on startup** in Ecco's settings.
+You can open a view of your recently used files. Click **Recent Files** in the Places panel, or go to `recentlyused:/files` by pasting it into the location bar, or use it as the home location under **Show on startup** in Ecco's settings.
 
 ![Recent files in Ecco](images/ecco-guide/recent-files.jpg)

@@ -5,7 +5,7 @@ source_url: https://userbase.kde.org/Plasma/Tips
 source_authors: [Chris Holland (Zren), KDE UserBase contributors]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "sonic-win (src/kwin.kcfg, src/useractions.cpp, src/screenedge.cpp), sonic-workspace (containmentactions/), sonic-launcher-menu-edit (basictab.cpp), sonic-frameworks-file-search (tools/balooctl/main.cpp), and each linked settings page; tips for applications SonicDE doesn't ship were left out; read from code, not clicked through"
+checked_against: "sonic-win (src/kwin.kcfg, src/useractions.cpp, src/screenedge.cpp), sonic-workspace (containmentactions/), sonic-launcher-menu-edit (basictab.cpp), and each linked settings page; tips for applications SonicDE doesn't ship were left out; read from code, not clicked through"
 ---
 
 # Desktop tips
@@ -167,12 +167,6 @@ Use **View > Show Panels > Terminal**, or press F4.
 ### Paste into the Terminal panel
 
 Use **Settings > Configure Keyboard Shortcuts…**. For **Paste**, set the alternative shortcut, Shift+Insert by default, to none.
-
-### Turn off file indexing
-
-You may want to do this if the `baloo_file` process slows your system down, or if `~/.local/share/baloo/index` uses too much space. Run `balooctl6 indexSize` to see how the database's space is used.
-
-To turn it off, clear **Enable File Search** in the [File Search](../settings/file-search.md) module.
 
 ## Virtual machines
 

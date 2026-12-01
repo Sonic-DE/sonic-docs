@@ -81,7 +81,7 @@ The modules you see depend on what's installed and on your hardware.
 
 ### Workspace
 
-- **Search:** [File Search](file-search.md), [Search](search.md), [Web Search Keywords](web-shortcuts.md)
+- **Search:** [Search](search.md), [Web Search Keywords](web-shortcuts.md)
 - [General Behavior](general-behavior.md), [Trash](trash.md)
 
 ### Security & Privacy
