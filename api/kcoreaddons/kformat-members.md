@@ -18,5 +18,6 @@ This is the complete list of members for [KFormat](kformat.md), including inheri
 - [formatRelativeDateTime(const QDateTime &, QLocale::FormatType) const : QString](kformat.md#formatRelativeDateTime)
 - [formatSpelloutDuration(quint64) const : QString](kformat.md#formatSpelloutDuration)
 - [formatTime(const QDateTime &, QLocale::FormatType, KFormat::TimeFormatOptions) const : QString](kformat.md#formatTime)
-- [formatValue(double, KFormat::Unit, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString](kformat.md#formatValue)
-- [formatValue(double, const QString &, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString](kformat.md#formatValue-1)
+- [formatValue(double, KFormat::Unit, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString](kformat.md#formatValue-1)
+- [formatValue(double, const QString &, int, KFormat::UnitPrefix) const : QString](kformat.md#formatValue)
+- [formatValue(double, const QString &, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString](kformat.md#formatValue-2)

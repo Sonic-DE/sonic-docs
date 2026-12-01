@@ -63,7 +63,7 @@ Remember to use [QUrl::fromLocalFile](https://doc.qt.io/qt-6/qurl.html#fromLocal
 
 Sets the email address(es) that will be used in the Bcc field for the email
 
-`bcc` recipients; each entry can use the format "someone@example.com" or "John Doe \<someone@example.com\>"
+`bcc` recipients; each entry should use the format "someone@example.com"
 
 ### void KEMailClientLauncherJob::setBody(const QString &*body*) {#setBody}
 
@@ -75,7 +75,7 @@ Sets the body for the email
 
 Sets the email address(es) that will be used in the CC field for the email
 
-`cc` recipients; each entry can use the format "someone@example.com" or "John Doe \<someone@example.com\>"
+`cc` recipients; each entry should use the format "someone@example.com" or
 
 ### void KEMailClientLauncherJob::setStartupId(const QByteArray &*startupId*) {#setStartupId}
 
@@ -95,7 +95,7 @@ Sets the subject for the email
 
 Sets the email address(es) that will be used in the To field for the email
 
-`to` recipients; each entry can use the format "someone@example.com" or "John Doe \<someone@example.com\>"
+`to` recipients; each should use the format "someone@example.com"
 
 ### \[override virtual\] void KEMailClientLauncherJob::start() {#start}
 

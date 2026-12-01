@@ -5,34 +5,34 @@
     "sections": [
         {
             "description": "Extensions to Qt Quick Controls.",
-            "page": "kquickcontrolsaddons/org-kde-kquickcontrols-addons-qmlmodule",
+            "page": "kquickcontrolsaddons/org-kde-kquickcontrolsaddons-qmlmodule",
             "pages": [
                 [
-                    "kquickcontrolsaddons/org-kde-kquickcontrols-addons-qmlmodule",
+                    "kquickcontrolsaddons/org-kde-kquickcontrolsaddons-qmlmodule",
                     "KQuickControlsAddons QML Types"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-clipboard",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-clipboard",
                     "Clipboard"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativemouseevent",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-kdeclarativemouseevent",
                     "KDeclarativeMouseEvent"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativewheelevent",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-kdeclarativewheelevent",
                     "KDeclarativeWheelEvent"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-mouseeventlistener",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-mouseeventlistener",
                     "MouseEventListener"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-qimageitem",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-qimageitem",
                     "QImageItem"
                 ],
                 [
-                    "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-qpixmapitem",
+                    "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-qpixmapitem",
                     "QPixMapItem"
                 ]
             ],

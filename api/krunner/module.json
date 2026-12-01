@@ -169,6 +169,60 @@
             ],
             "members": [
                 [
+                    "IpcRunnerService",
+                    "IpcRunnerService(const QString &, QObject *)",
+                    "IpcRunnerService"
+                ],
+                [
+                    "actions",
+                    "actions() : KRunner::Actions",
+                    "actions"
+                ],
+                [
+                    "listen",
+                    "listen() : bool",
+                    "listen"
+                ],
+                [
+                    "match",
+                    "match(const QString &) : QList<KRunner::IpcRunnerService::Match>",
+                    "match"
+                ],
+                [
+                    "run",
+                    "run(const QString &, const QString &, const QString &)",
+                    "run"
+                ],
+                [
+                    "teardown",
+                    "teardown()",
+                    "teardown"
+                ]
+            ],
+            "name": "KRunner::IpcRunnerService",
+            "page": "krunner/krunner-ipcrunnerservice",
+            "qtBases": [
+                [
+                    "QObject",
+                    "https://doc.qt.io/qt-6/qobject-members.html"
+                ]
+            ]
+        },
+        {
+            "bases": [
+            ],
+            "members": [
+            ],
+            "name": "KRunner::IpcRunnerService::Match",
+            "page": "krunner/krunner-ipcrunnerservice-match",
+            "qtBases": [
+            ]
+        },
+        {
+            "bases": [
+            ],
+            "members": [
+                [
                     "QueryMatch",
                     "QueryMatch(KRunner::AbstractRunner *)",
                     "QueryMatch"
@@ -715,6 +769,14 @@
                 [
                     "krunner/krunner-action",
                     "KRunner::Action"
+                ],
+                [
+                    "krunner/krunner-ipcrunnerservice",
+                    "KRunner::IpcRunnerService"
+                ],
+                [
+                    "krunner/krunner-ipcrunnerservice-match",
+                    "KRunner::IpcRunnerService::Match"
                 ],
                 [
                     "krunner/krunner-querymatch",

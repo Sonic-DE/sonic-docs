@@ -13,6 +13,7 @@ This is the complete list of members for [Sonic::Ipc::Client](sonic-ipc-client.m
 - [connection() const : Sonic::Ipc::Connection \*](sonic-ipc-client.md#connection)
 - [connectionFailed(const QString &)](sonic-ipc-client.md#connectionFailed)
 - [connectToServer(const QString &)](sonic-ipc-client.md#connectToServer)
+- [connectToService(const QString &, int)](sonic-ipc-client.md#connectToService)
 - [disconnectFromServer()](sonic-ipc-client.md#disconnectFromServer)
 - [request(const QString &, quint32, QByteArrayView, quint16, int, QString \*, qint64) : std::optional\<Sonic::Ipc::Frame\>](sonic-ipc-client.md#request)
 - [setReconnectInterval(int)](sonic-ipc-client.md#setReconnectInterval)

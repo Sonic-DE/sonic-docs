@@ -23,6 +23,7 @@ This is the complete list of members for [KIO::CopyJob](kio-copyjob.md), includi
 - [description(KJob \*, const QString &, const QPair\<QString, QString\> &, const QPair\<QString, QString\> &)](../kcoreaddons/kjob.md#description)
 - [destUrl() const : QUrl](kio-copyjob.md#destUrl)
 - [detailedErrorStrings(const QUrl \*, int) const : QStringList](kio-job.md#detailedErrorStrings)
+- [doKill() : bool](kio-copyjob.md#doKill)
 - [doKill() : bool](kio-job.md#doKill)
 - [doKill() : bool](../kcoreaddons/kjob.md#doKill)
 - [doResume() : bool](kio-copyjob.md#doResume)

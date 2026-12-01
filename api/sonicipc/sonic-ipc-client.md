@@ -18,6 +18,7 @@ Connects to a Server. [More...](#details)
 
 - [Client(quint16 protocolVersion, qint64 maxPayload = defaultMaxPayload, QObject \*parent = nullptr)](#Client)
 - [void connectToServer(const QString &nameOrPath)](#connectToServer)
+- [void connectToService(const QString &name, int startTimeoutMs = 5000)](#connectToService)
 - [Sonic::Ipc::Connection \*connection() const](#connection)
 - [void disconnectFromServer()](#disconnectFromServer)
 - [void setReconnectInterval(int msecs)](#setReconnectInterval)
@@ -45,6 +46,10 @@ Creates a client that speaks application protocol `protocolVersion` and rejects 
 ### void Client::connectToServer(const QString &*nameOrPath*) {#connectToServer}
 
 Connects to the server at `nameOrPath`, as [QLocalSocket::connectToServer](https://doc.qt.io/qt-6/qlocalsocket.html#connectToServer)() takes it; [connected](sonic-ipc-client.md#connected)() or [connectionFailed](sonic-ipc-client.md#connectionFailed)() follows.
+
+### void Client::connectToService(const QString &*name*, int *startTimeoutMs* = 5000) {#connectToService}
+
+Connects to the service `name` (see Service). When nobody listens, starts the service and keeps trying for up to `startTimeoutMs`; [connectionFailed](sonic-ipc-client.md#connectionFailed)() reports each failed attempt, [connected](sonic-ipc-client.md#connected)() the success.
 
 ### \[signal\] void Client::connected(Sonic::Ipc::Connection \**connection*) {#connected}
 

@@ -1427,6 +1427,11 @@
                     "operationMode"
                 ],
                 [
+                    "readStateConfig",
+                    "readStateConfig(KConfigGroup &)",
+                    "readStateConfig"
+                ],
+                [
                     "selectedFile",
                     "selectedFile() const : QString",
                     "selectedFile"

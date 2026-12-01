@@ -254,6 +254,11 @@
                     "Settings"
                 ],
                 [
+                    "restore",
+                    "restore()",
+                    "restore"
+                ],
+                [
                     "save",
                     "save()",
                     "save"
@@ -309,8 +314,13 @@
                 ],
                 [
                     "checkAndSuggest",
-                    "checkAndSuggest(const QString &, QStringList &) const : bool",
+                    "checkAndSuggest(QStringView, QStringList &) const : bool",
                     "checkAndSuggest"
+                ],
+                [
+                    "checkAndSuggest",
+                    "checkAndSuggest(const QString &, QStringList &) const : bool",
+                    "checkAndSuggest-1"
                 ],
                 [
                     "defaultClient",
@@ -324,13 +334,23 @@
                 ],
                 [
                     "isCorrect",
-                    "isCorrect(const QString &) const : bool",
+                    "isCorrect(QStringView) const : bool",
                     "isCorrect"
+                ],
+                [
+                    "isCorrect",
+                    "isCorrect(const QString &) const : bool",
+                    "isCorrect-1"
+                ],
+                [
+                    "isMisspelled",
+                    "isMisspelled(QStringView) const : bool",
+                    "isMisspelled"
                 ],
                 [
                     "isMisspelled",
                     "isMisspelled(const QString &) const : bool",
-                    "isMisspelled"
+                    "isMisspelled-1"
                 ],
                 [
                     "isValid",
@@ -384,8 +404,13 @@
                 ],
                 [
                     "suggest",
-                    "suggest(const QString &) const : QStringList",
+                    "suggest(QStringView) const : QStringList",
                     "suggest"
+                ],
+                [
+                    "suggest",
+                    "suggest(const QString &) const : QStringList",
+                    "suggest-1"
                 ],
                 [
                     "testAttribute",

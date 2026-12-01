@@ -23,7 +23,7 @@ The peer's group ID.
 
 ### qint64 PeerCredentials::pid {#pid-var}
 
-The peer's process ID; -1 where the platform doesn't report it (BSD).
+The peer's process ID; -1 where the platform doesn't report it (BSDs other than FreeBSD).
 
 ### qint64 PeerCredentials::uid {#uid-var}
 

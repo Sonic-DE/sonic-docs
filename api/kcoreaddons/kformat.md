@@ -27,7 +27,7 @@ Class for formatting numbers and datetimes. [More...](#details)
 
 - [KFormat(const QLocale &locale = QLocale())](#KFormat)
 - [QString formatByteSize(double size, int precision = 1, KFormat::BinaryUnitDialect dialect = KFormat::DefaultBinaryDialect, KFormat::BinarySizeUnits units = KFormat::DefaultBinaryUnits) const](#formatByteSize)
-- [QString formatDateTime(const QDateTime &dateTime, QLocale::FormatType format, KFormat::TimeFormatOptions options = KFormat::DoNotAddTimeZone) const](#formatDateTime) (since 6.31)
+- [QString formatDateTime(const QDateTime &dateTime, QLocale::FormatType format, KFormat::TimeFormatOptions options = KFormat::DoNotAddTimeZone) const](#formatDateTime) (since 6.32)
 - [QString formatDecimalDuration(quint64 msecs, int decimalPlaces = 2) const](#formatDecimalDuration)
 - [QString formatDistance(double distance, KFormat::DistanceFormatOptions = LocaleDistanceUnits) const](#formatDistance) (since 6.11)
 - [QString formatDuration(quint64 msecs, KFormat::DurationFormatOptions options = KFormat::DefaultDuration) const](#formatDuration)
@@ -35,8 +35,9 @@ Class for formatting numbers and datetimes. [More...](#details)
 - [QString formatRelativeDateTime(const QDateTime &dateTime, QLocale::FormatType format) const](#formatRelativeDateTime)
 - [QString formatSpelloutDuration(quint64 msecs) const](#formatSpelloutDuration)
 - [QString formatTime(const QDateTime &dateTime, QLocale::FormatType format, KFormat::TimeFormatOptions options = KFormat::DoNotAddTimeZone) const](#formatTime) (since 6.15)
-- [QString formatValue(double value, KFormat::Unit unit, int precision = 1, KFormat::UnitPrefix prefix = KFormat::UnitPrefix::AutoAdjust, KFormat::BinaryUnitDialect dialect = KFormat::DefaultBinaryDialect) const](#formatValue)
-- [QString formatValue(double value, const QString &unit, int precision, KFormat::UnitPrefix prefix, KFormat::BinaryUnitDialect dialect) const](#formatValue-1)
+- [QString formatValue(double value, const QString &unit, int precision = 1, KFormat::UnitPrefix prefix = KFormat::UnitPrefix::AutoAdjust) const](#formatValue)
+- [QString formatValue(double value, KFormat::Unit unit, int precision = 1, KFormat::UnitPrefix prefix = KFormat::UnitPrefix::AutoAdjust, KFormat::BinaryUnitDialect dialect = KFormat::DefaultBinaryDialect) const](#formatValue-1)
+- [QString formatValue(double value, const QString &unit, int precision, KFormat::UnitPrefix prefix, KFormat::BinaryUnitDialect dialect) const](#formatValue-2)
 
 ## Detailed Description {#details}
 
@@ -216,15 +217,19 @@ Returns converted size as a translated string including the units. E.g. "1.23 Ki
 
 *See also* [BinarySizeUnits](kformat.md#BinarySizeUnits-enum), [BinaryUnitDialect](kformat.md#BinaryUnitDialect-enum)
 
-### \[since 6.31\] QString KFormat::formatDateTime(const QDateTime &*dateTime*, QLocale::FormatType *format*, KFormat::TimeFormatOptions *options* = KFormat::DoNotAddTimeZone) const {#formatDateTime}
+### \[since 6.32\] QString KFormat::formatDateTime(const QDateTime &*dateTime*, QLocale::FormatType *format*, KFormat::TimeFormatOptions *options* = KFormat::DoNotAddTimeZone) const {#formatDateTime}
 
 Returns a datetime value formatted as string considering the timezone.
 
 This behaves like [QLocale::toString](https://doc.qt.io/qt-6/qlocale.html#toString)([QDateTime](https://doc.qt.io/qt-6/qdatetime.html), [QLocale::FormatType](https://doc.qt.io/qt-6/qlocale.html#FormatType-enum)) but can be made to add additional timezone information via `options`.
 
-`dateTime` the datetime to be formatted. `format` the format used for formatting the time value `options` controls how timezone information should be formatted
+`dateTime` the datetime to be formatted.
 
-This function was introduced in Qt 6.31.
+`format` the format used for formatting the time value
+
+`options` controls how timezone information should be formatted
+
+This function was introduced in Qt 6.32.
 
 ### QString KFormat::formatDecimalDuration(quint64 *msecs*, int *decimalPlaces* = 2) const {#formatDecimalDuration}
 
@@ -329,11 +334,41 @@ Returns a time value formatted as string considering the timezone.
 
 This behaves like [QLocale::toString](https://doc.qt.io/qt-6/qlocale.html#toString)([QTime](https://doc.qt.io/qt-6/qtime.html), [QLocale::FormatType](https://doc.qt.io/qt-6/qlocale.html#FormatType-enum)) but can be made to add additional timezone information via `options`.
 
-`dateTime` the time to be formatted, as a full [QDateTime](https://doc.qt.io/qt-6/qdatetime.html) object so timezone informations remain available. `format` the format used for formatting the time value `options` controls how timezone information should be formatted
+`dateTime` the time to be formatted, as a full [QDateTime](https://doc.qt.io/qt-6/qdatetime.html) object so timezone informations remain available.
+
+`format` the format used for formatting the time value
+
+`options` controls how timezone information should be formatted
 
 This function was introduced in Qt 6.15.
 
-### QString KFormat::formatValue(double *value*, KFormat::Unit *unit*, int *precision* = 1, KFormat::UnitPrefix *prefix* = KFormat::UnitPrefix::AutoAdjust, KFormat::BinaryUnitDialect *dialect* = KFormat::DefaultBinaryDialect) const {#formatValue}
+### QString KFormat::formatValue(double *value*, const QString &*unit*, int *precision* = 1, KFormat::UnitPrefix *prefix* = KFormat::UnitPrefix::AutoAdjust) const {#formatValue}
+
+Converts `value` to the appropriate string representation
+
+Example:
+
+```cpp
+QString bits, slow, fast;
+// sets bits to "1.0 kbit", slow to "1.0 kbit/s" and fast to "12.3 Mbit/s".
+bits = format.formatValue(1000, QStringLiteral("bit"), 1, KFormat::UnitPrefix::Kilo);
+slow = format.formatValue(1000, QStringLiteral("bit/s");
+fast = format.formatValue(12.3e6, QStringLiteral("bit/s");
+```
+
+`value` value to be formatted
+
+`precision` number of places after the decimal point to use. KDE uses 1 by default so when in doubt use 1.
+
+`unit` unit to use in result.
+
+`prefix` specific prefix to use in result. Use [UnitPrefix::AutoAdjust](kformat.md#UnitPrefix-enum) to automatically select an appropriate prefix.
+
+Returns converted size as a translated string including prefix and unit. E.g. "1.2 kbit", "2.4 kB", "12.3 Mbit/s"
+
+*See also* [UnitPrefix](kformat.md#UnitPrefix-enum)
+
+### QString KFormat::formatValue(double *value*, KFormat::Unit *unit*, int *precision* = 1, KFormat::UnitPrefix *prefix* = KFormat::UnitPrefix::AutoAdjust, KFormat::BinaryUnitDialect *dialect* = KFormat::DefaultBinaryDialect) const {#formatValue-1}
 
 Converts `value` to the appropriate string representation
 
@@ -358,7 +393,7 @@ Returns converted size as a translated string including prefix and unit. E.g. "1
 
 *See also* [Unit](kformat.md#Unit-enum), [UnitPrefix](kformat.md#UnitPrefix-enum), [BinaryUnitDialect](kformat.md#BinaryUnitDialect-enum)
 
-### QString KFormat::formatValue(double *value*, const QString &*unit*, int *precision*, KFormat::UnitPrefix *prefix*, KFormat::BinaryUnitDialect *dialect*) const {#formatValue-1}
+### QString KFormat::formatValue(double *value*, const QString &*unit*, int *precision*, KFormat::UnitPrefix *prefix*, KFormat::BinaryUnitDialect *dialect*) const {#formatValue-2}
 
 Converts `value` to the appropriate string representation.
 

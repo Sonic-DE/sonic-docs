@@ -21,6 +21,7 @@ description: "CopyJob is used to move, copy or symlink files and directories."
 ## Public Functions
 
 - [QUrl destUrl() const](#destUrl)
+- [bool doKill()](#doKill)
 - [bool doResume()](#doResume)
 - [bool doSuspend()](#doSuspend)
 - [KIO::CopyJob::CopyMode operationMode() const](#operationMode)
@@ -115,6 +116,10 @@ This signal is emitted for every directory being created.
 ### QUrl CopyJob::destUrl() const {#destUrl}
 
 Returns the destination URL.
+
+### \[override virtual\] bool CopyJob::doKill() {#doKill}
+
+Reimplements: [Job::doKill()](kio-job.md#doKill).
 
 ### \[override virtual\] bool CopyJob::doResume() {#doResume}
 

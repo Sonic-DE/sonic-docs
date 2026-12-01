@@ -15,6 +15,7 @@ This is the complete list of members for [Sonic::Ipc::Server](sonic-ipc-server.m
 - [errorString() const : QString](sonic-ipc-server.md#errorString)
 - [fullServerName() const : QString](sonic-ipc-server.md#fullServerName)
 - [listen(const QString &, Sonic::Ipc::Server::Access, quint16, qint64) : bool](sonic-ipc-server.md#listen)
+- [listenService(const QString &, Sonic::Ipc::Server::Access, quint16, qint64) : bool](sonic-ipc-server.md#listenService)
 - [newConnection(Sonic::Ipc::Connection \*)](sonic-ipc-server.md#newConnection)
 - [userSocketPath(const QString &) : QString](sonic-ipc-server.md#userSocketPath)
 

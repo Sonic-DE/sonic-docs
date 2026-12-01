@@ -7,7 +7,7 @@ description: "This item spies on mouse events from all child objects including c
 
 This item spies on mouse events from all child objects including child MouseAreas regardless of whether the child [MouseArea](https://doc.qt.io/qt-6/qml-qtquick-mousearea.html) propagates events. It does not accept the event. [More...](#details)
 
-- Import Statement: import org.kde.kquickcontrols.addons
+- Import Statement: import org.kde.kquickcontrolsaddons
 
 ## Detailed Description {#details}
 

@@ -71,7 +71,7 @@
                 ],
                 [
                     "copyFrom",
-                    "copyFrom(const KConfig &) const",
+                    "copyFrom(const KConfig &)",
                     "copyFrom"
                 ],
                 [

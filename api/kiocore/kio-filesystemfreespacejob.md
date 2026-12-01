@@ -25,13 +25,13 @@ A KIO job that retrieves the total and available size of a filesystem. [More...]
 
 ### \[since 6.0\] KIO::filesize\_t FileSystemFreeSpaceJob::availableSize() const {#availableSize}
 
-Get available amount of space
+Get available amount of space, or -1 where the job ends with an error and the filesystem could not be measured. A size of zero is an answer: the filesystem has no room left.
 
 This function was introduced in Qt 6.0.
 
 ### \[since 6.0\] KIO::filesize\_t FileSystemFreeSpaceJob::size() const {#size}
 
-Get total amount of space
+Get total amount of space, or -1 where the job ends with an error and the filesystem could not be measured.
 
 This function was introduced in Qt 6.0.
 

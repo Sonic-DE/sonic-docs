@@ -188,11 +188,9 @@ The returned item will the one for '/home/peter/Documents'.
 
 ### \[static\] QUrl KFilePlacesModel::convertedUrl(const QUrl &*url*) {#convertedUrl}
 
-Converts the URL, which contains "virtual" URLs for system-items like "timeline:/lastmonth" into a Query-URL "timeline:/2017-10" that will be handled by the corresponding KIO worker. Virtual URLs for bookmarks are used to be independent from internal format changes.
+Returns `url` as a URL a KIO worker can handle.
 
-`an` url
-
-Returns the converted URL, which can be handled by a KIO worker
+Upstream converts the file indexer's "virtual" place URLs, such as "timeline:/lastmonth", into query URLs. SonicDE has no file indexer and doesn't show those places, so it returns `url` unchanged.
 
 ### \[invokable\] KFilePlacesModel::DeviceAccessibility KFilePlacesModel::deviceAccessibility(const QModelIndex &*index*) const {#deviceAccessibility}
 

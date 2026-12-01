@@ -27,6 +27,7 @@ Interface to the Svg image set. [More...](#details)
 - [QString basePath() const](#basePath)
 - [bool currentImageSetHasImage(const QString &name) const](#currentImageSetHasImage)
 - [QString filePath(const QString &name) const](#filePath)
+- [bool hasColors() const](#hasColors) (since 6.32)
 - [QString imagePath(const QString &name) const](#imagePath)
 - [QString imageSetName() const](#imageSetName)
 - [QStringList selectors() const](#selectors)
@@ -112,6 +113,16 @@ The theme can also ship any generic file, such as configuration files.
 `name` the name of the file in the theme directory (without a leading slash)
 
 Returns the full path to the requested file for the current theme
+
+### \[since 6.32\] bool ImageSet::hasColors() const {#hasColors}
+
+This method checks whether this theme has a colors file.
+
+This is similar to checking [filePath](ksvg-imageset.md#filePath)("colors"), but the result is cached until the image set changes.
+
+Returns true if the theme ships its own colors
+
+This function was introduced in Qt 6.32.
 
 ### QString ImageSet::imagePath(const QString &*name*) const {#imagePath}
 

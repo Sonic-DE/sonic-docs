@@ -7,7 +7,7 @@ description: "Extensions to Qt Quick Controls."
 
 Extensions to Qt Quick Controls. [More...](#details)
 
-- Import Statement: import org.kde.kquickcontrols.addons
+- Import Statement: import org.kde.kquickcontrolsaddons
 
 ## Detailed Description {#details}
 

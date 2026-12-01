@@ -96,6 +96,10 @@
                     "ApplicationWindow"
                 ],
                 [
+                    "kirigami/qml-org-kde-kirigami-avatar",
+                    "Avatar"
+                ],
+                [
                     "kirigami/qml-org-kde-kirigami-badge",
                     "Badge"
                 ],
@@ -390,6 +394,10 @@
                 [
                     "kirigami/qml-org-kde-kirigami-wheelhandler",
                     "WheelHandler"
+                ],
+                [
+                    "kirigami/qml-pagepool",
+                    "PagePool"
                 ]
             ],
             "qml": true,

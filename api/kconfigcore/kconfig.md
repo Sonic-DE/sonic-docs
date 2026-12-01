@@ -27,7 +27,7 @@ The central class of the KDE configuration data system. [More...](#details)
 - [void addConfigSources(const QStringList &sources)](#addConfigSources)
 - [QStringList additionalConfigSources() const](#additionalConfigSources)
 - [void checkUpdate(const QString &id, const QString &updateFile)](#checkUpdate)
-- [void copyFrom(const KConfig &config) const](#copyFrom) (since 6.23)
+- [void copyFrom(const KConfig &config)](#copyFrom) (since 6.32)
 - [KConfig \*copyTo(const QString &file, KConfig \*config = nullptr) const](#copyTo)
 - [QMap\<QString, QString\> entryMap(const QString &aGroup = QString()) const](#entryMap)
 - [bool isConfigWritable(bool warnUser)](#isConfigWritable)
@@ -163,11 +163,11 @@ If the configuration file does not contain the update `id` as contained in `upda
 
 If you install config update files with critical fixes you may wish to use this method to verify that a critical update has indeed been performed to catch the case where a user restores an old config file from backup that has not been updated yet.
 
-### \[since 6.23\] void KConfig::copyFrom(const KConfig &*config*) const {#copyFrom}
+### \[since 6.32\] void KConfig::copyFrom(const KConfig &*config*) {#copyFrom}
 
 Copies all entries from the passed `config` object to this config.
 
-This function was introduced in Qt 6.23.
+This function was introduced in Qt 6.32.
 
 ### KConfig \*KConfig::copyTo(const QString &*file*, KConfig \**config* = nullptr) const {#copyTo}
 

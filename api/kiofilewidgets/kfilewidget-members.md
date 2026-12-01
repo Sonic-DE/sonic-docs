@@ -28,6 +28,7 @@ This is the complete list of members for [KFileWidget](kfilewidget.md), includin
 - [mode() const : KFile::Modes](kfilewidget.md#mode)
 - [okButton() const : QPushButton \*](kfilewidget.md#okButton)
 - [operationMode() const : KFileWidget::OperationMode](kfilewidget.md#operationMode)
+- [readStateConfig(KConfigGroup &)](kfilewidget.md#readStateConfig)
 - [selectedFile() const : QString](kfilewidget.md#selectedFile)
 - [selectedFiles() const : QStringList](kfilewidget.md#selectedFiles)
 - [selectedUrl() const : QUrl](kfilewidget.md#selectedUrl)

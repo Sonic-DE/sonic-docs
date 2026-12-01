@@ -53,18 +53,6 @@ sections:
       attica/attica-topic: "Attica::Topic"
       attica/attica: "Attica Namespace"
       attica/attica-index: "Attica"
-  "Baloo C++ Classes":
-    pages:
-      baloo/baloo-module: "Baloo C++ Classes"
-      baloo/baloo-file: "Baloo::File"
-      baloo/baloo-filemonitor: "Baloo::FileMonitor"
-      baloo/baloo-indexerconfig: "Baloo::IndexerConfig"
-      baloo/baloo-query: "Baloo::Query"
-      baloo/baloo-queryrunnable: "Baloo::QueryRunnable"
-      baloo/baloo-resultiterator: "Baloo::ResultIterator"
-      baloo/baloo-taglistjob: "Baloo::TagListJob"
-      baloo/baloo-index: "Baloo"
-      baloo/baloo-sub-baloo: "Baloo Namespace"
   "BluezQt C++ Classes":
     pages:
       bluezqt/bluezqt-module: "BluezQt C++ Classes"
@@ -762,6 +750,7 @@ sections:
       kirigami/qml-org-kde-kirigami-actiontoolbar: "ActionToolBar"
       kirigami/qml-org-kde-kirigami-applicationitem: "ApplicationItem"
       kirigami/qml-org-kde-kirigami-applicationwindow: "ApplicationWindow"
+      kirigami/qml-org-kde-kirigami-avatar: "Avatar"
       kirigami/qml-org-kde-kirigami-badge: "Badge"
       kirigami/qml-org-kde-kirigami-card: "Card"
       kirigami/qml-org-kde-kirigami-cardslayout: "CardsLayout"
@@ -836,6 +825,7 @@ sections:
       kirigami/qml-org-kde-kirigami-urlbutton: "UrlButton"
       kirigami/qml-org-kde-kirigami-wheelevent: "WheelEvent"
       kirigami/qml-org-kde-kirigami-wheelhandler: "WheelHandler"
+      kirigami/qml-pagepool: "PagePool"
   "Kirigami Addons Actions (Labs) QML Types":
     pages:
       kirigamiaddonsactionslabs/org-kde-kirigamiaddons-actions-labs-qmlmodule: "Kirigami Addons Actions (Labs) QML Types"
@@ -1223,13 +1213,13 @@ sections:
       kquickcontrols/qml-org-kde-kquickcontrols-keysequenceitem: "KeySequenceItem"
   "KQuickControlsAddons QML Types":
     pages:
-      kquickcontrolsaddons/org-kde-kquickcontrols-addons-qmlmodule: "KQuickControlsAddons QML Types"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-clipboard: "Clipboard"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativemouseevent: "KDeclarativeMouseEvent"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativewheelevent: "KDeclarativeWheelEvent"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-mouseeventlistener: "MouseEventListener"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-qimageitem: "QImageItem"
-      kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-qpixmapitem: "QPixMapItem"
+      kquickcontrolsaddons/org-kde-kquickcontrolsaddons-qmlmodule: "KQuickControlsAddons QML Types"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-clipboard: "Clipboard"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-kdeclarativemouseevent: "KDeclarativeMouseEvent"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-kdeclarativewheelevent: "KDeclarativeWheelEvent"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-mouseeventlistener: "MouseEventListener"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-qimageitem: "QImageItem"
+      kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-qpixmapitem: "QPixMapItem"
   "KQuickImageEditor C++ Classes":
     pages:
       kquickimageeditor/kquickimageeditor-module: "KQuickImageEditor C++ Classes"
@@ -1251,6 +1241,8 @@ sections:
       krunner/krunner-module: "KRunner C++ Classes"
       krunner/krunner-abstractrunner: "KRunner::AbstractRunner"
       krunner/krunner-action: "KRunner::Action"
+      krunner/krunner-ipcrunnerservice: "KRunner::IpcRunnerService"
+      krunner/krunner-ipcrunnerservice-match: "KRunner::IpcRunnerService::Match"
       krunner/krunner-querymatch: "KRunner::QueryMatch"
       krunner/krunner-resultsmodel: "KRunner::ResultsModel"
       krunner/krunner-runnercontext: "KRunner::RunnerContext"
@@ -1940,6 +1932,7 @@ sections:
       sonicipc/sonic-ipc-frame: "Sonic::Ipc::Frame"
       sonicipc/sonic-ipc-framereader: "Sonic::Ipc::FrameReader"
       sonicipc/sonic-ipc-server: "Sonic::Ipc::Server"
+      sonicipc/sonic-ipc-service: "Sonic::Ipc::Service"
       sonicipc/sonic-ipc: "Sonic::Ipc Namespace"
       sonicipc/sonic-ipc-crc32: "Sonic::Ipc::Crc32 Namespace"
       sonicipc/sonic-sub-sonicipc: "Sonic Namespace"

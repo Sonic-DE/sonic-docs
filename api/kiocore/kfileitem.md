@@ -11,7 +11,8 @@ A [KFileItem](kfileitem.md) is a generic class to handle a file, local or remote
 - **CMake:** `find_package(KF6 REQUIRED COMPONENTS KIO)`  
   `target_link_libraries(mytarget PRIVATE KF6::KIOCore)`
 
-[List of all members, including inherited members](kfileitem-members.md)
+[List of all members, including inherited members](kfileitem-members.md)  
+[Deprecated members](kfileitem-obsolete.md)
 
 ## Public Types
 
@@ -34,9 +35,9 @@ A [KFileItem](kfileitem.md) is a generic class to handle a file, local or remote
 - [\[read-only\] isLink : bool](#isLink-prop)
 - [\[read-only\] isLocalFile : bool](#isLocalFile-prop)
 - [\[read-only\] isMimeTypeKnown : bool](#isMimeTypeKnown-prop)
+- [\[read-only, since 6.32\] isOnRemoteStorage : bool](#isOnRemoteStorage-prop)
 - [\[read-only\] isReadable : bool](#isReadable-prop)
 - [\[read-only\] isRegularFile : bool](#isRegularFile-prop)
-- [\[read-only\] isSlow : bool](#isSlow-prop)
 - [\[read-only\] isWritable : bool](#isWritable-prop)
 - [\[read-only\] linkDest : QString](#linkDest-prop)
 - [localPath : QString](#localPath-prop)
@@ -80,9 +81,9 @@ A [KFileItem](kfileitem.md) is a generic class to handle a file, local or remote
 - [bool isMimeTypeKnown() const](#isMimeTypeKnown)
 - [KFileItem::MostLocalUrlResult isMostLocalUrl() const](#isMostLocalUrl)
 - [bool isNull() const](#isNull)
+- [bool isOnRemoteStorage() const](#isOnRemoteStorage) (since 6.32)
 - [bool isReadable() const](#isReadable)
 - [bool isRegularFile() const](#isRegularFile)
-- [bool isSlow() const](#isSlow)
 - [bool isWritable() const](#isWritable)
 - [QString linkDest() const](#linkDest)
 - [QString localPath() const](#localPath)
@@ -227,6 +228,14 @@ The timestamps associated with a file.
 
 - `bool` **[isMimeTypeKnown](kfileitem.md#isMimeTypeKnown)**() const
 
+### \[read-only, since 6.32\] isOnRemoteStorage : bool {#isOnRemoteStorage-prop}
+
+This property was introduced in Qt 6.32.
+
+**Access functions:**
+
+- `bool` **[isOnRemoteStorage](kfileitem.md#isOnRemoteStorage)**() const
+
 ### \[read-only\] isReadable : bool {#isReadable-prop}
 
 **Access functions:**
@@ -238,12 +247,6 @@ The timestamps associated with a file.
 **Access functions:**
 
 - `bool` **[isRegularFile](kfileitem.md#isRegularFile)**() const
-
-### \[read-only\] isSlow : bool {#isSlow-prop}
-
-**Access functions:**
-
-- `bool` **[isSlow](kfileitem.md#isSlow)**() const
 
 ### \[read-only\] isWritable : bool {#isWritable-prop}
 
@@ -513,6 +516,14 @@ if (result.local) { // A local file
 
 Returns `true` if default-constructed
 
+### \[since 6.32\] bool KFileItem::isOnRemoteStorage() const {#isOnRemoteStorage}
+
+Returns `true` if the file is a remote URL, or a local file on a network mount. It will return `false` only for really-local file systems.
+
+> **Note:** Getter function for property [isOnRemoteStorage](kfileitem.md#isOnRemoteStorage-prop).
+
+This function was introduced in Qt 6.32.
+
 ### bool KFileItem::isReadable() const {#isReadable}
 
 Checks whether the file or directory is readable. In some cases (remote files), we may return `true` even though it can't be read.
@@ -526,12 +537,6 @@ Returns `true` if the file can be read - more precisely, false if we know for su
 Return `true` if this item is a regular file, `false` otherwise (directory, link, character/block device, fifo, socket)
 
 > **Note:** Getter function for property [isRegularFile](kfileitem.md#isRegularFile-prop).
-
-### bool KFileItem::isSlow() const {#isSlow}
-
-Returns `true` if the file is a remote URL, or a local file on a network mount. It will return `false` only for really-local file systems.
-
-> **Note:** Getter function for property [isSlow](kfileitem.md#isSlow-prop).
 
 ### bool KFileItem::isWritable() const {#isWritable}
 

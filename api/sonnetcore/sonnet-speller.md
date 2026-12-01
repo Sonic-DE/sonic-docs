@@ -26,11 +26,14 @@ class used for actual spell checking. [More...](#details)
 - [QMap\<QString, QString\> availableDictionaries() const](#availableDictionaries)
 - [QStringList availableLanguageNames() const](#availableLanguageNames)
 - [QStringList availableLanguages() const](#availableLanguages)
-- [bool checkAndSuggest(const QString &word, QStringList &suggestions) const](#checkAndSuggest)
+- [bool checkAndSuggest(QStringView word, QStringList &suggestions) const](#checkAndSuggest) (since 6.32)
+- [bool checkAndSuggest(const QString &word, QStringList &suggestions) const](#checkAndSuggest-1)
 - [QString defaultClient() const](#defaultClient)
 - [QString defaultLanguage() const](#defaultLanguage)
-- [bool isCorrect(const QString &word) const](#isCorrect)
-- [bool isMisspelled(const QString &word) const](#isMisspelled)
+- [bool isCorrect(QStringView word) const](#isCorrect) (since 6.32)
+- [bool isCorrect(const QString &word) const](#isCorrect-1)
+- [bool isMisspelled(QStringView word) const](#isMisspelled) (since 6.32)
+- [bool isMisspelled(const QString &word) const](#isMisspelled-1)
 - [bool isValid() const](#isValid)
 - [QString language() const](#language)
 - [QMap\<QString, QString\> preferredDictionaries() const](#preferredDictionaries)
@@ -41,7 +44,8 @@ class used for actual spell checking. [More...](#details)
 - [void setDefaultLanguage(const QString &lang)](#setDefaultLanguage)
 - [void setLanguage(const QString &lang)](#setLanguage)
 - [bool storeReplacement(const QString &bad, const QString &good)](#storeReplacement)
-- [QStringList suggest(const QString &word) const](#suggest)
+- [QStringList suggest(QStringView word) const](#suggest) (since 6.32)
+- [QStringList suggest(const QString &word) const](#suggest-1)
 - [bool testAttribute(Sonnet::Speller::Attribute attr) const](#testAttribute)
 
 ## Detailed Description {#details}
@@ -90,7 +94,13 @@ Returns a list of supported languages.
 
 > **Note:** use [availableDictionaries](sonnet-speller.md#availableDictionaries)
 
-### bool Speller::checkAndSuggest(const QString &*word*, QStringList &*suggestions*) const {#checkAndSuggest}
+### \[since 6.32\] bool Speller::checkAndSuggest(QStringView *word*, QStringList &*suggestions*) const {#checkAndSuggest}
+
+Convenience method calling [isCorrect](sonnet-speller.md#isCorrect)() and [suggest](sonnet-speller.md#suggest)() if the word isn't correct.
+
+This function was introduced in Qt 6.32.
+
+### bool Speller::checkAndSuggest(const QString &*word*, QStringList &*suggestions*) const {#checkAndSuggest-1}
 
 Convenience method calling [isCorrect](sonnet-speller.md#isCorrect)() and [suggest](sonnet-speller.md#suggest)() if the word isn't correct.
 
@@ -102,13 +112,25 @@ Convenience method calling [isCorrect](sonnet-speller.md#isCorrect)() and [sugge
 
 *See also* [setDefaultLanguage](sonnet-speller.md#setDefaultLanguage)()
 
-### bool Speller::isCorrect(const QString &*word*) const {#isCorrect}
+### \[since 6.32\] bool Speller::isCorrect(QStringView *word*) const {#isCorrect}
 
-Checks the given word. Returns false if the word is misspelled. true otherwise
+Checks the given word. Returns `false` if the word is misspelled, `true` otherwise
 
-### bool Speller::isMisspelled(const QString &*word*) const {#isMisspelled}
+This function was introduced in Qt 6.32.
 
-Checks the given word. Returns true if the word is misspelled. false otherwise
+### bool Speller::isCorrect(const QString &*word*) const {#isCorrect-1}
+
+Checks the given word. Returns `false` if the word is misspelled, `true` otherwise
+
+### \[since 6.32\] bool Speller::isMisspelled(QStringView *word*) const {#isMisspelled}
+
+Checks the given word. Returns `true` if the word is misspelled, `false` otherwise
+
+This function was introduced in Qt 6.32.
+
+### bool Speller::isMisspelled(const QString &*word*) const {#isMisspelled-1}
+
+Checks the given word. Returns `true` if the word is misspelled, `false` otherwise
 
 ### bool Speller::isValid() const {#isValid}
 
@@ -150,7 +172,15 @@ Stores user defined good replacement for the bad word.
 
 Returns `true` on success
 
-### QStringList Speller::suggest(const QString &*word*) const {#suggest}
+### \[since 6.32\] QStringList Speller::suggest(QStringView *word*) const {#suggest}
+
+Fetches suggestions for the word.
+
+Returns list of all suggestions for the word
+
+This function was introduced in Qt 6.32.
+
+### QStringList Speller::suggest(const QString &*word*) const {#suggest-1}
 
 Fetches suggestions for the word.
 

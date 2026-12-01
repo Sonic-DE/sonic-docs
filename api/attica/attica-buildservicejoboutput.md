@@ -20,9 +20,6 @@ Represents the ouput of a build service job. [More...](#details)
 ## Public Functions
 
 - [BuildServiceJobOutput()](#BuildServiceJobOutput)
-- [bool isCompleted() const](#isCompleted)
-- [bool isFailed() const](#isFailed)
-- [bool isRunning() const](#isRunning)
 - [bool isValid() const](#isValid)
 - [QString output() const](#output)
 - [void setOutput(const QString &output)](#setOutput)
@@ -36,12 +33,6 @@ Represents the ouput of a build service job. [More...](#details)
 ## Member Function Documentation {#member-function-documentation}
 
 ### BuildServiceJobOutput::BuildServiceJobOutput() {#BuildServiceJobOutput}
-
-### bool BuildServiceJobOutput::isCompleted() const {#isCompleted}
-
-### bool BuildServiceJobOutput::isFailed() const {#isFailed}
-
-### bool BuildServiceJobOutput::isRunning() const {#isRunning}
 
 ### bool BuildServiceJobOutput::isValid() const {#isValid}
 

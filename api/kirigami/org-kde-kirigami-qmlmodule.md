@@ -18,6 +18,7 @@ Kirigami Types.
 - [ActionToolBar](qml-org-kde-kirigami-actiontoolbar.md): A toolbar built from a list of actions.
 - [ApplicationItem](qml-org-kde-kirigami-applicationitem.md): An item that provides the features of ApplicationWindow without the window itself.
 - [ApplicationWindow](qml-org-kde-kirigami-applicationwindow.md): A window that provides some basic features needed for all apps.
+- [Avatar](qml-org-kde-kirigami-avatar.md): An element that represents a user, either with initials, an icon, or a profile image.
 - [Badge](qml-org-kde-kirigami-badge.md): A badge with a colored background.
 - [Card](qml-org-kde-kirigami-card.md): Card with a standard layout.
 - [CardsLayout](qml-org-kde-kirigami-cardslayout.md): A GridLayout optimized for showing one or two columns of cards, depending on the available space.

@@ -13,7 +13,6 @@ This is the complete list of members for [KRecentDocument](krecentdocument.md), 
 - [add(const QUrl &, const QString &)](krecentdocument.md#add-2)
 - [add(const QUrl &, const QString &, KRecentDocument::RecentDocumentGroups)](krecentdocument.md#add-3)
 - [clear()](krecentdocument.md#clear)
-- [clearEntriesOldestEntries(int) : bool](krecentdocument.md#clearEntriesOldestEntries)
 - [maximumItems() : int](krecentdocument.md#maximumItems)
 - [recentUrls() : QList\<QUrl\>](krecentdocument.md#recentUrls)
 - [removeApplication(const QString &)](krecentdocument.md#removeApplication)

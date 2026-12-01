@@ -34,6 +34,7 @@ File selector widget. [More...](#details)
 - [KFile::Modes mode() const](#mode)
 - [QPushButton \*okButton() const](#okButton)
 - [KFileWidget::OperationMode operationMode() const](#operationMode)
+- [void readStateConfig(KConfigGroup &group)](#readStateConfig) (since 6.32)
 - [QString selectedFile() const](#selectedFile)
 - [QStringList selectedFiles() const](#selectedFiles)
 - [QUrl selectedUrl() const](#selectedUrl)
@@ -223,6 +224,16 @@ Returns a pointer to the OK-Button in the filedialog. Note that the button is hi
 Returns the current operation mode, Opening, Saving or Other. Default is Other.
 
 *See also* [setOperationMode](kfilewidget.md#setOperationMode)(), operationMode, [KFileWidget::OperationMode](kfilewidget.md#OperationMode-enum)
+
+### \[since 6.32\] void KFileWidget::readStateConfig(KConfigGroup &*group*) {#readStateConfig}
+
+reads the state configuration for this widget from the given config group
+
+This includes things like recent URLs.
+
+`group` the [KConfigGroup](../kconfigcore/kconfiggroup.md) to read from
+
+This function was introduced in Qt 6.32.
 
 ### QString KFileWidget::selectedFile() const {#selectedFile}
 

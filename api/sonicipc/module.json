@@ -15,6 +15,11 @@
                     "connectToServer"
                 ],
                 [
+                    "connectToService",
+                    "connectToService(const QString &, int)",
+                    "connectToService"
+                ],
+                [
                     "connected",
                     "connected(Sonic::Ipc::Connection *)",
                     "connected"
@@ -258,6 +263,11 @@
                     "listen"
                 ],
                 [
+                    "listenService",
+                    "listenService(const QString &, Sonic::Ipc::Server::Access, quint16, qint64) : bool",
+                    "listenService"
+                ],
+                [
                     "newConnection",
                     "newConnection(Sonic::Ipc::Connection *)",
                     "newConnection"
@@ -275,6 +285,41 @@
                     "QObject",
                     "https://doc.qt.io/qt-6/qobject-members.html"
                 ]
+            ]
+        },
+        {
+            "bases": [
+            ],
+            "members": [
+                [
+                    "ensureRunning",
+                    "ensureRunning(const QString &, int, QString *) : bool",
+                    "ensureRunning"
+                ],
+                [
+                    "isRunning",
+                    "isRunning(const QString &) : bool",
+                    "isRunning"
+                ],
+                [
+                    "serviceFile",
+                    "serviceFile(const QString &) : QString",
+                    "serviceFile"
+                ],
+                [
+                    "socketPath",
+                    "socketPath(const QString &) : QString",
+                    "socketPath"
+                ],
+                [
+                    "start",
+                    "start(const QString &, QString *) : bool",
+                    "start"
+                ]
+            ],
+            "name": "Sonic::Ipc::Service",
+            "page": "sonicipc/sonic-ipc-service",
+            "qtBases": [
             ]
         }
     ],
@@ -311,6 +356,10 @@
                 [
                     "sonicipc/sonic-ipc-server",
                     "Sonic::Ipc::Server"
+                ],
+                [
+                    "sonicipc/sonic-ipc-service",
+                    "Sonic::Ipc::Service"
                 ],
                 [
                     "sonicipc/sonic-ipc",

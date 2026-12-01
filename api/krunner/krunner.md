@@ -23,6 +23,10 @@ An abstract base class for Plasma Runner plugins.
 
 This class represents an action that will be shown next to a match.
 
+### class [IpcRunnerService](krunner-ipcrunnerservice.md)
+
+Base class for a runner that runs as its own program and answers over Sonic IPC.
+
 ### class [QueryMatch](krunner-querymatch.md)
 
 A match returned by an [AbstractRunner](krunner-abstractrunner.md) in response to a given [RunnerContext](krunner-runnercontext.md).

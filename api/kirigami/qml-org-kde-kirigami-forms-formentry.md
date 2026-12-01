@@ -14,7 +14,7 @@ The base type of all Form entries. This type was introduced in Qt 6.24. [More...
 
 ## Detailed Description {#details}
 
-This element should always be positioned in a [FormGroup](qml-org-kde-kirigami-forms-formgroup.md). It is The base for all the items livinging in a Form and will take care of common styling and behaviors, like positioning of titles and subtitles, background and what happens when the item is clicked even outside the [contentItem](qml-org-kde-kirigami-forms-formentry.md#contentItem-prop).
+This element should always be positioned in a [FormGroup](qml-org-kde-kirigami-forms-formgroup.md). It is The base for all the items living in a Form and will take care of common styling and behaviors, like positioning of titles and subtitles, background and what happens when the item is clicked even outside the [contentItem](qml-org-kde-kirigami-forms-formentry.md#contentItem-prop).
 
 Example usage:
 

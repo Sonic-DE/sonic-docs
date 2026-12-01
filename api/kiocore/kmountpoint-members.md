@@ -14,6 +14,7 @@ This is the complete list of members for [KMountPoint](kmountpoint.md), includin
 - [deviceId() const : dev\_t](kmountpoint.md#deviceId)
 - [isEncryptedFs() const : bool](kmountpoint.md#isEncryptedFs)
 - [isOnNetwork() const : bool](kmountpoint.md#isOnNetwork)
+- [isOnRemoteStorage() const : bool](kmountpoint.md#isOnRemoteStorage)
 - [isPseudoFs() const : bool](kmountpoint.md#isPseudoFs)
 - [mountedFrom() const : QString](kmountpoint.md#mountedFrom)
 - [mountId() const : quint64](kmountpoint.md#mountId)
@@ -21,7 +22,6 @@ This is the complete list of members for [KMountPoint](kmountpoint.md), includin
 - [mountPoint() const : QString](kmountpoint.md#mountPoint)
 - [mountType() const : QString](kmountpoint.md#mountType)
 - [possibleMountPoints(KMountPoint::DetailsNeededFlags) : KMountPoint::List](kmountpoint.md#possibleMountPoints)
-- [probablySlow() const : bool](kmountpoint.md#probablySlow)
 - [realDeviceName() const : QString](kmountpoint.md#realDeviceName)
 - [testFileSystemFlag(KMountPoint::FileSystemFlag) const : bool](kmountpoint.md#testFileSystemFlag)
 

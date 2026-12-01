@@ -15,7 +15,7 @@ Pages will be unique per url and the items will be kept around unless explicitly
 
 Instances are C++ owned and can be deleted only manually using [deletePage](qml-org-kde-kirigami-pagepool.md#deletePage-method)().
 
-Instance are unique per url: if you need 2 different instances for a page url, you should instantiate them in the traditional way or use a different [PagePool](qml-org-kde-kirigami-pagepool.md) instance.
+Instance are unique per url: if you need 2 different instances for a page url, you should instantiate them in the traditional way or use a different [PagePool](qml-pagepool.md) instance.
 
 *See also* [PagePoolAction](qml-org-kde-kirigami-pagepoolaction.md)
 
@@ -27,7 +27,7 @@ If `true` (default) the pages will be kept around, will have C++ ownership and o
 
 ### items : list\<Item\> {#items-prop}
 
-All items loaded/managed by the [PagePool](qml-org-kde-kirigami-pagepool.md).
+All items loaded/managed by the [PagePool](qml-pagepool.md).
 
 ### lastLoadedItem : Item {#lastLoadedItem-prop}
 
@@ -39,7 +39,7 @@ The last url that was loaded with [loadPage](qml-org-kde-kirigami-pagepool.md#lo
 
 ### urls : list\<url\> {#urls-prop}
 
-All page URLs loaded/managed by the [PagePool](qml-org-kde-kirigami-pagepool.md).
+All page URLs loaded/managed by the [PagePool](qml-pagepool.md).
 
 ## Method Documentation {#method-documentation}
 
@@ -49,7 +49,7 @@ Deletes all pages managed by the pool.
 
 ### bool contains(variant *page*) {#contains-method}
 
-Return `true` if `page` is managed by the [PagePool](qml-org-kde-kirigami-pagepool.md)
+Return `true` if `page` is managed by the [PagePool](qml-pagepool.md)
 
 ### void deletePage(variant *page*) {#deletePage-method}
 
@@ -65,7 +65,7 @@ Returns `true` if the url identifies a local resource (local file or a file insi
 
 Returns the instance of the item defined in the QML file identified by url, only one instance will be made per url if cachePAges is true. If the url is remote (i.e. http) don't rely on the return value but us the async callback instead.
 
-`url` full url of the item: it can be a well formed Url, an absolute path or a relative one to the path of the qml file the [PagePool](qml-org-kde-kirigami-pagepool.md) is instantiated from
+`url` full url of the item: it can be a well formed Url, an absolute path or a relative one to the path of the qml file the [PagePool](qml-pagepool.md) is instantiated from
 
 `callback` If we are loading a remote url, we can't have the item immediately but will be passed as a parameter to the provided callback. Normally, don't set a callback, use it only in case of remote urls
 

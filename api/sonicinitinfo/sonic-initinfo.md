@@ -47,7 +47,7 @@ What manages seats and sessions.
 
 | Constant | Value | Description |
 | --- | --- | --- |
-| `Sonic::InitInfo::SeatManager::None` | `0` | No seat manager runs. |
+| `Sonic::InitInfo::SeatManager::None` | `0` | No seat manager runs or can be started by the system bus. |
 | `Sonic::InitInfo::SeatManager::SystemdLogind` | `1` | systemd-logind. |
 | `Sonic::InitInfo::SeatManager::Elogind` | `2` | elogind. |
 | `Sonic::InitInfo::SeatManager::ConsoleKit2` | `3` | ConsoleKit2. |
@@ -73,7 +73,7 @@ What manages services, which can differ from PID 1 (for example OpenRC under sys
 
 ### int InitInfo::defaultInitialVt(Sonic::InitInfo::ServiceManager *manager*) {#defaultInitialVt}
 
-The VT a display manager starts on under `manager`: 2 where getty usually owns VT 1 ([OpenRC](sonic-initinfo.md#ServiceManager-enum), runit, s6), else 1.
+The VT a display manager starts on under `manager`: 2 where getty usually owns VT 1 ([OpenRC](sonic-initinfo.md#ServiceManager-enum), runit, s6), 9 under BSD rc, whose /etc/ttys keeps VT 9 (ttyv8) for X, else 1.
 
 ### bool InitInfo::hasJournald(const Sonic::InitInfo::Environment &*environment* = {}) {#hasJournald}
 
@@ -101,7 +101,7 @@ The program running as PID 1, from /proc/1/comm, or from where /sbin/init points
 
 ### Sonic::InitInfo::SeatManager InitInfo::seatManager(const Sonic::InitInfo::Environment &*environment* = {}) {#seatManager}
 
-The seat manager whose daemon is running; when several run, systemd-logind comes first, then elogind, [ConsoleKit2](sonic-initinfo.md#SeatManager-enum) and seatd. When built with Qt D-Bus, name ownership on the system bus is an extra signal. `environment` says where to look.
+The seat manager whose daemon is running; when several run, systemd-logind comes first, then elogind, [ConsoleKit2](sonic-initinfo.md#SeatManager-enum) and seatd. When built with Qt D-Bus, name ownership on the system bus is an extra signal, and so is a seat manager the bus starts on first use, as [ConsoleKit2](sonic-initinfo.md#SeatManager-enum) is on FreeBSD. `environment` says where to look.
 
 ### Sonic::InitInfo::ServiceManager InitInfo::serviceManager(const Sonic::InitInfo::Environment &*environment* = {}) {#serviceManager}
 

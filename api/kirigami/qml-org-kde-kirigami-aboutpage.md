@@ -76,3 +76,13 @@ This property controls whether to load avatars by URL.
 If set to false, a fallback "user" icon will be displayed.
 
 default: `false`
+
+### \[since 6.32\] showLibraries : bool {#showLibraries-prop}
+
+This property defines whether to show "Libraries in use".
+
+Set it to false when the about data describes a plugin rather than the application itself.
+
+default: `true`
+
+This property was introduced in Qt 6.32.

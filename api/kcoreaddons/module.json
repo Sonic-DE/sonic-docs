@@ -1050,13 +1050,18 @@
                 ],
                 [
                     "formatValue",
-                    "formatValue(double, KFormat::Unit, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString",
+                    "formatValue(double, const QString &, int, KFormat::UnitPrefix) const : QString",
                     "formatValue"
                 ],
                 [
                     "formatValue",
-                    "formatValue(double, const QString &, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString",
+                    "formatValue(double, KFormat::Unit, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString",
                     "formatValue-1"
+                ],
+                [
+                    "formatValue",
+                    "formatValue(double, const QString &, int, KFormat::UnitPrefix, KFormat::BinaryUnitDialect) const : QString",
+                    "formatValue-2"
                 ]
             ],
             "name": "KFormat",

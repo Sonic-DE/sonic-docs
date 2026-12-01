@@ -1,12 +1,12 @@
 ---
 title: "Obsolete Members for KDeclarativeWheelEvent"
 description: "Deprecated members of KDeclarativeWheelEvent QML Type."
-parent: "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativewheelevent"
+parent: "kquickcontrolsaddons/qml-org-kde-kquickcontrolsaddons-kdeclarativewheelevent"
 ---
 
 # Obsolete Members for KDeclarativeWheelEvent
 
-**The following members of QML type [KDeclarativeWheelEvent](qml-org-kde-kquickcontrols-addons-kdeclarativewheelevent.md) are deprecated.** We strongly advise against using them in new code.
+**The following members of QML type [KDeclarativeWheelEvent](qml-org-kde-kquickcontrolsaddons-kdeclarativewheelevent.md) are deprecated.** We strongly advise against using them in new code.
 
 ## Properties
 
@@ -19,7 +19,7 @@ parent: "kquickcontrolsaddons/qml-org-kde-kquickcontrols-addons-kdeclarativewhee
 
 This property is deprecated. We strongly advise against using it in new code.
 
-Use [deltaY](qml-org-kde-kquickcontrols-addons-kdeclarativewheelevent.md#deltaY-prop) instead.
+Use [deltaY](qml-org-kde-kquickcontrolsaddons-kdeclarativewheelevent.md#deltaY-prop) instead.
 
 ### \[deprecated\] orientation : Qt::Orientation {#orientation-prop}
 

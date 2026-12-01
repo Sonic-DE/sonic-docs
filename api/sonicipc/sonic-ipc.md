@@ -48,6 +48,10 @@ Splits a byte stream into frames.
 
 Listens on a local socket.
 
+### class [Service](sonic-ipc-service.md)
+
+Starts servers on demand, once per user.
+
 ## Variable Documentation {#variable-documentation}
 
 ### const qint64 Ipc::defaultMaxPayload {#defaultMaxPayload-var}

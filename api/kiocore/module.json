@@ -609,6 +609,11 @@
                     "isMimeTypeKnown-prop"
                 ],
                 [
+                    "isOnRemoteStorage",
+                    "isOnRemoteStorage : bool",
+                    "isOnRemoteStorage-prop"
+                ],
+                [
                     "isReadable",
                     "isReadable : bool",
                     "isReadable-prop"
@@ -617,11 +622,6 @@
                     "isRegularFile",
                     "isRegularFile : bool",
                     "isRegularFile-prop"
-                ],
-                [
-                    "isSlow",
-                    "isSlow : bool",
-                    "isSlow-prop"
                 ],
                 [
                     "isWritable",
@@ -824,6 +824,11 @@
                     "isNull"
                 ],
                 [
+                    "isOnRemoteStorage",
+                    "isOnRemoteStorage() const : bool",
+                    "isOnRemoteStorage"
+                ],
+                [
                     "isReadable",
                     "isReadable() const : bool",
                     "isReadable"
@@ -832,11 +837,6 @@
                     "isRegularFile",
                     "isRegularFile() const : bool",
                     "isRegularFile"
-                ],
-                [
-                    "isSlow",
-                    "isSlow() const : bool",
-                    "isSlow"
                 ],
                 [
                     "isWritable",
@@ -1383,6 +1383,11 @@
                     "destUrl",
                     "destUrl() const : QUrl",
                     "destUrl"
+                ],
+                [
+                    "doKill",
+                    "doKill() : bool",
+                    "doKill"
                 ],
                 [
                     "doResume",
@@ -2993,6 +2998,11 @@
                     "isOnNetwork"
                 ],
                 [
+                    "isOnRemoteStorage",
+                    "isOnRemoteStorage() const : bool",
+                    "isOnRemoteStorage"
+                ],
+                [
                     "isPseudoFs",
                     "isPseudoFs() const : bool",
                     "isPseudoFs"
@@ -3026,11 +3036,6 @@
                     "possibleMountPoints",
                     "possibleMountPoints(KMountPoint::DetailsNeededFlags) : KMountPoint::List",
                     "possibleMountPoints"
-                ],
-                [
-                    "probablySlow",
-                    "probablySlow() const : bool",
-                    "probablySlow"
                 ],
                 [
                     "realDeviceName",
@@ -3428,11 +3433,6 @@
                     "clear",
                     "clear()",
                     "clear"
-                ],
-                [
-                    "clearEntriesOldestEntries",
-                    "clearEntriesOldestEntries(int) : bool",
-                    "clearEntriesOldestEntries"
                 ],
                 [
                     "maximumItems",

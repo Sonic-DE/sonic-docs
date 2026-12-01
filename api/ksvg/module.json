@@ -231,6 +231,11 @@
                     "filePath"
                 ],
                 [
+                    "hasColors",
+                    "hasColors() const : bool",
+                    "hasColors"
+                ],
+                [
                     "imagePath",
                     "imagePath(const QString &) const : QString",
                     "imagePath"

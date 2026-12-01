@@ -99,9 +99,9 @@ The subtitle to display.
 
 default: Empty `string`, so no subtitle is shown
 
-### \[since 6.31\] textFormat : alias {#textFormat-prop}
+### \[since 6.31\] textFormat : enumeration {#textFormat-prop}
 
-\* The way the text property for the title and subtitle should be displayed. \*
+The way the text property for the title and subtitle should be displayed.
 
 This property was introduced in Qt 6.31.
 

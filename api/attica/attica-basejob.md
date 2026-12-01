@@ -35,7 +35,6 @@ The baseclass for all job classes. [More...](#details)
 - [QNetworkReply \*executeRequest()](#executeRequest)
 - [Attica::PlatformDependent \*internals()](#internals)
 - [void parse(const QString &xml)](#parse)
-- [void setError(int errorCode)](#setError)
 - [void setMetadata(const Attica::Metadata &data) const](#setMetadata)
 
 ## Detailed Description {#details}
@@ -67,8 +66,6 @@ Returns whether [abort](attica-basejob.md#abort)() has been called on the job
 *See also* [setMetadata](attica-basejob.md#setMetadata)()
 
 ### \[pure virtual protected\] void BaseJob::parse(const QString &*xml*) {#parse}
-
-### \[protected\] void BaseJob::setError(int *errorCode*) {#setError}
 
 ### \[protected\] void BaseJob::setMetadata(const Attica::Metadata &*data*) const {#setMetadata}
 

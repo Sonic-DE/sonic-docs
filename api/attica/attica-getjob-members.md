@@ -15,7 +15,6 @@ This is the complete list of members for [Attica::GetJob](attica-getjob.md), inc
 - [isAborted() const : bool](attica-basejob.md#isAborted)
 - [metadata() const : Attica::Metadata](attica-basejob.md#metadata)
 - [parse(const QString &)](attica-basejob.md#parse)
-- [setError(int)](attica-basejob.md#setError)
 - [setMetadata(const Attica::Metadata &) const](attica-basejob.md#setMetadata)
 - [start()](attica-basejob.md#start)
 

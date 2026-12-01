@@ -20,5 +20,6 @@ Framed peer-to-peer messages over local sockets. [More...](#details)
 - [Sonic::Ipc::Frame](sonic-ipc-frame.md): One message: the application's type and its payload.
 - [Sonic::Ipc::FrameReader](sonic-ipc-framereader.md): Splits a byte stream into frames.
 - [Sonic::Ipc::Server](sonic-ipc-server.md): Listens on a local socket.
+- [Sonic::Ipc::Service](sonic-ipc-service.md): Starts servers on demand, once per user.
 
 ## Detailed Description {#details}

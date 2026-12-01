@@ -5,14 +5,14 @@ description: "An action used to load Pages coming from a common PagePool in a Pa
 
 # PagePoolAction QML Type
 
-An action used to load Pages coming from a common [PagePool](qml-org-kde-kirigami-pagepool.md) in a [PageRow](qml-org-kde-kirigami-pagerow.md) or [QtQuickControls2](https://doc.qt.io/qt-6/qtquickcontrols2-module.html) [StackView](https://doc.qt.io/qt-6/qml-qtquick-controls-stackview.html). [More...](#details)
+An action used to load Pages coming from a common [PagePool](qml-pagepool.md) in a [PageRow](qml-org-kde-kirigami-pagerow.md) or [QtQuickControls2](https://doc.qt.io/qt-6/qtquickcontrols2-module.html) [StackView](https://doc.qt.io/qt-6/qml-qtquick-controls-stackview.html). [More...](#details)
 
 - Import Statement: import org.kde.kirigami
 - Inherits: [Action](qml-org-kde-kirigami-action.md)
 
 ## Detailed Description {#details}
 
-*See also* [PagePool](qml-org-kde-kirigami-pagepool.md)
+*See also* [PagePool](qml-pagepool.md)
 
 ## Property Documentation {#property-documentation}
 
@@ -24,7 +24,7 @@ All pages present after the given basePage will be removed from the [pageStack](
 
 ### initialProperties : var {#initialProperties-prop}
 
-This property holds a function that generate the property values for the created page when it is pushed onto the Kirigami.[PagePool](qml-org-kde-kirigami-pagepool.md).
+This property holds a function that generate the property values for the created page when it is pushed onto the Kirigami.[PagePool](qml-pagepool.md).
 
 Example usage:
 
@@ -47,11 +47,11 @@ This property holds the url or filename of the page that this action will load.
 
 ### pagePool : KC.PagePool {#pagePool-prop}
 
-This property holds the [PagePool](qml-org-kde-kirigami-pagepool.md) object used by this [PagePoolAction](qml-org-kde-kirigami-pagepoolaction.md).
+This property holds the [PagePool](qml-pagepool.md) object used by this [PagePoolAction](qml-org-kde-kirigami-pagepoolaction.md).
 
-[PagePool](qml-org-kde-kirigami-pagepool.md) will make sure only one instance of the page identified by the page url will be created and reused.
+[PagePool](qml-pagepool.md) will make sure only one instance of the page identified by the page url will be created and reused.
 
-[PagePool](qml-org-kde-kirigami-pagepool.md)'s lastLoaderUrl property will be used to control the mutual exclusivity of the checked state of the [PagePoolAction](qml-org-kde-kirigami-pagepoolaction.md) instances sharing the same [PagePool](qml-org-kde-kirigami-pagepool.md).
+[PagePool](qml-pagepool.md)'s lastLoaderUrl property will be used to control the mutual exclusivity of the checked state of the [PagePoolAction](qml-org-kde-kirigami-pagepoolaction.md) instances sharing the same [PagePool](qml-pagepool.md).
 
 ### pageStack : Item {#pageStack-prop}
 
@@ -77,7 +77,7 @@ Returns `true` if the page has been loaded and placed on `pageStack.layers` and 
 
 ### Item pageItem() {#pageItem-method}
 
-Returns the page item held in the [PagePool](qml-org-kde-kirigami-pagepool.md) or null if it has not been loaded yet.
+Returns the page item held in the [PagePool](qml-pagepool.md) or null if it has not been loaded yet.
 
 ### bool stackContainsPage() {#stackContainsPage-method}
 

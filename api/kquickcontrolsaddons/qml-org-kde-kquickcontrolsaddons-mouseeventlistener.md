@@ -7,7 +7,7 @@ description: "Extensions to Qt Quick Controls."
 
 Extensions to Qt Quick Controls. [More...](#details)
 
-- Import Statement: import org.kde.kquickcontrols.addons
+- Import Statement: import org.kde.kquickcontrolsaddons
 
 ## Detailed Description {#details}
 
@@ -17,7 +17,7 @@ Extensions to Qt Quick Controls. [More...](#details)
 
 ### containsMouse : bool {#containsMouse-prop}
 
-True if this [MouseEventListener](qml-org-kde-kquickcontrols-addons-mouseeventlistener.md) or any of its children contains the mouse cursor: this property will change only when the mouse button is pressed if [hoverEnabled](qml-org-kde-kquickcontrols-addons-mouseeventlistener.md#hoverEnabled-prop) is false.
+True if this [MouseEventListener](qml-org-kde-kquickcontrolsaddons-mouseeventlistener.md) or any of its children contains the mouse cursor: this property will change only when the mouse button is pressed if [hoverEnabled](qml-org-kde-kquickcontrolsaddons-mouseeventlistener.md#hoverEnabled-prop) is false.
 
 ### cursorShape : Qt::CursorShape {#cursorShape-prop}
 

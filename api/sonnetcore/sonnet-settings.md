@@ -43,6 +43,7 @@ Spelling framework for Qt. [More...](#details)
 ## Public Functions
 
 - [Settings(QObject \*parent = nullptr)](#Settings)
+- [void restore()](#restore) (since 6.32)
 - [void save()](#save)
 
 ## Detailed Description {#details}
@@ -250,6 +251,14 @@ This property holds whether Sonnet should skip checkign words starting with an u
 ## Member Function Documentation {#member-function-documentation}
 
 ### \[explicit\] Settings::Settings(QObject \**parent* = nullptr) {#Settings}
+
+### \[invokable, since 6.32\] void Settings::restore() {#restore}
+
+Discards all unsaved changes and reloads the settings from the saved configuration.
+
+> **Note:** This function can be invoked via the meta-object system and from QML. See Q\_INVOKABLE.
+
+This function was introduced in Qt 6.32.
 
 ### \[invokable\] void Settings::save() {#save}
 

@@ -10,7 +10,6 @@ Reference documentation for the SonicDE libraries, generated from their source c
 ## C++ Modules {#modules}
 
 - [Attica C++ Classes](attica/attica-module.md): Open Collaboration Service client library.
-- [Baloo C++ Classes](baloo/baloo-module.md): File indexing.
 - [BluezQt C++ Classes](bluezqt/bluezqt-module.md): Qt wrapper for BlueZ 5 DBus API.
 - [CalendarEvents C++ Classes](calendarevents/calendarevents-module.md): Plugin System for Calendar Events.
 - [KArchive C++ Classes](karchive/karchive-module.md): Reading, creating, and manipulating file archives.
@@ -138,7 +137,7 @@ Reference documentation for the SonicDE libraries, generated from their source c
 - [KQuickCharts Controls QML Types](kquickchartscontrols/org-kde-quickcharts-controls-qmlmodule.md): Chart stuff.
 - [KQuickCharts QML Types](kquickcharts/org-kde-quickcharts-qmlmodule.md): Chart stuff.
 - [KQuickControls QML Types](kquickcontrols/org-kde-kquickcontrols-qmlmodule.md): Extensions to Qt Quick Controls.
-- [KQuickControlsAddons QML Types](kquickcontrolsaddons/org-kde-kquickcontrols-addons-qmlmodule.md): Extensions to Qt Quick Controls.
+- [KQuickControlsAddons QML Types](kquickcontrolsaddons/org-kde-kquickcontrolsaddons-qmlmodule.md): Extensions to Qt Quick Controls.
 - [KQuickImageEditor QML Types](kquickimageeditor/org-kde-kquickimageeditor-qmlmodule.md): QML components providing basic image editing capabilities.
 - [KSvg QML Types](ksvgqml/org-kde-ksvg-qmlmodule.md): A QML module for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.
 - [KSyntaxHighlighting QML Types](ksyntaxhighlightingqml/org-kde-syntaxhighlighting-qmlmodule.md): Syntax highlighting engine for Kate syntax definitions.

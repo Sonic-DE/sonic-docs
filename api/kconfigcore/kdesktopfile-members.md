@@ -18,7 +18,7 @@ This is the complete list of members for [KDesktopFile](kdesktopfile.md), includ
 - [addConfigSources(const QStringList &)](kconfig.md#addConfigSources)
 - [additionalConfigSources() const : QStringList](kconfig.md#additionalConfigSources)
 - [checkUpdate(const QString &, const QString &)](kconfig.md#checkUpdate)
-- [copyFrom(const KConfig &) const](kconfig.md#copyFrom)
+- [copyFrom(const KConfig &)](kconfig.md#copyFrom)
 - [copyTo(const QString &) const : KDesktopFile \*](kdesktopfile.md#copyTo)
 - [copyTo(const QString &, KConfig \*) const : KConfig \*](kconfig.md#copyTo)
 - [deleteGroup(const QString &, KConfigBase::WriteConfigFlags)](kconfigbase.md#deleteGroup)

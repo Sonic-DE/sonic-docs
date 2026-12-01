@@ -7,7 +7,7 @@ description: "Wrapper for QClipboard."
 
 Wrapper for QClipboard. [More...](#details)
 
-- Import Statement: import org.kde.kquickcontrols.addons
+- Import Statement: import org.kde.kquickcontrolsaddons
 
 ## Detailed Description {#details}
 

@@ -14,7 +14,7 @@ parent: "kiconthemes/kiconloader"
 - [KIconEffect \*iconEffect() const](#iconEffect) (deprecated in 6.5)
 - [QStringList loadAnimated(const QString &name, KIconLoader::Group group, int size = 0) const](#loadAnimated) (deprecated in 6.5)
 - [QMovie \*loadMovie(const QString &name, KIconLoader::Group group, int size = 0, QObject \*parent = nullptr) const](#loadMovie) (deprecated in 6.5)
-- [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, int size = 0, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadScaledIcon-1) (deprecated in 6.31)
+- [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, int size, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadScaledIcon-1) (deprecated in 6.31)
 - [QString moviePath(const QString &name, KIconLoader::Group group, int size = 0) const](#moviePath) (deprecated in 6.5)
 
 ## Public Slots
@@ -73,7 +73,7 @@ Loads an animated icon.
 
 Returns A [QMovie](https://doc.qt.io/qt-6/qmovie.html) object. Can be null if not found or not valid. Ownership is passed to the caller. use [QMovie](https://doc.qt.io/qt-6/qmovie.html) API
 
-### \[deprecated in 6.31\] QPixmap KIconLoader::loadScaledIcon(const QString &*name*, KIconLoader::Group *group*, qreal *scale*, int *size* = 0, int *state* = KIconLoader::DefaultState, const QStringList &*overlays* = QStringList(), QString \**path\_store* = nullptr, bool *canReturnNull* = false) const {#loadScaledIcon-1}
+### \[deprecated in 6.31\] QPixmap KIconLoader::loadScaledIcon(const QString &*name*, KIconLoader::Group *group*, qreal *scale*, int *size*, int *state* = KIconLoader::DefaultState, const QStringList &*overlays* = QStringList(), QString \**path\_store* = nullptr, bool *canReturnNull* = false) const {#loadScaledIcon-1}
 
 This function is deprecated since 6.31. We strongly advise against using it in new code.
 

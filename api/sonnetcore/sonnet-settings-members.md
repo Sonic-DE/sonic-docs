@@ -25,6 +25,7 @@ This is the complete list of members for [Sonnet::Settings](sonnet-settings.md),
 - [dictionaryModel : QAbstractListModel\* const](sonnet-settings.md#dictionaryModel-prop)
 - [modified : bool](sonnet-settings.md#modified-prop)
 - [preferredLanguages : QStringList](sonnet-settings.md#preferredLanguages-prop)
+- [restore()](sonnet-settings.md#restore)
 - [save()](sonnet-settings.md#save)
 - [skipRunTogether : bool](sonnet-settings.md#skipRunTogether-prop)
 - [skipUppercase : bool](sonnet-settings.md#skipUppercase-prop)

@@ -24,7 +24,6 @@ Manage the "Recent Document Menu" entries displayed by applications such as Kick
 - [void add(const QUrl &url, const QString &desktopEntryName)](#add-2)
 - [void add(const QUrl &url, const QString &desktopEntryName, KRecentDocument::RecentDocumentGroups groups)](#add-3)
 - [void clear()](#clear)
-- [bool clearEntriesOldestEntries(int maxEntries)](#clearEntriesOldestEntries)
 - [int maximumItems()](#maximumItems)
 - [QList\<QUrl\> recentUrls()](#recentUrls)
 - [void removeApplication(const QString &desktopEntryName)](#removeApplication) (since 6.6)
@@ -89,8 +88,6 @@ Add a new item to the Recent Document menu, specifying the application to open i
 ### \[static\] void KRecentDocument::clear() {#clear}
 
 Clear the recent document menu of all entries.
-
-### \[static\] bool KRecentDocument::clearEntriesOldestEntries(int *maxEntries*) {#clearEntriesOldestEntries}
 
 ### \[static\] int KRecentDocument::maximumItems() {#maximumItems}
 

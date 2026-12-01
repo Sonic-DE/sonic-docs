@@ -15,6 +15,7 @@ This is the complete list of members for [KSvg::ImageSet](ksvg-imageset.md), inc
 - [basePathChanged(const QString &)](ksvg-imageset.md#basePathChanged)
 - [currentImageSetHasImage(const QString &) const : bool](ksvg-imageset.md#currentImageSetHasImage)
 - [filePath(const QString &) const : QString](ksvg-imageset.md#filePath)
+- [hasColors() const : bool](ksvg-imageset.md#hasColors)
 - [imagePath(const QString &) const : QString](ksvg-imageset.md#imagePath)
 - [imageSetChanged(const QString &)](ksvg-imageset.md#imageSetChanged)
 - [imageSetName : QString](ksvg-imageset.md#imageSetName-prop)

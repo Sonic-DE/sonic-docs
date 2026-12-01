@@ -27,6 +27,7 @@ Listens on a local socket. [More...](#details)
 - [QString errorString() const](#errorString)
 - [QString fullServerName() const](#fullServerName)
 - [bool listen(const QString &nameOrPath, Sonic::Ipc::Server::Access access, quint16 protocolVersion, qint64 maxPayload = defaultMaxPayload)](#listen)
+- [bool listenService(const QString &name, Sonic::Ipc::Server::Access access, quint16 protocolVersion, qint64 maxPayload = defaultMaxPayload)](#listenService)
 
 ## Signals
 
@@ -83,6 +84,10 @@ The socket's file path; callers that hand the socket to another uid chown this a
 Passes `nameOrPath` to [QLocalServer::listen](https://doc.qt.io/qt-6/qlocalserver.html#listen)() unchanged. Fails while another server answers on it, so a live server is never replaced; a stale socket file is removed and listened on.
 
 `access` says who may connect. Connections speak application protocol `protocolVersion` and reject payloads larger than `maxPayload` bytes.
+
+### bool Server::listenService(const QString &*name*, Sonic::Ipc::Server::Access *access*, quint16 *protocolVersion*, qint64 *maxPayload* = defaultMaxPayload) {#listenService}
+
+Listens as the service `name` (see Service) with `access`, `protocolVersion` and `maxPayload` as for [listen](sonic-ipc-server.md#listen)(). Takes the service's instance lock first and keeps it while the server exists, so a second copy of the program fails here and should exit.
 
 ### \[signal\] void Server::newConnection(Sonic::Ipc::Connection \**connection*) {#newConnection}
 

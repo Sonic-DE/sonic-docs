@@ -24,13 +24,13 @@ The [KMountPoint](kmountpoint.md) class provides information about mounted and u
 - [dev\_t deviceId() const](#deviceId)
 - [bool isEncryptedFs() const](#isEncryptedFs) (since 6.24)
 - [bool isOnNetwork() const](#isOnNetwork)
+- [bool isOnRemoteStorage() const](#isOnRemoteStorage) (since 6.32)
 - [bool isPseudoFs() const](#isPseudoFs) (since 6.24)
 - [quint64 mountId() const](#mountId) (since 6.24)
 - [QStringList mountOptions() const](#mountOptions)
 - [QString mountPoint() const](#mountPoint)
 - [QString mountType() const](#mountType)
 - [QString mountedFrom() const](#mountedFrom)
-- [bool probablySlow() const](#probablySlow)
 - [QString realDeviceName() const](#realDeviceName)
 - [bool testFileSystemFlag(KMountPoint::FileSystemFlag flag) const](#testFileSystemFlag)
 
@@ -118,6 +118,12 @@ This function was introduced in Qt 6.24.
 
 Returns `true` if this mount point represents a network filesystem (e.g. NFS, CIFS, etc.), otherwise returns `false`.
 
+### \[since 6.32\] bool KMountPoint::isOnRemoteStorage() const {#isOnRemoteStorage}
+
+Returns `true` if the filesystem is a network mount, an automounter or a FUSE filesystem not backed by a block device, `false` otherwise.
+
+This function was introduced in Qt 6.32.
+
 ### \[since 6.24\] bool KMountPoint::isPseudoFs() const {#isPseudoFs}
 
 Returns `true` if this mount points to a pseudo filesystem (e.g. devfs, proc, tmpfs, fuse, etc.), otherwise returns `false`.
@@ -155,10 +161,6 @@ Where this filesystem gets mounted from. This can refer to a device, a remote se
 This function gives a list of all possible mountpoints. (fstab)
 
 `infoNeeded` Flags that specify which additional information should be fetched.
-
-### bool KMountPoint::probablySlow() const {#probablySlow}
-
-Returns `true` if the filesystem is "probably" slow, e.g. a network mount, `false` otherwise.
 
 ### QString KMountPoint::realDeviceName() const {#realDeviceName}
 

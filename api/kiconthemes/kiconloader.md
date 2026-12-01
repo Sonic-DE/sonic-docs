@@ -36,7 +36,7 @@ Iconloader for KDE. [More...](#details)
 - [QString iconPath(const QString &name, int group\_or\_size, bool canReturnNull, qreal scale) const](#iconPath-1)
 - [QPixmap loadIcon(const QString &name, KIconLoader::Group group, int size = 0, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadIcon)
 - [QPixmap loadMimeTypeIcon(const QString &iconName, KIconLoader::Group group, int size = 0, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr) const](#loadMimeTypeIcon)
-- [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, const QSize &size = {}, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadScaledIcon)
+- [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, const QSize &size = QSize(0, 0), int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadScaledIcon)
 - [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, const QSize &size, int state, const QStringList &overlays, QString \*path\_store, bool canReturnNull, const std::optional\<KIconColors\> &colorScheme) const](#loadScaledIcon-2)
 - [QStringList queryIcons() const](#queryIcons) (since 6.11)
 - [QStringList queryIcons(int group\_or\_size, KIconLoader::Context context = KIconLoader::Any) const](#queryIcons-1)
@@ -305,7 +305,7 @@ Returns the [QPixmap](https://doc.qt.io/qt-6/qpixmap.html). Can not be null, the
 
 *See also* [drawOverlays](kiconloader-obsolete.md#drawOverlays)
 
-### QPixmap KIconLoader::loadScaledIcon(const QString &*name*, KIconLoader::Group *group*, qreal *scale*, const QSize &*size* = {}, int *state* = KIconLoader::DefaultState, const QStringList &*overlays* = QStringList(), QString \**path\_store* = nullptr, bool *canReturnNull* = false) const {#loadScaledIcon}
+### QPixmap KIconLoader::loadScaledIcon(const QString &*name*, KIconLoader::Group *group*, qreal *scale*, const QSize &*size* = QSize(0, 0), int *state* = KIconLoader::DefaultState, const QStringList &*overlays* = QStringList(), QString \**path\_store* = nullptr, bool *canReturnNull* = false) const {#loadScaledIcon}
 
 Loads an icon. It will try very hard to find an icon which is suitable. If no exact match is found, a close match is searched. If neither an exact nor a close match is found, a null pixmap or the "unknown" pixmap is returned, depending on the value of the `canReturnNull` parameter.
 
