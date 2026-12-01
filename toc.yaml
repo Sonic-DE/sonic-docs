@@ -305,6 +305,7 @@ sections:
     pages:
       developer/plasma/krunner/index: KRunner C++ plugins
       developer/plasma/krunner/metadata: KRunner metadata format
+      developer/plasma/krunner/ipc-runners: Runners in their own program
   SonicWin scripts and effects:
     pages:
       developer/plasma/kwin/index: SonicWin scripting tutorial

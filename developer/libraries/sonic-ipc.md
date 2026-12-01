@@ -4,7 +4,7 @@ description: Let SonicDE components talk to each other over Unix domain sockets 
 source_authors: [SonicDE contributors]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "sonic-frameworks-ipc (README.md, src/server.h, src/client.h, src/connection.h, src/frame.h), sonic-desktop-interface (applets/keyboardlayout/ipc/IpcProtocol.h), sonicde-builder (AGENTS.md); written from the code, not run"
+checked_against: "sonic-frameworks-ipc (README.md, src/server.h, src/client.h, src/connection.h, src/frame.h, src/service.h, SonicIpcMacros.cmake), sonic-desktop-interface (applets/keyboardlayout/ipc/IpcProtocol.h), sonicde-builder (AGENTS.md); written from the code, not run"
 ---
 
 # Sonic IPC
@@ -100,6 +100,51 @@ QString error;
 const std::optional<Sonic::Ipc::Frame> reply =
     Sonic::Ipc::Client::request(path, /*type*/ 1, payload, protocolVersion, 5000, &error);
 ```
+
+## Starting a service on demand
+
+A service is a server known by name, started the first time a client needs it and run once per user.
+It needs no D-Bus activation and no init system: the client starts the program itself.
+
+The program installs a service file, `sonic-ipc/services/<name>.service` in a data directory, whose
+`[Service]` group names the program in `Exec=`. In CMake, `sonic_ipc_install_service()` (from
+`find_package(SonicIpc)`) writes and installs it:
+
+```cmake
+sonic_ipc_install_service(NAME org.sonicde.example EXECUTABLE ${KDE_INSTALL_FULL_LIBEXECDIR}/example-service)
+```
+
+The program listens by name. `listenService()` takes the service's instance lock first and keeps it while
+the server exists, so a second copy fails there and should exit:
+
+```cpp
+auto *server = new Sonic::Ipc::Server(this);
+if (!server->listenService(QStringLiteral("org.sonicde.example"), Sonic::Ipc::Server::Access::User, protocolVersion)) {
+    return 1; // another copy is running, or the socket can't be created
+}
+```
+
+Clients use the name too. `Client::connectToService(name, startTimeoutMs)` starts the program when
+nobody listens and keeps trying until it connects or the time runs out. On a thread without an event
+loop, `Service::ensureRunning(name, timeoutMs, &error)` starts it and waits, and
+`Service::socketPath(name)` gives the socket for `Client::request()`:
+
+```cpp
+QString error;
+if (Sonic::Ipc::Service::ensureRunning(QStringLiteral("org.sonicde.example"), 3000, &error)) {
+    const auto reply = Sonic::Ipc::Client::request(Sonic::Ipc::Service::socketPath(QStringLiteral("org.sonicde.example")),
+                                                   /*type*/ 1, payload, protocolVersion, 1500, &error);
+}
+```
+
+- Clients that start the service at the same time start it once: one takes a start lock, and the others
+  see it starting.
+- `Service::isRunning(name)` and `Service::serviceFile(name)` tell whether it runs and which file starts it.
+- A service may exit when it's idle, for example after a few minutes without requests; the next client
+  starts it again.
+
+The launcher's file search runner is a complete example: see
+[Runners in their own program](../plasma/krunner/ipc-runners.md).
 
 ## Converting a D-Bus interface
 

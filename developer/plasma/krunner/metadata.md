@@ -5,7 +5,7 @@ source_url: https://develop.kde.org/docs/plasma/krunner/metadata/
 source_authors: [Alexander Lohnau, Carl Schwan, Joshua Wug, Marius P, Nate Graham, Nicolas Fella, Thiago Sueto]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "dbusrunner, runnermanager and kpluginmetadata_utils_p.h in sonic-frameworks-runner; the org.kde.krunner1 interface; read from code, no D-Bus runner was run"
+checked_against: "dbusrunner, ipcrunner, runnermanager and kpluginmetadata_utils_p.h in sonic-frameworks-runner; the org.kde.krunner1 interface; read from code, no D-Bus runner was run"
 ---
 
 # KRunner metadata format
@@ -38,6 +38,14 @@ KRunner then has to decide which match to show. To say your matches are less rel
     "X-Plasma-Runner-Weak-Results": true
 }
 ```
+
+## Sonic IPC runner properties
+
+A runner can be a separate program reached over Sonic IPC; see [Runners in their own program](ipc-runners.md). Its metadata is a `.desktop` file in the `krunner/ipcplugins` data directory.
+
+- `X-Plasma-API=SonicIpc` marks it as such a runner.
+- `X-Sonic-Ipc-Service` names the Sonic IPC service the program provides.
+- `X-Sonic-Runner-Debounce-Ms` makes the launcher wait until the user has stopped typing for that many milliseconds before it sends a query. Queries replaced in the meantime are never sent.
 
 ## D-Bus runner properties
 
