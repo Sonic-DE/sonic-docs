@@ -50,6 +50,8 @@ different QDoc, Qt documentation, QDoc templates or converter redoes what they a
 | `--output DIR` | Write the reference here instead of the sonic-docs checkout. The folder must be empty or hold an earlier reference. |
 | `--work DIR` | Where indexes, DocBook, Markdown and logs go (default `state/api-docs`). |
 | `--build-root DIR` | The builds to read (default `build/sonicde`). |
+| `--model FILE` | The resolved build (default `state/model.json`). Only its packages are documented, so the build directory a retired package leaves behind is skipped. A module this machine doesn't build keeps its published pages while a package in the model still documents it, and leaves the reference only once none does. Without a model nothing is removed. |
+| `--src-root DIR` | The package checkouts (default `src`), which tell what each package in the model documents. |
 | `--kde-docs DIR` | The QDoc templates used for `$KDE_DOCS` in the `.qdocconf` files. By default `$KDE_DOCS`, else Qt's templates with SonicDE's `config/qdoc/module-use.qdocinc`. |
 | `--converter PATH` | The `docbook2markdown6` to run. By default the one built in this checkout, else an installed one. |
 | `--jobs N`, `-j N` | How many modules to process at once. |
