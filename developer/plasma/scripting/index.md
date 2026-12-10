@@ -87,6 +87,19 @@ qdbus org.sonicde.sonicshell /SonicShell org.sonicde.SonicShell.evaluateScript "
 
 If the script fails, the call returns an error, and anything it printed before that is lost.
 
+### Programs written for Plasma
+
+The shell also answers to the D-Bus names that KDE Plasma's shell uses, so programs and scripts that call it by those names don't need changes:
+
+| Object | SonicDE | Plasma |
+| --- | --- | --- |
+| Service | `org.sonicde.sonicshell` | `org.kde.plasmashell` |
+| Shell | `/SonicShell`, `org.sonicde.SonicShell` | `/PlasmaShell`, `org.kde.PlasmaShell` |
+| On-screen display | `/org/sonicde/osdService`, `org.sonicde.osdService` | `/org/kde/osdService`, `org.kde.osdService` |
+| Space reserved by docks | `/StrutManager`, `org.sonicde.SonicShell.StrutManager` | `/StrutManager`, `org.kde.PlasmaShell.StrutManager` |
+
+SonicDE 6.8.2 answers only to the SonicDE names. A program that has to support it can check whether `org.sonicde.sonicshell` is on the session bus, and use the SonicDE names if it is. Use the SonicDE names in new programs made for SonicDE.
+
 ## Default widget settings from a global theme
 
 A global theme can contain scripts that change the default configuration of widgets, so that distributions and system integrators can set up the desktop differently.

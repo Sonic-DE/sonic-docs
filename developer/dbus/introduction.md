@@ -57,7 +57,7 @@ A **service** is an application's connection to a bus.
 
 In the D-Bus specification a service is a "well-known" [bus name](https://dbus.freedesktop.org/doc/dbus-specification.html#message-protocol-names). Despite the term, bus names are names of connections on a bus, not names of buses. These pages say *service*, as Qt's documentation does.
 
-Service names are kept unique by using reverse domain names. SonicDE's own names use `org.sonicde`, such as the desktop shell, `org.sonicde.sonicshell`. Services inherited from KDE keep their `org.kde` names for now, so that applications written for KDE keep working: the screen locker, for example, registers `org.kde.screensaver` on the session bus (as well as the standard `org.freedesktop.ScreenSaver`).
+Service names are kept unique by using reverse domain names. SonicDE's own names use `org.sonicde`, such as the desktop shell, `org.sonicde.sonicshell`. Services inherited from KDE keep their `org.kde` names for now, so that applications written for KDE keep working: the screen locker, for example, registers `org.kde.screensaver` on the session bus (as well as the standard `org.freedesktop.ScreenSaver`). The desktop shell answers to its Plasma name too, `org.kde.plasmashell`; see [Desktop scripting](../plasma/scripting/index.md#programs-written-for-plasma).
 
 Name your services after your organization's or application's domain. If your domain is `awesomeapps.org` and your application is `wickedwidget`, a good service name is `org.awesomeapps.wickedwidget`.
 
