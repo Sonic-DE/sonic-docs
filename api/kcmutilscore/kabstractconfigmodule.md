@@ -35,16 +35,13 @@ Base class for QML and QWidgets config modules. This class was introduced in Qt 
 - [KAbstractConfigModule(QObject \*parent, const KPluginMetaData &metaData)](#KAbstractConfigModule)
 - [QString authActionName() const](#authActionName)
 - [KAbstractConfigModule::Buttons buttons() const](#buttons)
-- [void defaults()](#defaults)
 - [bool defaultsIndicatorsVisible() const](#defaultsIndicatorsVisible)
 - [QString description() const](#description)
-- [void load()](#load)
 - [KPluginMetaData metaData() const](#metaData)
 - [QString name() const](#name)
 - [bool needsAuthorization() const](#needsAuthorization)
 - [bool needsSave() const](#needsSave)
 - [bool representsDefaults() const](#representsDefaults)
-- [void save()](#save)
 - [void setAuthActionName(const QString &action)](#setAuthActionName)
 - [void setButtons(const KAbstractConfigModule::Buttons btn)](#setButtons)
 - [void setDefaultsIndicatorsVisible(bool visible)](#setDefaultsIndicatorsVisible)
@@ -52,6 +49,12 @@ Base class for QML and QWidgets config modules. This class was introduced in Qt 
 - [void setRepresentsDefaults(bool defaults)](#setRepresentsDefaults)
 - [void setSupportsInstantApply(bool supported)](#setSupportsInstantApply) (since 6.16)
 - [bool supportsInstantApply() const](#supportsInstantApply) (since 6.16)
+
+## Public Slots
+
+- [void defaults()](#defaults)
+- [void load()](#load)
+- [void save()](#save)
 
 ## Signals
 
@@ -210,7 +213,7 @@ Emitted when the buttons to display have changed.
 
 > **Note:** Notifier signal for property [buttons](kabstractconfigmodule.md#buttons-prop).
 
-### \[virtual\] void KAbstractConfigModule::defaults() {#defaults}
+### \[virtual slot\] void KAbstractConfigModule::defaults() {#defaults}
 
 Sets the configuration to default values.
 
@@ -236,7 +239,7 @@ Returns the description of the config module.
 
 > **Note:** Getter function for property [description](kabstractconfigmodule.md#description-prop).
 
-### \[virtual\] void KAbstractConfigModule::load() {#load}
+### \[virtual slot\] void KAbstractConfigModule::load() {#load}
 
 Loads the configuration data into the module.
 
@@ -292,7 +295,7 @@ Emitted when the state of the modules contents has changed in a way that it migh
 
 > **Note:** Notifier signal for property [representsDefaults](kabstractconfigmodule.md#representsDefaults-prop).
 
-### \[virtual\] void KAbstractConfigModule::save() {#save}
+### \[virtual slot\] void KAbstractConfigModule::save() {#save}
 
 The save method stores the config information as shown in the user interface in the config files.
 
