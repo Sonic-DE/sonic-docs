@@ -61,7 +61,7 @@ target_link_libraries(myactionplugin KF5::KIOWidgets)
 
 > **Note:** The plugin should be installed in the "kf5/kfileitemaction" subfolder of $QT\_PLUGIN\_PATH.
 
-> **Note:** If the plugin has a lower priority and should show up in the "Actions" submenu, you can set the X-KDE-Show-In-Submenu property to true.
+> **Note:** With the X-KDE-Show-In-Submenu property set to true, the plugin's actions are listed with the service menu actions instead of after them.
 
 ## Member Function Documentation {#member-function-documentation}
 

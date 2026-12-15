@@ -86,7 +86,7 @@ This methods adds additional actions to the menu.
 
 `sources` sources from which the actions should be fetched. By default all sources are used.
 
-`additionalActions` additional actions that should be added to the "Actions" submenu or top level menu if there are less than three entries in total.
+`additionalActions` additional actions that should be added to the menu, before the service and plugin actions.
 
 `excludeList` list of action names or plugin ids that should be excluded
 

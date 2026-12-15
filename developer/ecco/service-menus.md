@@ -168,7 +168,7 @@ Icon=preferences-desktop-wallpaper
 Exec=plasma-apply-wallpaperimage --fill-mode preserveAspectFit %f
 ```
 
-By default, entries go in an "Actions" submenu when there are several, and at the top level when there are very few. To always show your menu at the top level, add `X-KDE-Priority=TopLevel` to the `Desktop Entry` group.
+Entries always go straight into the context menu; SonicDE has no "Actions" submenu. They're listed with Ecco's own extra actions. To list your entries after those instead, add `X-KDE-Priority=TopLevel` to the `Desktop Entry` group.
 
 ## Advanced properties
 

@@ -237,9 +237,9 @@ Ecco also offers a quick way to change a **single** association. Right-click the
 
 The same works on a folder, for instance to choose a different file manager or add another image viewer to the possible associations.
 
-### The Actions submenu
+### Extra actions in the right-click menu
 
-The **Actions** submenu opens up more things you can do from Ecco. Some actions only appear when they apply to the selected file. An application's `.desktop` file in `/usr/share/applications` defines which actions apply to a type of file, and extra ones can be added in Ecco's [Context Menu settings](ecco.md#context-menu). Which actions you see depends on the software you have installed.
+The right-click menu lists more things you can do from Ecco, such as **Open Terminal Here**, right in the menu, however many there are. Some actions only appear when they apply to the selected file. An application's `.desktop` file in `/usr/share/applications` defines which actions apply to a type of file, and extra ones can be added in Ecco's [Context Menu settings](ecco.md#context-menu). Which actions you see depends on the software you have installed.
 
 ### Show your recent files at startup
 
