@@ -30,7 +30,7 @@ Testing a playback device shows its speakers. **Click on any speaker to test sou
 
 The menu at the top of the module also has:
 
-- **Rename Devices…** to give your devices your own names. **Save** applies them, which restarts audio services and interrupts applications playing audio.
+- **Rename Devices…** to give your devices your own names. **Save** applies them, which restarts audio services and interrupts applications playing audio. If SonicDE can't restart them, the page says so and the new names are used from your next login.
 - **Configure Volume Controls…** to set the volume controls and on-screen displays. See [Volume controls](#volume-controls).
 - **Configure…**, with **Add virtual output device for simultaneous output on all local sound cards** and **Automatically switch all running streams when a new output becomes available**. These need the matching PulseAudio module.
 
