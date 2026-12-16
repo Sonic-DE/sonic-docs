@@ -5,7 +5,7 @@ source_url: https://develop.kde.org/docs/plasma/widget/examples/
 source_authors: [Alexander Hau, Alexander Lohnau, Carl Schwan, Chris Holland, Christoph Dreier, Claudius Ellsel, David Edmundson, Florian Ruechel, Fushan Wen, Johannes Zarl-Zierl, Joshua Goins, Kunda Ki, Marco Martin, Mariusz Libera, Michael Pyne, Mikhail Zolotukhin, Nate Graham, Nicolas Fella, Parth Dhiman, Paul Brown, Plata Hill, Raresh Rus, Rony Bou Moujahed, Thiago Sueto, Tino Lorenz, Tobias Fella, Yaron Shahrabani, Zren (Chris Holland), ivan tkachenko, yaniss khima]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "fuzzy-clock and kickoff applets, org.kde.plasma.clock, org.kde.iconthemes and org.kde.plasma.plasma5support QML modules, the time data engine in sonic-plasma5-support-library; examples checked with qmllint"
+checked_against: "fuzzy-clock and kickoff applets, org.kde.plasma.clock and org.kde.iconthemes QML modules; examples checked with qmllint"
 ---
 
 # Widget examples
@@ -304,45 +304,6 @@ PlasmoidItem {
     }
 }
 ```
-
-## Solar data source
-
-Data engines share data between widgets. They now come from `sonic-plasma5-support-library`, through `Plasma5Support.DataSource`.
-
-The `time` data engine provides the sun's [azimuth](https://en.wikipedia.org/wiki/Azimuth), [zenith](https://en.wikipedia.org/wiki/Zenith) and "corrected elevation" for a longitude and latitude at a specific time of day. Ask for a source name like the following, here for Toronto, Canada:
-
-```text
-UTC-04:00|Solar|Latitude=43.68|Longitude=79.63|DateTime=2021-03-23T19:00:00
-```
-
-```qml
-import QtQuick
-import org.kde.plasma.plasma5support as Plasma5Support
-import org.kde.plasma.plasmoid
-
-PlasmoidItem {
-    Plasma5Support.DataSource {
-        id: dataSource
-        readonly property string source: "UTC-04:00|Solar|Latitude=43.68|Longitude=79.63|DateTime=2021-03-23T19:00:00"
-        engine: "time"
-        connectedSources: [source]
-        onNewData: (sourceName, data) => console.log("Corrected Elevation", data["Corrected Elevation"])
-    }
-}
-```
-
-The data holds these keys:
-
-| Type | Key | Value |
-| --- | --- | --- |
-| `double` | `Azimuth` | 69.6342657428925 |
-| `double` | `Corrected Elevation` | -18.092120068676486 |
-| `QDateTime` | `DateTime` | Tue Mar 23 19:00:00 2021 |
-| `int` | `Offset` | UTC-04:00 |
-| `QString` | `Timezone` | UTC-04:00 |
-| `QString` | `Timezone Abbreviation` | UTC-04:00 |
-| `QString` | `Timezone City` | UTC-04:00 |
-| `double` | `Zenith` | 108.10976492154272 |
 
 ## Avoid widget resize on text change
 

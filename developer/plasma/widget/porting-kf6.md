@@ -5,7 +5,7 @@ source_url: https://develop.kde.org/docs/plasma/widget/porting_kf6/
 source_authors: [Alexander Hau, Alexander Lohnau, Carl Schwan, Chris Holland, Christoph Dreier, Claudius Ellsel, David Edmundson, Florian Ruechel, Fushan Wen, Johannes Zarl-Zierl, Joshua Goins, Kunda Ki, Marco Martin, Mariusz Libera, Michael Pyne, Mikhail Zolotukhin, Nate Graham, Nicolas Fella, Parth Dhiman, Paul Brown, Plata Hill, Raresh Rus, Rony Bou Moujahed, Thiago Sueto, Tino Lorenz, Tobias Fella, Yaron Shahrabani, Zren (Chris Holland), ivan tkachenko, yaniss khima]
 license: CC BY-SA 4.0
 license_url: https://creativecommons.org/licenses/by-sa/4.0/
-checked_against: "Applet, PlasmoidItem and packages.cpp (sonic-interface-libraries), KSvg, Plasma5Support, KItemModels and KCMUtils QML modules, Kirigami units; new-API examples checked with qmllint"
+checked_against: "Applet, PlasmoidItem and packages.cpp (sonic-interface-libraries), KSvg, KItemModels and KCMUtils QML modules, Kirigami units; new-API examples checked with qmllint"
 ---
 
 # Porting widgets to KF6
@@ -190,18 +190,11 @@ KSvg.SvgItem {
 }
 ```
 
-### New Plasma5Support library
+### Data engines are gone
 
-Some parts of Plasma Framework have moved to Plasma5Support, such as types for the Data Engines system.
+`PlasmaCore.DataSource` and `PlasmaCore.DataModel` have no replacement in SonicDE. KDE moved them to its Plasma5Support library, which SonicDE doesn't ship, so a widget that imports `org.kde.plasma.plasma5support` won't load.
 
-Their new import is:
-
-```import org.kde.plasma.plasma5support as Plasma5Support```
-
-| Plasma 5                | Plasma 6          |
-|-------------------------|-------------------|
-| PlasmaCore.DataSource   | Plasma5Support.DataSource          |
-| PlasmaCore.DataModel      | Plasma5Support.DataModel      |
+Port such a widget to a dedicated API instead. For the `time` engine, use `Clock` from `org.kde.plasma.clock` (see [A clock](examples.md#a-clock)). For other engines, such as running commands, give the widget a small C++ QML module of its own.
 
 ### New Actions API
 

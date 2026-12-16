@@ -24,7 +24,7 @@ Because of the kpackage format, symlinks can no longer be used to load a global 
 
 Various QML imports have been renamed, so existing Plasma 5 theme QML files need to be edited accordingly. The [sonic-workspace](https://github.com/Sonic-DE/sonic-workspace) and [sonic-silver](https://github.com/Sonic-DE/sonic-silver) repositories have current examples.
 
-Notable changes are `QtGraphicalEffects` becoming `Qt5Compat.GraphicalEffects`, and `PlasmaCore.DataSource` becoming `org.kde.plasma.plasma5support.DataSource`, but there are many others.
+Notable changes are `QtGraphicalEffects`, which you replace with `MultiEffect` from `QtQuick.Effects` (SonicDE doesn't use Qt 5 Compat's `Qt5Compat.GraphicalEffects`), and `PlasmaCore.DataSource`, which has no replacement because SonicDE doesn't ship data engines, but there are many others.
 
 ## Changes for desktop layout scripts
 
