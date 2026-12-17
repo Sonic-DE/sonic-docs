@@ -29,7 +29,13 @@ The details page of an account has these fields:
 - **Account type:** **Standard** or **Administrator**. An administrator can only be made a standard user while there's at least one other administrator account.
 - **Email address:** The person's email address.
 
-**Change Password** opens a dialog where you type the new password into **Password** and **Confirm password**, then click **Set Password**. When you change your own password and you have a default wallet, the module asks **Change Wallet Password?**, because the wallet that stores your passwords for wireless networks and other encrypted resources is locked with its own password. **Change Wallet Password** sets it to match, and **Leave Unchanged** keeps it as it is.
+**Change Password** opens a dialog where you type the new password into **Password** and **Confirm password**, then click **Set Password**.
+
+Your saved passwords, such as those for wireless networks, are in a [wallet](../applications/kde-wallet.md) that has a password too. When you change your own password:
+
+- If your login password opened the wallet when you logged in, the wallet gets the new password as well, and keeps opening by itself.
+- If the wallet has a password of its own, it's left alone.
+- If the module can't tell, for example because the wallet is closed, it asks **Change Wallet Password?**. **Change Wallet Password** lets you set it to match, and **Leave Unchanged** keeps it as it is.
 
 ## Changing the picture
 

@@ -42,7 +42,9 @@ If your wallet's password is the same as your account password, the wallet can o
 - It's a classic wallet, because a GPG wallet doesn't use a password.
 - You typed your password to log in. With automatic login there's no password to use, so the wallet asks you when it's first needed.
 
-Changing your account password doesn't change the wallet's password. Change both, so they still match.
+When your login password opened the wallet, changing your own password on the [Users](../settings/users.md) page of System Settings changes the wallet's password too, so it keeps opening by itself. A wallet with a password of its own is left alone.
+
+Changing your account password any other way, such as with `passwd` in a terminal, doesn't change the wallet's password. Change both, so they still match.
 
 The module needs the `socat` program. It only acts in graphical sessions, and never for the root user.
 
