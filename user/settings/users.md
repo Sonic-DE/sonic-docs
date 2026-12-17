@@ -29,7 +29,7 @@ The details page of an account has these fields:
 - **Account type:** **Standard** or **Administrator**. An administrator can only be made a standard user while there's at least one other administrator account.
 - **Email address:** The person's email address.
 
-**Change Password** opens a dialog where you type the new password into **Password** and **Confirm password**, then click **Set Password**.
+**Change Password** opens a dialog where you type the new password into **Password** and **Confirm password**, then click **Set Password**. If your system asks for an administrator's password first and nobody answers in time, that prompt closes and your password stays as it was.
 
 Your saved passwords, such as those for wireless networks, are in a [wallet](../applications/kde-wallet.md) that has a password too. When you change your own password:
 
