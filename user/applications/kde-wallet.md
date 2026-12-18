@@ -44,6 +44,8 @@ If your wallet's password is the same as your account password, the wallet can o
 
 When your login password opened the wallet, changing your own password on the [Users](../settings/users.md) page of System Settings changes the wallet's password too, so it keeps opening by itself. A wallet with a password of its own is left alone.
 
+If logging in doesn't open the wallet, for example because your login password was changed with another tool or by an administrator, a dialog asks for the wallet's old password once after you log in. **Switch** makes the wallet open with your login password from then on. **Keep Separate Password** leaves the wallet's password as it is, and you won't be asked again.
+
 Changing your account password any other way, such as with `passwd` in a terminal, doesn't change the wallet's password. Change both, so they still match.
 
 The module needs the `socat` program. It only acts in graphical sessions, and never for the root user.
