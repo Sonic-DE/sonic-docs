@@ -62,7 +62,7 @@ You can also control when windows are brought to the front. Make sure at least o
 
 ### Multiscreen behavior
 
-**Separate screen focus** limits focus operations to the active screen. For example, when you close a window, the next window to receive focus is on the active screen, even if a more recently used one is on another screen. This only appears when more than one screen is connected.
+**Separate screen focus** limits focus operations to the active screen. For example, when you close a window, the next window to receive focus is on the active screen, even if a more recently used one is on another screen. It's off by default, so focus goes back to the window you used before, on any screen. This only appears when more than one screen is connected.
 
 ## Titlebar Actions
 
