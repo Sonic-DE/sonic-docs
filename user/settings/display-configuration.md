@@ -41,7 +41,7 @@ With more than one screen, **Edit Arrangement** lets you **Drag screens to re-ar
 
 ## Global settings
 
-- **Global scale:** Makes everything on the screen bigger or smaller, with a slider and a box where you can type a percentage. After you apply it, the module explains that the change takes effect once the computer restarts, and offers a **Restart** button. If you pick a value that isn't a multiple of 25%, a note explains that it's limited to multiples of 6.25% to avoid visual glitches.
+- **Global scale:** Makes everything on the screen bigger or smaller, from 75% to 300%, with a slider and a box where you can type a percentage. Below 100%, the desktop is drawn larger and shrunk to fit each screen, so it takes effect straight away and looks slightly softer. If your graphics driver can't do this, as in some virtual machines, the scale starts at 100%. Other changes take effect once the computer restarts: the module says so after you apply them and offers a **Restart** button. If you pick a value that isn't a multiple of 25%, a note explains that it's limited to multiples of 6.25% to avoid visual glitches.
 
 ## The Display Configuration widget
 
