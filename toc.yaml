@@ -144,7 +144,6 @@ sections:
       user/settings/background-services: Background Services
       user/settings/bluetooth: Bluetooth
       user/settings/colors: Colors
-      user/settings/connection-preferences: Connection Preferences
       user/settings/date-time: Date & Time
       user/settings/compositor: Compositor
       user/settings/display-configuration: Display Configuration

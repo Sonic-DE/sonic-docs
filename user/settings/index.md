@@ -64,7 +64,7 @@ The modules you see depend on what's installed and on your hardware.
 
 ### Networking
 
-- **Wi-Fi & Internet:** [Wi-Fi & Networking](wifi-networking.md) (with [VPN connections](vpn.md)), [Connection Preferences](connection-preferences.md), [Proxy](proxy.md), [Firewall](firewall.md)
+- **Wi-Fi & Internet:** [Wi-Fi & Networking](wifi-networking.md) (with [VPN connections](vpn.md)), [Proxy](proxy.md), [Firewall](firewall.md)
 - [Online Accounts](online-accounts.md)
 
 ### Appearance & Style
