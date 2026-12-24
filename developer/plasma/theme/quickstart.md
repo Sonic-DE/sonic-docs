@@ -105,14 +105,8 @@ create a new theme.
 * If you created separate themes that do not require compositing/desktop effects (SVGs in the `opaque/` folder), remember
 to test your theme with compositing turned off (this can be toggled with the keyboard shortcut `Alt+Shift+F12`). See [Opaque Folder](elements.md#opaque-folder) for details.
 
-When you update the theme, you need to battle with the theme caches. To make sure
-you are running the latest version of your theme after updating its files, clear the cache:
-
-```
-rm ~/.cache/plasma_theme_*.kcache ~/.cache/ksvg-elements*
-```
-
-Then restart the shell. The easiest way to do so is by opening KRunner with `Alt + Space` and running:
+Theme images are cached in memory only, so after updating your theme's files, restart the
+shell to see them. The easiest way to do so is by opening KRunner with `Alt + Space` and running:
 
 ```
 sonicshell --replace
