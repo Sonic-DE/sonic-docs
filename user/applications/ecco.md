@@ -10,7 +10,7 @@ checked_against: "sonic-ecco e905af7d5 (dolphinui.rc, dolphinmainwindow.cpp, dol
 
 # Ecco file manager
 
-Ecco is SonicDE's default file manager. It concentrates on one task, managing files, and its interface is designed around it. The application launcher lists it as **Dolphin** (File Manager), and its window and settings use the name Dolphin too; its command is `dolphin`.
+Ecco is SonicDE's default file manager. It concentrates on one task, managing files, and its interface is designed around it. The application launcher lists it as **Ecco** (File Manager); its command is `dolphin`.
 
 Please report problems and feature requests in the [Ecco issue tracker](https://github.com/Sonic-DE/sonic-ecco/issues).
 
@@ -236,7 +236,7 @@ Ecco distinguishes two kinds of settings:
 
 ### The settings dialog
 
-Open it with **Settings > Configure Dolphin…**, or the same item in the menu button. The settings are divided into groups which are listed on the left of the dialog.
+Open it with **Settings > Configure Ecco…**, or the same item in the menu button. The settings are divided into groups which are listed on the left of the dialog.
 
 #### Interface
 
@@ -251,7 +251,7 @@ This group has five tabs.
   - Rebooting with Ecco open restores the session when the system comes back.
   - Launching Ecco with locations shows those locations instead.
   - If Ecco is already running and a new window is opened, the new window shows a single tab with the location that was visible in the existing window.
-- **Keep a single Dolphin window, opening new folders in tabs** controls whether a folder opened from another application opens in a new tab of the running window or in a new window.
+- **Keep a single Ecco window, opening new folders in tabs** controls whether a folder opened from another application opens in a new tab of the running window or in a new window.
 - **Show full path in title bar** makes it easy to distinguish folders with the same name.
 - **Show filter bar** controls whether the [filter bar](#filtering-files) is shown at startup.
 - **Always show tab bar** and **Show close button on tabs** control the tab bar.
