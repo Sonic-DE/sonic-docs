@@ -9,7 +9,7 @@ parent: "kcoreaddons/kjobtrackerinterface"
 This is the complete list of members for [KJobTrackerInterface](kjobtrackerinterface.md), including inherited members.
 
 - [KJobTrackerInterface(QObject \*)](kjobtrackerinterface.md#KJobTrackerInterface)
-- [description(KJob \*, const QString &, const QPair\<QString, QString\> &, const QPair\<QString, QString\> &)](kjobtrackerinterface.md#description)
+- [description(KJob \*, const QString &, const std::pair\<QString, QString\> &, const std::pair\<QString, QString\> &)](kjobtrackerinterface.md#description)
 - [finished(KJob \*)](kjobtrackerinterface.md#finished)
 - [infoMessage(KJob \*, const QString &)](kjobtrackerinterface.md#infoMessage)
 - [percent(KJob \*, unsigned long)](kjobtrackerinterface.md#percent)

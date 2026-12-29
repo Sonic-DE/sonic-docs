@@ -29,7 +29,7 @@ Stand-alone implementation of the Kate syntax highlighting engine. [More...](#de
 - [Definition(KSyntaxHighlighting::Definition &&other)](#Definition-1)
 - [QStringList alternativeNames() const](#alternativeNames) (since 6.1)
 - [QString author() const](#author)
-- [QList\<QPair\<QChar, QString\>\> characterEncodings() const](#characterEncodings)
+- [QList\<std::pair\<QChar, QString\>\> characterEncodings() const](#characterEncodings)
 - [QList\<QString\> extensions() const](#extensions)
 - [QString filePath() const](#filePath)
 - [bool foldingEnabled() const](#foldingEnabled)
@@ -46,7 +46,7 @@ Stand-alone implementation of the Kate syntax highlighting engine. [More...](#de
 - [QStringList keywordLists() const](#keywordLists)
 - [QString license() const](#license)
 - [QList\<QString\> mimeTypes() const](#mimeTypes)
-- [QPair\<QString, QString\> multiLineCommentMarker() const](#multiLineCommentMarker)
+- [std::pair\<QString, QString\> multiLineCommentMarker() const](#multiLineCommentMarker)
 - [QString name() const](#name)
 - [int priority() const](#priority)
 - [QString section() const](#section)
@@ -146,7 +146,7 @@ Name and email of the author of this syntax definition.
 
 > **Note:** Getter function for property [author](ksyntaxhighlighting-definition.md#author-prop).
 
-### QList\<QPair\<QChar, QString\>\> Definition::characterEncodings() const {#characterEncodings}
+### QList\<std::pair\<QChar, QString\>\> Definition::characterEncodings() const {#characterEncodings}
 
 Returns a list of character/string mapping that can be used for spell checking. This is useful for instance when spell checking LaTeX, where the string "{A} represents the character Ä.
 
@@ -260,7 +260,7 @@ License of this syntax definition.
 
 Mime types associated with this syntax definition.
 
-### QPair\<QString, QString\> Definition::multiLineCommentMarker() const {#multiLineCommentMarker}
+### std::pair\<QString, QString\> Definition::multiLineCommentMarker() const {#multiLineCommentMarker}
 
 Returns the markers that start and end multiline comments. For instance, in XML this is defined as "\<!–" and "–\>".
 

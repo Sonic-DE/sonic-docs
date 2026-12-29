@@ -63,6 +63,10 @@ A KIO job that retrieves the total and available size of a filesystem.
 
 Worker that forwards to other workers.
 
+### class [FuseMountJob](kio-fusemountjob.md)
+
+[FuseMountJob](kio-fusemountjob.md) makes a URL reachable through a local path using kio-fuse.
+
 ### class [Job](kio-job.md)
 
 ### class [JobUiDelegateExtension](kio-jobuidelegateextension.md)

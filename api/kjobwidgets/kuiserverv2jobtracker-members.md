@@ -9,7 +9,7 @@ parent: "kjobwidgets/kuiserverv2jobtracker"
 This is the complete list of members for [KUiServerV2JobTracker](kuiserverv2jobtracker.md), including inherited members.
 
 - [KUiServerV2JobTracker(QObject \*)](kuiserverv2jobtracker.md#KUiServerV2JobTracker)
-- [description(KJob \*, const QString &, const QPair\<QString, QString\> &, const QPair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
+- [description(KJob \*, const QString &, const std::pair\<QString, QString\> &, const std::pair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
 - [finished(KJob \*)](../kcoreaddons/kjobtrackerinterface.md#finished)
 - [infoMessage(KJob \*, const QString &)](../kcoreaddons/kjobtrackerinterface.md#infoMessage)
 - [percent(KJob \*, unsigned long)](../kcoreaddons/kjobtrackerinterface.md#percent)

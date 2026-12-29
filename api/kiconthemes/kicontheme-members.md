@@ -30,6 +30,7 @@ This is the complete list of members for [KIconTheme](kicontheme.md), including 
 - [isValid() const : bool](kicontheme.md#isValid)
 - [list() : QStringList](kicontheme.md#list)
 - [name() const : QString](kicontheme.md#name)
+- [queryIconNames() const : QSet\<QString\>](kicontheme.md#queryIconNames)
 - [queryIcons() const : QStringList](kicontheme.md#queryIcons)
 - [queryIcons(int, KIconLoader::Context) const : QStringList](kicontheme.md#queryIcons-1)
 - [queryIconsByContext(int, KIconLoader::Context) const : QStringList](kicontheme.md#queryIconsByContext)

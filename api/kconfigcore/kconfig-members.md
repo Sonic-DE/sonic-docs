@@ -37,4 +37,7 @@ This is the complete list of members for [KConfig](kconfig.md), including inheri
 - [setLocale(const QString &) : bool](kconfig.md#setLocale)
 - [setMainConfigName(const QString &)](kconfig.md#setMainConfigName)
 - [setReadDefaults(bool)](kconfig.md#setReadDefaults)
-- [sync() : bool](kconfigbase.md#sync)
+- [syncLater()](kconfig.md#syncLater)
+- [syncLater()](kconfigbase.md#syncLater)
+- [syncNow() : bool](kconfig.md#syncNow)
+- [syncNow() : bool](kconfigbase.md#syncNow)

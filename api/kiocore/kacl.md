@@ -65,13 +65,13 @@ Copy ctor
 
 ### ACLGroupPermissionsList KACL::allGroupPermissions() const {#allGroupPermissions}
 
-Returns the list of all group permission entries. Each entry consists of a name/permissions pair. This is a [QPair](https://doc.qt.io/qt-6/qpair.html#QPair-typedef), therefore access is provided via the .first and .next members. Returns the list of all group permission entries.
+Returns the list of all group permission entries. Each entry consists of a name/permissions pair. This is a std::pair, therefore access is provided via the .first and .second members. Returns the list of all group permission entries.
 
 *See also* [setAllGroupPermissions](kacl.md#setAllGroupPermissions)()
 
 ### ACLUserPermissionsList KACL::allUserPermissions() const {#allUserPermissions}
 
-Returns the list of all group permission entries. Each entry consists of a name/permissions pair. This is a [QPair](https://doc.qt.io/qt-6/qpair.html#QPair-typedef), therefore access is provided via the .first and .next members. Returns the list of all group permission entries.
+Returns the list of all group permission entries. Each entry consists of a name/permissions pair. This is a std::pair, therefore access is provided via the .first and .second members. Returns the list of all group permission entries.
 
 *See also* [setAllUserPermissions](kacl.md#setAllUserPermissions)()
 

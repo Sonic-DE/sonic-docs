@@ -136,6 +136,10 @@
                     "IconTitleSubtitle"
                 ],
                 [
+                    "kirigami/qml-org-kde-kirigami-delegates-icontitlesubtitlewithactions",
+                    "IconTitleSubtitleWithActions"
+                ],
+                [
                     "kirigami/qml-org-kde-kirigami-delegates-radiosubtitledelegate",
                     "RadioSubtitleDelegate"
                 ],
@@ -206,6 +210,10 @@
                 [
                     "kirigami/qml-org-kde-kirigami-forms-formseparator",
                     "FormSeparator"
+                ],
+                [
+                    "kirigami/qml-org-kde-kirigami-forms-gridformgroup",
+                    "GridFormGroup"
                 ],
                 [
                     "kirigami/qml-org-kde-kirigami-globaldrawer",
@@ -340,6 +348,10 @@
                     "MnemonicData"
                 ],
                 [
+                    "kirigami/qml-org-kde-kirigami-primitives-nameutils",
+                    "NameUtils (Singleton)"
+                ],
+                [
                     "kirigami/qml-org-kde-kirigami-primitives-sceneposition",
                     "ScenePosition"
                 ],
@@ -394,10 +406,6 @@
                 [
                     "kirigami/qml-org-kde-kirigami-wheelhandler",
                     "WheelHandler"
-                ],
-                [
-                    "kirigami/qml-pagepool",
-                    "PagePool"
                 ]
             ],
             "qml": true,

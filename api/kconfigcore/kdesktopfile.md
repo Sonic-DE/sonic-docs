@@ -94,7 +94,7 @@ This function was introduced in Qt 6.0.
 
 Copies all entries from this config object to a new [KDesktopFile](kdesktopfile.md) object that will save itself to `file`.
 
-Actual saving to `file` happens when the returned object is destructed or when [sync](kconfigbase.md#sync)() is called upon it.
+Actual saving to `file` happens when the returned object is destructed or when [syncNow](kconfig.md#syncNow)() is called upon it.
 
 ### KConfigGroup KDesktopFile::desktopGroup() const {#desktopGroup}
 

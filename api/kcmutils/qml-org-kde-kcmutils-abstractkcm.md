@@ -42,15 +42,15 @@ Should be disabled when using an InlineMessage or custom content item in the foo
 
 ### forceFooterSeparator : bool {#forceFooterSeparator-prop}
 
-\*
+Whether to always draw a separator line between main content and footer.
 
-Whether to always draw a separator line between main content and footer. \* \* [AbstractKCM](qml-org-kde-kcmutils-abstractkcm.md) usually does not draw a separator line above the footer. Enable \* this to draw a separator line; this is generally recommended if you have \* a custom footer, in plaricular in a [ScrollViewKCM](qml-org-kde-kcmutils-scrollviewkcm.md) or [GridViewKCM](qml-org-kde-kcmutils-gridviewkcm.md).
+[AbstractKCM](qml-org-kde-kcmutils-abstractkcm.md) usually does not draw a separator line above the footer. Enable this to draw a separator line; this is generally recommended if you have a custom footer, in plaricular in a [ScrollViewKCM](qml-org-kde-kcmutils-scrollviewkcm.md) or [GridViewKCM](qml-org-kde-kcmutils-gridviewkcm.md).
 
 ### forceHeaderSeparator : bool {#forceHeaderSeparator-prop}
 
-\*
+Whether to always draw a separator line between header and main content.
 
-Whether to always draw a separator line between header and main content. \* \* Usually, a separator will only be inserted if extra content is added to \* the header, as it would be redundant with the header that Kirigami.PageRow \* draws, and if [framedView](qml-org-kde-kcmutils-abstractkcm.md#framedView-prop) is false as otherwise the view provides the \* separator. Enable this to have [AbstractKCM](qml-org-kde-kcmutils-abstractkcm.md) always draw a separator line.
+Usually, a separator will only be inserted if extra content is added to the header, as it would be redundant with the header that Kirigami.PageRow draws, and if [framedView](qml-org-kde-kcmutils-abstractkcm.md#framedView-prop) is false as otherwise the view provides the separator. Enable this to have [AbstractKCM](qml-org-kde-kcmutils-abstractkcm.md) always draw a separator line.
 
 ### \[default: true\] framedView : bool {#framedView-prop}
 

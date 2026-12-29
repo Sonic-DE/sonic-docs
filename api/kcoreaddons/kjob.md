@@ -20,7 +20,7 @@ The base class for all jobs. [More...](#details)
 - [enum KJob::Capability](#Capability-enum)
 - [enum KJob::KillVerbosity](#KillVerbosity-enum)
 - [enum KJob::Unit](#Unit-enum)
-- [\[anonymous\] enum](#anonymous-kjob-h-307-enum)
+- [\[anonymous\] enum](#anonymous-kjob-h-312-enum)
 
 ## Properties
 
@@ -60,7 +60,7 @@ The base class for all jobs. [More...](#details)
 
 ## Signals
 
-- [void description(KJob \*job, const QString &title, const QPair\<QString, QString\> &field1 = QPair\<QString, QString\>(), const QPair\<QString, QString\> &field2 = QPair\<QString, QString\>())](#description)
+- [void description(KJob \*job, const QString &title, const std::pair\<QString, QString\> &field1 = std::pair\<QString, QString\>(), const std::pair\<QString, QString\> &field2 = std::pair\<QString, QString\>())](#description)
 - [void finished(KJob \*job)](#finished)
 - [void infoMessage(KJob \*job, const QString &message)](#infoMessage)
 - [void percentChanged(KJob \*job, unsigned long percent)](#percentChanged)
@@ -79,6 +79,7 @@ The base class for all jobs. [More...](#details)
 - [bool doKill()](#doKill)
 - [bool doResume()](#doResume)
 - [bool doSuspend()](#doSuspend)
+- [void emitErrorResult(int errorCode, const QString &errorText = QString())](#emitErrorResult) (since 6.33)
 - [void emitPercent(qulonglong processedAmount, qulonglong totalAmount)](#emitPercent)
 - [void emitResult()](#emitResult)
 - [void emitSpeed(unsigned long speed)](#emitSpeed)
@@ -170,7 +171,7 @@ Describes the unit used in the methods that handle reporting the job progress in
 
 *See also* [totalAmount](kjob.md#totalAmount)
 
-### \[anonymous\] enum {#anonymous-kjob-h-307-enum}
+### \[anonymous\] enum {#anonymous-kjob-h-312-enum}
 
 | Constant | Value | Description |
 | --- | --- | --- |
@@ -250,7 +251,7 @@ Returns the capabilities that this job supports
 
 *See also* [setCapabilities](kjob.md#setCapabilities)()
 
-### \[signal\] void KJob::description(KJob \**job*, const QString &*title*, const QPair\<QString, QString\> &*field1* = QPair\<QString, QString\>(), const QPair\<QString, QString\> &*field2* = QPair\<QString, QString\>()) {#description}
+### \[signal\] void KJob::description(KJob \**job*, const QString &*title*, const std::pair\<QString, QString\> &*field1* = std::pair\<QString, QString\>(), const std::pair\<QString, QString\> &*field2* = std::pair\<QString, QString\>()) {#description}
 
 Emitted to display general description of this job. A description has a title and two optional fields which can be used to complete the description.
 
@@ -293,6 +294,16 @@ Sub-classes must call [startElapsedTimer](kjob.md#startElapsedTimer)() from thei
 The time when paused is excluded.
 
 This function was introduced in Qt 6.8.
+
+### \[protected, since 6.33\] void KJob::emitErrorResult(int *errorCode*, const QString &*errorText* = QString()) {#emitErrorResult}
+
+Ends this job with the error code `errorCode` and the error text `errorText`, as [setError](kjob.md#setError)(), [setErrorText](kjob.md#setErrorText)() and [emitResult](kjob.md#emitResult)() do one after the other. `errorCode` is not [NoError](kjob.md#anonymous-kjob-h-312-enum): a job that succeeds calls [emitResult](kjob.md#emitResult)().
+
+This function calls [KJob::emitResult](kjob.md#emitResult)(), which is not virtual. A subclass that hides [emitResult](kjob.md#emitResult)() with its own also needs its own emitErrorResult(), which calls that one.
+
+This function was introduced in Qt 6.33.
+
+*See also* [setError](kjob.md#setError)(), [setErrorText](kjob.md#setErrorText)(), [emitResult](kjob.md#emitResult)()
 
 ### \[protected\] void KJob::emitPercent(qulonglong *processedAmount*, qulonglong *totalAmount*) {#emitPercent}
 
@@ -548,7 +559,7 @@ Sets the error code.
 
 It should be called when an error is encountered in the job, just before calling [emitResult](kjob.md#emitResult)().
 
-You should define an (anonymous) enum of error codes, with values starting at [KJob::UserDefinedError](kjob.md#anonymous-kjob-h-307-enum), and use those. For example,
+You should define an (anonymous) enum of error codes, with values starting at [KJob::UserDefinedError](kjob.md#anonymous-kjob-h-312-enum), and use those. For example,
 
 ```cpp
 enum {

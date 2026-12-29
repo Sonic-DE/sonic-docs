@@ -82,7 +82,7 @@ Returns the 'Apply' gui item.
 
 Returns the 'Back' gui item, like Konqueror's back button. This GUI item can optionally honor the user's setting for BiDi, so the icon for right-to-left languages (Hebrew and Arab) has the arrow pointing in the opposite direction. By default the arrow points in the Western 'back' direction (i.e. to the left). This is because usually you only want the Bidi aware GUI item if you also want the 'forward' item. Those two are available in the separate [backAndForward](kstandardguiitem.md#backAndForward)() method.
 
-### QPair\<KGuiItem, KGuiItem\> KStandardGuiItem::backAndForward() {#backAndForward}
+### std::pair\<KGuiItem, KGuiItem\> KStandardGuiItem::backAndForward() {#backAndForward}
 
 Return both a back and a forward gui item. This function always returns items that are aware of the Right-to-Left setting for Arab and Hebrew locales. If you have a reason for wanting the 'Western' back/forward buttons, please use the [back](kstandardguiitem.md#back)() and [forward](kstandardguiitem.md#forward)() items instead.
 

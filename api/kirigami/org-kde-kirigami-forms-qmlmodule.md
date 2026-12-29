@@ -13,3 +13,4 @@ Kirigami Forms.
 - [FormEntry](qml-org-kde-kirigami-forms-formentry.md): The base type of all Form entries.
 - [FormGroup](qml-org-kde-kirigami-forms-formgroup.md): The container class that identifies a container of related controls in a form.
 - [FormSeparator](qml-org-kde-kirigami-forms-formseparator.md): An item used to separate entries within a FormGroup.
+- [GridFormGroup](qml-org-kde-kirigami-forms-gridformgroup.md): A container class for related rorm entries. When there is enough horizontal space, it will show the entries in a two columns grid.

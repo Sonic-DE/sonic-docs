@@ -17,7 +17,7 @@ This is the complete list of members for [KViewStateSerializer](kviewstateserial
 - [restoreExpanded(const QStringList &)](kviewstateserializer.md#restoreExpanded)
 - [restoreScrollState(int, int)](kviewstateserializer.md#restoreScrollState)
 - [restoreSelection(const QStringList &)](kviewstateserializer.md#restoreSelection)
-- [scrollState() const : QPair\<int, int\>](kviewstateserializer.md#scrollState)
+- [scrollState() const : std::pair\<int, int\>](kviewstateserializer.md#scrollState)
 - [selectionKeys() const : QStringList](kviewstateserializer.md#selectionKeys)
 - [selectionModel() const : QItemSelectionModel \*](kviewstateserializer.md#selectionModel)
 - [setSelectionModel(QItemSelectionModel \*)](kviewstateserializer.md#setSelectionModel)

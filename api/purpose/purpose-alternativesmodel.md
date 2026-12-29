@@ -42,6 +42,7 @@ Lists all the alternatives to share a specified type of data then provides a met
 | `Purpose::AlternativesModel::PluginIdRole` | `Qt::UserRole + 1` |
 | `Purpose::AlternativesModel::IconNameRole` | `258` |
 | `Purpose::AlternativesModel::ActionDisplayRole` | `259` |
+| `Purpose::AlternativesModel::RunningDisplayRole` | `260` |
 
 ## Property Documentation {#property-documentation}
 

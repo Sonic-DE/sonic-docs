@@ -143,6 +143,16 @@
                     "setReadDefaults",
                     "setReadDefaults(bool)",
                     "setReadDefaults"
+                ],
+                [
+                    "syncLater",
+                    "syncLater()",
+                    "syncLater"
+                ],
+                [
+                    "syncNow",
+                    "syncNow() : bool",
+                    "syncNow"
                 ]
             ],
             "name": "KConfig",
@@ -200,9 +210,14 @@
                     "markAsClean"
                 ],
                 [
-                    "sync",
-                    "sync() : bool",
-                    "sync"
+                    "syncLater",
+                    "syncLater()",
+                    "syncLater"
+                ],
+                [
+                    "syncNow",
+                    "syncNow() : bool",
+                    "syncNow"
                 ]
             ],
             "name": "KConfigBase",
@@ -427,8 +442,28 @@
                 ],
                 [
                     "readEntryUntranslated",
-                    "readEntryUntranslated(const char *, const QString &) const : QString",
+                    "readEntryUntranslated(const QString &, const QVariant &) const : QVariant",
                     "readEntryUntranslated-1"
+                ],
+                [
+                    "readEntryUntranslated",
+                    "readEntryUntranslated(const QString &, const T &) const : template <typename T> T",
+                    "readEntryUntranslated-2"
+                ],
+                [
+                    "readEntryUntranslated",
+                    "readEntryUntranslated(const char *, const QString &) const : QString",
+                    "readEntryUntranslated-3"
+                ],
+                [
+                    "readEntryUntranslated",
+                    "readEntryUntranslated(const char *, const QVariant &) const : QVariant",
+                    "readEntryUntranslated-4"
+                ],
+                [
+                    "readEntryUntranslated",
+                    "readEntryUntranslated(const char *, const T &) const : template <typename T> T",
+                    "readEntryUntranslated-5"
                 ],
                 [
                     "readPathEntry",
@@ -461,6 +496,16 @@
                     "readXdgListEntry-1"
                 ],
                 [
+                    "readXdgListEntryUntranslated",
+                    "readXdgListEntryUntranslated(const QString &, const QStringList &) const : QStringList",
+                    "readXdgListEntryUntranslated"
+                ],
+                [
+                    "readXdgListEntryUntranslated",
+                    "readXdgListEntryUntranslated(const char *, const QStringList &) const : QStringList",
+                    "readXdgListEntryUntranslated-1"
+                ],
+                [
                     "reparent",
                     "reparent(KConfigBase *, KConfigBase::WriteConfigFlags)",
                     "reparent"
@@ -474,6 +519,16 @@
                     "revertToDefault",
                     "revertToDefault(const char *, KConfigBase::WriteConfigFlags)",
                     "revertToDefault-1"
+                ],
+                [
+                    "syncLater",
+                    "syncLater()",
+                    "syncLater"
+                ],
+                [
+                    "syncNow",
+                    "syncNow() : bool",
+                    "syncNow"
                 ],
                 [
                     "writeEntry",

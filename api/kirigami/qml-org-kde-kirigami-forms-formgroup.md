@@ -10,6 +10,7 @@ The container class that identifies a container of related controls in a form. T
 - Import Statement: import org.kde.kirigami.forms
 - Since: Qt 6.24
 - Inherits: [Item](https://doc.qt.io/qt-6/qml-qtquick-item.html)
+- Inherited By: [GridFormGroup](qml-org-kde-kirigami-forms-gridformgroup.md)
 
 ## Detailed Description {#details}
 
@@ -59,6 +60,12 @@ Kirigami.Form {
 *See also* [Form](qml-org-kde-kirigami-forms-form.md), [FormEntry](qml-org-kde-kirigami-forms-formentry.md)
 
 ## Property Documentation {#property-documentation}
+
+### background : Item {#background-prop}
+
+Group background Item.
+
+Sometimes it might be desiderable to vave groups without a background, such as when groups are inside a small popup dialog. in those cases set this property to null.
 
 ### title : string {#title-prop}
 

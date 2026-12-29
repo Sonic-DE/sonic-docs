@@ -33,6 +33,7 @@ Configure the notification for a given application. [More...](#details)
 ## Static Public Members
 
 - [KNotifyConfigWidget \*configure(QWidget \*parent = nullptr, const QString &appname = QString())](#configure)
+- [QDialog \*createDialog(QWidget \*parent = nullptr, const QString &appname = QString())](#createDialog) (since 6.33)
 
 ## Detailed Description {#details}
 
@@ -59,6 +60,16 @@ Show a dialog with the widget.
 `appname` the application name, if null, it is autodetected
 
 Returns the widget itself the topLevelWidget of it is probably a KDialog
+
+### \[static, since 6.33\] QDialog \*KNotifyConfigWidget::createDialog(QWidget \**parent* = nullptr, const QString &*appname* = QString()) {#createDialog}
+
+Create a dialog with the widget.
+
+`parent` the parent widget of the dialog
+
+`appname` the application name, if null, it is autodetected
+
+This function was introduced in Qt 6.33.
 
 ### \[slot\] void KNotifyConfigWidget::disableAllSounds() {#disableAllSounds}
 

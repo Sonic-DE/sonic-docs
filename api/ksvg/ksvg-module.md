@@ -1,11 +1,11 @@
 ---
 title: "KSvg C++ Classes"
-description: "A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching."
+description: "A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching."
 ---
 
 # KSvg C++ Classes
 
-A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching. [More...](#details)
+A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching. [More...](#details)
 
 ## Namespaces {#namespaces}
 

@@ -8,11 +8,13 @@ description: "A handle to reorder items in a view."
 A handle to reorder items in a view. [More...](#details)
 
 - Import Statement: import org.kde.kirigami
-- Inherits: [Item](https://doc.qt.io/qt-6/qml-qtquick-item.html)
+- Inherits: [ToolButton](https://doc.qt.io/qt-6/qml-qtquick-controls-toolbutton.html)
 
 ## Detailed Description {#details}
 
 Implements a drag handle supposed to be in items in ListViews to reorder items.
+
+The handle is also keyboard operable: focus it, press Space to enter reorder mode, then use the Up and Down arrow keys to move the item.
 
 The [ListView](https://doc.qt.io/qt-6/qml-qtquick-listview.html) must visualize a model which supports item reordering, such as ListModel.move() or [QAbstractItemModel](https://doc.qt.io/qt-6/qabstractitemmodel.html) instances with moveRows() correctly implemented.
 
@@ -58,10 +60,18 @@ import org.kde.kirigami as Kirigami
           }
       }
       //this is optional to make list items animated when reordered
-      moveDisplaced: Transition {
-          YAnimator {
+      move: Transition {
+          NumberAnimation {
+              property: "y"
               duration: Kirigami.Units.longDuration
-              easing.type: Easing.InOutQuad
+              easing.type: Easing.InOutCubic
+          }
+      }
+      moveDisplaced: Transition {
+          NumberAnimation {
+              property: "y"
+              duration: Kirigami.Units.longDuration
+              easing.type: Easing.InOutCubic
           }
       }
       delegate: Loader {
@@ -91,6 +101,16 @@ This property holds the delegate that will be dragged around.
 ### listView : ListView {#listView-prop}
 
 This property holds the [ListView](https://doc.qt.io/qt-6/qml-qtquick-listview.html) that the delegate belong to.
+
+### \[since 6.26\] reorderModeActive : alias {#reorderModeActive-prop}
+
+Whether the handle is in keyboard reorder mode.
+
+Give the handle focus and press Space to enter this mode; the Up and Down arrow keys then move the item. Escape or moving focus away leaves it.
+
+While this mode is active, the handle renders as a checked [ToolButton](https://doc.qt.io/qt-6/qml-qtquick-controls-toolbutton.html).
+
+This property was introduced in Qt 6.26.
 
 ## Signal Documentation {#signal-documentation}
 

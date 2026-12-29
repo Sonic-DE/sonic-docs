@@ -53,6 +53,20 @@ Returns the preferred service, or `nullptr` if no service is available
 
 *See also* [setPreferredService](kapplicationtrader.md#setPreferredService)()
 
+### \[since 6.33\] KService::Ptr KApplicationTrader::preferredServiceForIntent(const QString &*intent*, const QString &*scope* = {}) {#preferredServiceForIntent}
+
+Returns the preferred/default service for the given XDG Intent.
+
+If no suitable service is found, `nullptr` is returned.
+
+`intent` Name of the XDG Intent.
+
+`scope` Optional scope of the intent, if used/supported by the specific intent.
+
+This function was introduced in Qt 6.33.
+
+*See also* [setPreferredServiceForIntent](kapplicationtrader.md#setPreferredServiceForIntent)()
+
 ### KService::List KApplicationTrader::query(KApplicationTrader::FilterFunc *filterFunc*) {#query}
 
 This method returns a list of services (applications) that match a given filter.
@@ -60,6 +74,18 @@ This method returns a list of services (applications) that match a given filter.
 `filterFunc` a callback function that returns `true` if the application should be selected and `false` if it should be skipped.
 
 Returns a list of services that satisfy the query
+
+### \[since 6.33\] KService::List KApplicationTrader::queryByIntent(const QString &*intent*, const QString &*scope* = {}) {#queryByIntent}
+
+Returns a list of services implementing the given XDG Intent.
+
+`intent` Name of the XDG Intent.
+
+`scope` Optional scope of the intent, if used/supported by the specific intent.
+
+This function was introduced in Qt 6.33.
+
+*See also* [https://specifications.freedesktop.org/intent-apps/](https://specifications.freedesktop.org/intent-apps/)
 
 ### KService::List KApplicationTrader::queryByMimeType(const QString &*mimeType*, KApplicationTrader::FilterFunc *filterFunc* = {}) {#queryByMimeType}
 
@@ -82,3 +108,31 @@ You may need to rebuild KSyCoca for the change to be reflected
 `service` the service to set as the preferred one
 
 *See also* [preferredService](kapplicationtrader.md#preferredService)()
+
+### \[since 6.33\] void KApplicationTrader::setPreferredServiceForIntent(const QString &*intent*, const KService::Ptr &*service*, const QString &*scope* = {}) {#setPreferredServiceForIntent}
+
+Sets the preferred service for a given XDG Intent.
+
+`intent` Name of the XDG Intent.
+
+`service` The service that should be preferred to handle this intent.
+
+`scope` Optional scope of the intent, if used/supported by the specific intent.
+
+This function was introduced in Qt 6.33.
+
+*See also* [preferredServiceForIntent](kapplicationtrader.md#preferredServiceForIntent)()
+
+### \[since 6.33\] void KApplicationTrader::setPreferredServiceForIntentOnCurrentPlatform(const QString &*intent*, const KService::Ptr &*service*, const QString &*scope* = {}) {#setPreferredServiceForIntentOnCurrentPlatform}
+
+Sets the preferred service for a given XDG Intent on the current platform only.
+
+The current platform is determined based on the first entry in the `$XDG_CURRENT_DESKTOP` environment variable.
+
+`intent` Name of the XDG Intent.
+
+`service` The service that should be preferred to handle this intent.
+
+`scope` Optional scope of the intent, if used/supported by the specific intent.
+
+This function was introduced in Qt 6.33.

@@ -60,3 +60,29 @@ Overlays are added in this order:
 Each overlay icon is scaled down to 1/3 or 1/4 (depending on the icon size).
 
 All [QIcon](https://doc.qt.io/qt-6/qicon.html) objects are constructed using [QIcon::fromTheme](https://doc.qt.io/qt-6/qicon.html#fromTheme)().
+
+### \[since 6.33\] QIcon KIconUtils::addOverlays(const QIcon &*icon*, const QStringList &*overlays*, Qt::Corner *startPosition*) {#addOverlays-3}
+
+The `startPosition` specifies the corner for the first overlay. Each following overlay is placed in the next corner, following the order below. After the top-right corner, the order continues at the bottom-right corner.
+
+- bottom-right corner
+- bottom-left corner
+- top-left corner
+- top-right corner
+
+This function overloads [KIconUtils::addOverlays(const QIcon &icon, const QStringList &overlays)](kiconutils.md#addOverlays-1).
+
+This function was introduced in Qt 6.33.
+
+### \[since 6.33\] QIcon KIconUtils::addOverlays(const QString &*iconName*, const QStringList &*overlays*, Qt::Corner *startPosition*) {#addOverlays-4}
+
+The `startPosition` specifies the corner for the first overlay. Each following overlay is placed in the next corner, following the order below. After the top-right corner, the order continues at the bottom-right corner.
+
+- bottom-right corner
+- bottom-left corner
+- top-left corner
+- top-right corner
+
+This function overloads [KIconUtils::addOverlays(const QString &iconName, const QStringList &overlays)](kiconutils.md#addOverlays-2).
+
+This function was introduced in Qt 6.33.

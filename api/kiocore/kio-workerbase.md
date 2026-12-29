@@ -45,7 +45,8 @@ description: "WorkerBase is the class to use to implement a worker - simply inhe
 - [void infoMessage(const QString &msg)](#infoMessage)
 - [KIO::WorkerResult listDir(const QUrl &url)](#listDir)
 - [void listEntries(const KIO::UDSEntryList &\_entry)](#listEntries)
-- [void listEntry(const KIO::UDSEntry &entry)](#listEntry)
+- [void listEntry(KIO::UDSEntry &&entry)](#listEntry) (since 6.33)
+- [void listEntry(const KIO::UDSEntry &entry)](#listEntry-1)
 - [QMap\<QString, QVariant\> mapConfig() const](#mapConfig)
 - [int messageBox(KIO::WorkerBase::MessageBoxType type, const QString &text, const QString &title = QString(), const QString &primaryActionText = QString(), const QString &secondaryActionText = QString())](#messageBox)
 - [int messageBox(const QString &text, KIO::WorkerBase::MessageBoxType type, const QString &title = QString(), const QString &primaryActionText = QString(), const QString &secondaryActionText = QString(), const QString &dontAskAgainName = QString())](#messageBox-1)
@@ -305,7 +306,13 @@ Call this in [listDir](kio-workerbase.md#listDir), each time you have a bunch of
 
 `_entry` The [UDSEntry](kio-udsentry.md) containing all of the object attributes.
 
-### void WorkerBase::listEntry(const KIO::UDSEntry &*entry*) {#listEntry}
+### \[since 6.33\] void WorkerBase::listEntry(KIO::UDSEntry &&*entry*) {#listEntry}
+
+Same as listEntry(const [UDSEntry](kio-udsentry.md) &), but takes `entry` over, so the listed entry is not shared with the caller. `entry` must not be used afterwards, other than to assign a new [UDSEntry](kio-udsentry.md) to it. A worker that fills one entry after another passes each with std::move.
+
+This function was introduced in Qt 6.33.
+
+### void WorkerBase::listEntry(const KIO::UDSEntry &*entry*) {#listEntry-1}
 
 It collects entries and emits them via [listEntries](kio-workerbase.md#listEntries) when enough of them are there or a certain time frame exceeded (to make sure the app gets some items in time but not too many items one by one as this will cause a drastic performance penalty).
 

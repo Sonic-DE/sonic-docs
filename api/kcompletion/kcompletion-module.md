@@ -17,7 +17,7 @@ Text completion helpers and widgets. [More...](#details)
 - [KEmailValidator](kemailvalidator.md): An input validator that checks for valid email addresses.
 - [KHistoryComboBox](khistorycombobox.md): A combobox for offering a history and completion.
 - [KLineEdit](klineedit.md): An enhanced QLineEdit widget for inputting text.
-- [KSortableItem](ksortableitem.md): KSortableItem is a QPair that provides several operators for sorting.
+- [KSortableItem](ksortableitem.md): KSortableItem is a std::pair that provides several operators for sorting.
 - [KSortableList](ksortablelist.md): KSortableList is a QList which associates a key with each item in the list. This key is used for sorting when calling sort().
 
 ## Detailed Description {#details}

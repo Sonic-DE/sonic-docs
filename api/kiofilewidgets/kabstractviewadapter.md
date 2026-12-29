@@ -40,6 +40,7 @@ The interface allows [KFilePreviewGenerator](kfilepreviewgenerator.md) to be ind
 | --- | --- |
 | `KAbstractViewAdapter::ScrollBarValueChanged` | `0` |
 | `KAbstractViewAdapter::IconSizeChanged` | `1` |
+| `KAbstractViewAdapter::PaletteChanged (since Qt 6.33)` | `2` |
 
 ## Member Function Documentation {#member-function-documentation}
 

@@ -558,7 +558,7 @@
     "module": "ksvg",
     "sections": [
         {
-            "description": "A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.",
+            "description": "A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching.",
             "page": "ksvg/ksvg-module",
             "pages": [
                 [

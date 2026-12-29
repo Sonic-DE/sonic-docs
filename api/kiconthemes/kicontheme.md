@@ -32,6 +32,7 @@ Class to use/access icon themes in KDE. [More...](#details)
 - [bool isHidden() const](#isHidden)
 - [bool isValid() const](#isValid)
 - [QString name() const](#name)
+- [QSet\<QString\> queryIconNames() const](#queryIconNames) (since 6.33)
 - [QStringList queryIcons() const](#queryIcons) (since 6.11)
 - [QStringList queryIcons(int size, KIconLoader::Context context = KIconLoader::Any) const](#queryIcons-1)
 - [QStringList queryIconsByContext(int size, KIconLoader::Context context = KIconLoader::Any) const](#queryIconsByContext)
@@ -241,11 +242,19 @@ The stylized name of the icon theme.
 
 Returns the (human-readable) name of the theme
 
+### \[since 6.33\] QSet\<QString\> KIconTheme::queryIconNames() const {#queryIconNames}
+
+Query all available icon names.
+
+**\<Unknown command\>`returns`**a set of all available icon names
+
+This function was introduced in Qt 6.33.
+
 ### \[since 6.11\] QStringList KIconTheme::queryIcons() const {#queryIcons}
 
 Query all available icons.
 
-Returns the list of icon names
+Returns the list of icon paths
 
 This function was introduced in Qt 6.11.
 
@@ -257,7 +266,7 @@ Query available icons for a size and context.
 
 `context` the context of the icons
 
-Returns the list of icon names
+Returns the list of icon paths
 
 ### QStringList KIconTheme::queryIconsByContext(int *size*, KIconLoader::Context *context* = KIconLoader::Any) const {#queryIconsByContext}
 
@@ -267,7 +276,7 @@ Query available icons for a context and preferred size.
 
 `context` the context of the icons
 
-Returns the list of icon names
+Returns the list of icon paths
 
 ### QList\<int\> KIconTheme::querySizes(KIconLoader::Group *group*) const {#querySizes}
 

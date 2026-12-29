@@ -299,6 +299,11 @@
                     "loadScaledIcon-2"
                 ],
                 [
+                    "queryIconNames",
+                    "queryIconNames() const : QSet<QString>",
+                    "queryIconNames"
+                ],
+                [
                     "queryIcons",
                     "queryIcons() const : QStringList",
                     "queryIcons"
@@ -471,6 +476,11 @@
                     "name",
                     "name() const : QString",
                     "name"
+                ],
+                [
+                    "queryIconNames",
+                    "queryIconNames() const : QSet<QString>",
+                    "queryIconNames"
                 ],
                 [
                     "queryIcons",

@@ -1,11 +1,11 @@
 ---
 title: "KSortableItem Class"
-description: "KSortableItem is a QPair that provides several operators for sorting."
+description: "KSortableItem is a std::pair that provides several operators for sorting."
 ---
 
 # KSortableItem Class
 
-[KSortableItem](ksortableitem.md) is a [QPair](https://doc.qt.io/qt-6/qpair.html#QPair-typedef) that provides several operators for sorting. [More...](#details)
+[KSortableItem](ksortableitem.md) is a std::pair that provides several operators for sorting. [More...](#details)
 
 - **Header:** `#include <KSortableList>`
 - **CMake:** `find_package(KF6 REQUIRED COMPONENTS Completion)`  

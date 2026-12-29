@@ -10,7 +10,7 @@ This is the complete list of members for [KInhibitionJobTracker](kinhibitionjobt
 
 - [KInhibitionJobTracker(QObject \*)](kinhibitionjobtracker.md#KInhibitionJobTracker)
 - [~KInhibitionJobTracker()](kinhibitionjobtracker.md#dtor.KInhibitionJobTracker)
-- [description(KJob \*, const QString &, const QPair\<QString, QString\> &, const QPair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
+- [description(KJob \*, const QString &, const std::pair\<QString, QString\> &, const std::pair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
 - [finished(KJob \*)](../kcoreaddons/kjobtrackerinterface.md#finished)
 - [infoMessage(KJob \*, const QString &)](../kcoreaddons/kjobtrackerinterface.md#infoMessage)
 - [percent(KJob \*, unsigned long)](../kcoreaddons/kjobtrackerinterface.md#percent)

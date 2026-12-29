@@ -10,6 +10,7 @@ This is the complete list of members for [KFormat](kformat.md), including inheri
 
 - [KFormat(const QLocale &)](kformat.md#KFormat)
 - [formatByteSize(double, int, KFormat::BinaryUnitDialect, KFormat::BinarySizeUnits) const : QString](kformat.md#formatByteSize)
+- [formatByteSize(double, int, KFormat::BinaryUnitDialect, KFormat::BinarySizeUnits, KFormat::ByteSizeFormatOptions) const : QString](kformat.md#formatByteSize-1)
 - [formatDateTime(const QDateTime &, QLocale::FormatType, KFormat::TimeFormatOptions) const : QString](kformat.md#formatDateTime)
 - [formatDecimalDuration(quint64, int) const : QString](kformat.md#formatDecimalDuration)
 - [formatDistance(double) const : QString](kformat.md#formatDistance)

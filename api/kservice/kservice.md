@@ -49,7 +49,9 @@ Represents an installed application. [More...](#details)
 - [std::optional\<bool\> startupNotify() const](#startupNotify) (since 6.0)
 - [QString storageId() const](#storageId)
 - [bool substituteUid() const](#substituteUid)
+- [QStringList supportedIntents() const](#supportedIntents) (since 6.33)
 - [QStringList supportedProtocols() const](#supportedProtocols) (since 6.0)
+- [QStringList supportedScopesForIntent(const QString &intent) const](#supportedScopesForIntent) (since 6.33)
 - [bool terminal() const](#terminal)
 - [QString terminalOptions() const](#terminalOptions)
 - [QString untranslatedGenericName() const](#untranslatedGenericName)
@@ -324,6 +326,14 @@ Returns whether the application needs to run under a different UID.
 
 *See also* [username](kservice.md#username)()
 
+### \[since 6.33\] QStringList KService::supportedIntents() const {#supportedIntents}
+
+Returns a list of XDG Intents this service can handle.
+
+This function was introduced in Qt 6.33.
+
+*See also* [https://specifications.freedesktop.org/intent-apps/](https://specifications.freedesktop.org/intent-apps/)
+
 ### \[since 6.0\] QStringList KService::supportedProtocols() const {#supportedProtocols}
 
 Returns the list of protocols this application supports.
@@ -333,6 +343,14 @@ This is taken from the x-scheme-handler MIME types listed in the .desktop file a
 For example a web browser could return {"http", "https"}.
 
 This function was introduced in Qt 6.0.
+
+### \[since 6.33\] QStringList KService::supportedScopesForIntent(const QString &*intent*) const {#supportedScopesForIntent}
+
+Returns a list of intent scopes supported by this service for a given XDG Intent.
+
+`intent` Name of the XDG Intent for which to list the supported scopes.
+
+This function was introduced in Qt 6.33.
 
 ### bool KService::terminal() const {#terminal}
 

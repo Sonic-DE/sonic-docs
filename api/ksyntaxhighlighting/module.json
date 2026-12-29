@@ -111,7 +111,7 @@
                 ],
                 [
                     "characterEncodings",
-                    "characterEncodings() const : QList<QPair<QChar, QString>>",
+                    "characterEncodings() const : QList<std::pair<QChar, QString>>",
                     "characterEncodings"
                 ],
                 [
@@ -196,7 +196,7 @@
                 ],
                 [
                     "multiLineCommentMarker",
-                    "multiLineCommentMarker() const : QPair<QString, QString>",
+                    "multiLineCommentMarker() const : std::pair<QString, QString>",
                     "multiLineCommentMarker"
                 ],
                 [

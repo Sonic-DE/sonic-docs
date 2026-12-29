@@ -24,6 +24,7 @@ This is the complete list of members for [KIconLoader](kiconloader.md), includin
 - [loadMimeTypeIcon(const QString &, KIconLoader::Group, int, int, const QStringList &, QString \*) const : QPixmap](kiconloader.md#loadMimeTypeIcon)
 - [loadScaledIcon(const QString &, KIconLoader::Group, qreal, const QSize &, int, const QStringList &, QString \*, bool) const : QPixmap](kiconloader.md#loadScaledIcon)
 - [loadScaledIcon(const QString &, KIconLoader::Group, qreal, const QSize &, int, const QStringList &, QString \*, bool, const std::optional\<KIconColors\> &) const : QPixmap](kiconloader.md#loadScaledIcon-2)
+- [queryIconNames() const : QSet\<QString\>](kiconloader.md#queryIconNames)
 - [queryIcons() const : QStringList](kiconloader.md#queryIcons)
 - [queryIcons(int, KIconLoader::Context) const : QStringList](kiconloader.md#queryIcons-1)
 - [queryIconsByContext(int, KIconLoader::Context) const : QStringList](kiconloader.md#queryIconsByContext)

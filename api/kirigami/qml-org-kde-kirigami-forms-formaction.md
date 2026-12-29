@@ -48,4 +48,4 @@ The main action for this Entry
 
 ### \[read-only\] triggerIcon : Primitives.IconPropertiesGroup {#triggerIcon-prop}
 
-An icon to be displayed on the rightof this [FormEntry](qml-org-kde-kirigami-forms-formentry.md) which represents what kind of action this is. By default is "go-next-symbolic", which suggests this action is opening something else or that is going to replace the PAge it's in.
+An icon to be displayed on the right of this [FormEntry](qml-org-kde-kirigami-forms-formentry.md) which represents what kind of action this is. By default is "go-next-symbolic", which suggests this action is opening something else or that is going to replace the Page it's in.

@@ -35,6 +35,7 @@ Resource and network access abstraction. [More...](#details)
 - [KIO::FileJob](kio-filejob.md)
 - [KIO::FileSystemFreeSpaceJob](kio-filesystemfreespacejob.md): A KIO job that retrieves the total and available size of a filesystem.
 - [KIO::ForwardingWorkerBase](kio-forwardingworkerbase.md): Worker that forwards to other workers.
+- [KIO::FuseMountJob](kio-fusemountjob.md): FuseMountJob makes a URL reachable through a local path using kio-fuse.
 - [KIO::Job](kio-job.md)
 - [KIO::JobUiDelegateExtension](kio-jobuidelegateextension.md)
 - [KIO::JobUiDelegateFactory](kio-jobuidelegatefactory.md): A factory for creating job ui delegates.

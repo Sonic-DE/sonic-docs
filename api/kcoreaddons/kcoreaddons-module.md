@@ -17,6 +17,7 @@ Provides core non-GUI functionality. [More...](#details)
 - [KJsonUtils](kjsonutils.md)
 - [KLibexec](klibexec.md): Utility functions around libexec.
 - [KMacroExpander](kmacroexpander.md): A group of functions providing macro expansion (substitution) in strings, optionally with quoting appropriate for shell execution.
+- [KNarrow](knarrow.md): Narrowing conversion utilities
 - [KProcessList](kprocesslist.md)
 - [KRandom](krandom.md): Helper to create random data.
 - [KRuntimePlatform](kruntimeplatform.md): Utility functions around the runtime platform.
@@ -39,6 +40,7 @@ Provides core non-GUI functionality. [More...](#details)
 - [KCharMacroExpander](kcharmacroexpander.md): Abstract base class for single char macro substitutors.
 - [KCompositeJob](kcompositejob.md): The base class for all jobs able to be composed of one or more subjobs.
 - [KDirWatch](kdirwatch.md): Class for watching directory and file changes.
+- [KFileDescriptor](kfiledescriptor.md): Owning container for a file descriptor that automatically closes it on destruction.
 - [KFormat](kformat.md): Class for formatting numbers and datetimes.
 - [KFuzzyMatcher::Range](kfuzzymatcher-range.md): A range representing a matched sequence in a string.
 - [KFuzzyMatcher::Result](kfuzzymatcher-result.md): The result of a fuzzy match.
@@ -47,6 +49,7 @@ Provides core non-GUI functionality. [More...](#details)
 - [KJobUiDelegate](kjobuidelegate.md): The base class for all KJob UI delegate.
 - [KMacroExpanderBase](kmacroexpanderbase.md): Abstract base class for the worker classes behind the KMacroExpander namespace and the KCharMacroExpander and KWordMacroExpander classes.
 - [KMemoryInfo](kmemoryinfo.md): The KMemoryInfo class provides an interface to get memory information (RAM/SWAP).
+- [KNarrow::NarrowingError](knarrow-narrowingerror.md): Exception type for narrowing errors
 - [KNetworkMounts](knetworkmounts.md)
 - [KOSRelease](kosrelease.md): The OSRelease class parses /etc/os-release files.
 - [KPluginFactory::Result](kpluginfactory-result.md)

@@ -11,6 +11,7 @@ Kirigami Primitives.
 - [Icon](qml-org-kde-kirigami-primitives-icon.md): Class for rendering an icon supporting many different sources.
 - [IconPropertiesGroup](qml-org-kde-kirigami-primitives-iconpropertiesgroup.md): An object to be used as a grouped property compatible with QtQuickControls "icon" grouped property.
 - [MnemonicData](qml-org-kde-kirigami-primitives-mnemonicdata.md): An attached property used to calculate automated keyboard sequences to trigger actions based upon their text.
+- [NameUtils](qml-org-kde-kirigami-primitives-nameutils.md): Some utilities for processing names.
 - [ScenePosition](qml-org-kde-kirigami-primitives-sceneposition.md): An attached property that contains the information about the scene position of the item.
 - [Separator](qml-org-kde-kirigami-primitives-separator.md): A visual separator.
 - [ShadowedImage](qml-org-kde-kirigami-primitives-shadowedimage.md): An image with a shadow.

@@ -999,6 +999,71 @@
             ],
             "members": [
                 [
+                    "KFileDescriptor",
+                    "KFileDescriptor()",
+                    "KFileDescriptor"
+                ],
+                [
+                    "KFileDescriptor",
+                    "KFileDescriptor(int)",
+                    "KFileDescriptor-2"
+                ],
+                [
+                    "KFileDescriptor",
+                    "KFileDescriptor(KFileDescriptor &&)",
+                    "KFileDescriptor-1"
+                ],
+                [
+                    "~KFileDescriptor",
+                    "~KFileDescriptor()",
+                    "dtor.KFileDescriptor"
+                ],
+                [
+                    "duplicate",
+                    "duplicate() const : KFileDescriptor",
+                    "duplicate"
+                ],
+                [
+                    "get",
+                    "get() const : int",
+                    "get"
+                ],
+                [
+                    "isValid",
+                    "isValid() const : bool",
+                    "isValid"
+                ],
+                [
+                    "reset",
+                    "reset()",
+                    "reset"
+                ],
+                [
+                    "take",
+                    "take() : int",
+                    "take"
+                ],
+                [
+                    "operator bool",
+                    "operator bool() const",
+                    "operator-bool"
+                ],
+                [
+                    "operator=",
+                    "operator=(KFileDescriptor &&) : KFileDescriptor &",
+                    "operator-eq"
+                ]
+            ],
+            "name": "KFileDescriptor",
+            "page": "kcoreaddons/kfiledescriptor",
+            "qtBases": [
+            ]
+        },
+        {
+            "bases": [
+            ],
+            "members": [
+                [
                     "KFormat",
                     "KFormat(const QLocale &)",
                     "KFormat"
@@ -1007,6 +1072,11 @@
                     "formatByteSize",
                     "formatByteSize(double, int, KFormat::BinaryUnitDialect, KFormat::BinarySizeUnits) const : QString",
                     "formatByteSize"
+                ],
+                [
+                    "formatByteSize",
+                    "formatByteSize(double, int, KFormat::BinaryUnitDialect, KFormat::BinarySizeUnits, KFormat::ByteSizeFormatOptions) const : QString",
+                    "formatByteSize-1"
                 ],
                 [
                     "formatDateTime",
@@ -1150,7 +1220,7 @@
                 ],
                 [
                     "description",
-                    "description(KJob *, const QString &, const QPair<QString, QString> &, const QPair<QString, QString> &)",
+                    "description(KJob *, const QString &, const std::pair<QString, QString> &, const std::pair<QString, QString> &)",
                     "description"
                 ],
                 [
@@ -1172,6 +1242,11 @@
                     "elapsedTime",
                     "elapsedTime() const : qint64",
                     "elapsedTime"
+                ],
+                [
+                    "emitErrorResult",
+                    "emitErrorResult(int, const QString &)",
+                    "emitErrorResult"
                 ],
                 [
                     "emitPercent",
@@ -1404,7 +1479,7 @@
                 ],
                 [
                     "description",
-                    "description(KJob *, const QString &, const QPair<QString, QString> &, const QPair<QString, QString> &)",
+                    "description(KJob *, const QString &, const std::pair<QString, QString> &, const std::pair<QString, QString> &)",
                     "description"
                 ],
                 [
@@ -1643,6 +1718,26 @@
             ],
             "name": "KMemoryInfo",
             "page": "kcoreaddons/kmemoryinfo",
+            "qtBases": [
+            ]
+        },
+        {
+            "bases": [
+            ],
+            "members": [
+                [
+                    "type",
+                    "type() const : KNarrow::NarrowingErrorType",
+                    "type"
+                ],
+                [
+                    "what",
+                    "what() const : const char *",
+                    "what"
+                ]
+            ],
+            "name": "KNarrow::NarrowingError",
+            "page": "kcoreaddons/knarrow-narrowingerror",
             "qtBases": [
             ]
         },
@@ -2864,6 +2959,10 @@
                     "KDirWatch"
                 ],
                 [
+                    "kcoreaddons/kfiledescriptor",
+                    "KFileDescriptor"
+                ],
+                [
                     "kcoreaddons/kformat",
                     "KFormat"
                 ],
@@ -2894,6 +2993,10 @@
                 [
                     "kcoreaddons/kmemoryinfo",
                     "KMemoryInfo"
+                ],
+                [
+                    "kcoreaddons/knarrow-narrowingerror",
+                    "KNarrow::NarrowingError"
                 ],
                 [
                     "kcoreaddons/knetworkmounts",
@@ -2986,6 +3089,10 @@
                 [
                     "kcoreaddons/kmacroexpander",
                     "KMacroExpander Namespace"
+                ],
+                [
+                    "kcoreaddons/knarrow",
+                    "KNarrow Namespace"
                 ],
                 [
                     "kcoreaddons/kprocesslist",

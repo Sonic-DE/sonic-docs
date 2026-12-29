@@ -20,7 +20,7 @@ The interface to implement to track the progresses of a job. [More...](#details)
 
 ## Public Slots
 
-- [void description(KJob \*job, const QString &title, const QPair\<QString, QString\> &field1, const QPair\<QString, QString\> &field2)](#description)
+- [void description(KJob \*job, const QString &title, const std::pair\<QString, QString\> &field1, const std::pair\<QString, QString\> &field2)](#description)
 - [void finished(KJob \*job)](#finished)
 - [void infoMessage(KJob \*job, const QString &message)](#infoMessage)
 - [void percent(KJob \*job, unsigned long percent)](#percent)
@@ -43,7 +43,7 @@ Creates a new [KJobTrackerInterface](kjobtrackerinterface.md)
 
 `parent` the parent object
 
-### \[virtual protected slot\] void KJobTrackerInterface::description(KJob \**job*, const QString &*title*, const QPair\<QString, QString\> &*field1*, const QPair\<QString, QString\> &*field2*) {#description}
+### \[virtual protected slot\] void KJobTrackerInterface::description(KJob \**job*, const QString &*title*, const std::pair\<QString, QString\> &*field1*, const std::pair\<QString, QString\> &*field2*) {#description}
 
 Called to display general description of a job. A description has a title and two optional fields which can be used to complete the description.
 

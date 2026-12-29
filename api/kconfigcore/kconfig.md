@@ -40,6 +40,8 @@ The central class of the KDE configuration data system. [More...](#details)
 - [void reparseConfiguration()](#reparseConfiguration)
 - [bool setLocale(const QString &aLocale)](#setLocale)
 - [void setReadDefaults(bool b)](#setReadDefaults)
+- [void syncLater()](#syncLater) (since 6.33)
+- [bool syncNow()](#syncNow) (since 6.33)
 
 ## Static Public Members
 
@@ -177,11 +179,11 @@ If `config` is set, copies the data of this object to `config`.
 
 If `config` is not set, creates a new [KConfig](kconfig.md) object.
 
-The configuration will not actually be saved to `file` until the returned object is destroyed, or [sync](kconfigbase.md#sync)() is called on it.
+The configuration will not actually be saved to `file` until the returned object is destroyed, or [syncNow](kconfig.md#syncNow)() is called on it.
 
 ```cpp
 KConfig *newConfig = config.copyTo("newconfrc");
-newConfig->sync();
+newConfig->syncNow();
 ```
 
 > **Note:** Do not forget to delete the returned [KConfig](kconfig.md) object if `config` was nullptr.
@@ -240,7 +242,7 @@ Returns `true` if the system-wide defaults will be read instead of the user's se
 
 ### void KConfig::reparseConfiguration() {#reparseConfiguration}
 
-Updates the state of this object to match the persistent storage. Note that if this object has pending changes, this method will call [sync](kconfigbase.md#sync)() first so as not to lose those changes.
+Updates the state of this object to match the persistent storage. Note that if this object has pending changes, this method will call [syncNow](kconfig.md#syncNow)() first so as not to lose those changes.
 
 ### bool KConfig::setLocale(const QString &*aLocale*) {#setLocale}
 
@@ -267,3 +269,23 @@ When `b` is set, all readEntry calls return the system-wide (default) values ins
 This is off by default.
 
 *See also* [readDefaults](kconfig.md#readDefaults)()
+
+### \[since 6.33\] void KConfig::syncLater() {#syncLater}
+
+Writes all pending changes to disk on a background thread and returns immediately.
+
+Watchers are notified once the write completes. A failed write leaves the config dirty to be retried.
+
+Writes of all [KConfig](kconfig.md) objects in the process, including writes from [syncNow](kconfig.md#syncNow)(), land in the order they were requested.
+
+It needs to be called from the thread that created this object, and it needs a running event loop. Otherwise it calls [syncNow](kconfig.md#syncNow)(). For configs backed by a [QIODevice](https://doc.qt.io/qt-6/qiodevice.html), it always calls [syncNow](kconfig.md#syncNow)().
+
+This function was introduced in Qt 6.33.
+
+### \[since 6.33\] bool KConfig::syncNow() {#syncNow}
+
+Writes all pending config changes to disk synchronously and returns whether it succeeded.
+
+Use this when the data must be persisted before continuing.
+
+This function was introduced in Qt 6.33.

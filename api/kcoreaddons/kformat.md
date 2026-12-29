@@ -17,6 +17,7 @@ Class for formatting numbers and datetimes. [More...](#details)
 
 - [enum KFormat::BinarySizeUnits](#BinarySizeUnits-enum)
 - [enum KFormat::BinaryUnitDialect](#BinaryUnitDialect-enum)
+- [\[since 6.33\] enum KFormat::ByteSizeFormatOption](#ByteSizeFormatOption-enum)
 - [\[since 6.11\] enum KFormat::DistanceFormatOption](#DistanceFormatOption-enum)
 - [enum KFormat::DurationFormatOption](#DurationFormatOption-enum)
 - [\[since 6.15\] enum KFormat::TimeFormatOption](#TimeFormatOption-enum)
@@ -27,6 +28,7 @@ Class for formatting numbers and datetimes. [More...](#details)
 
 - [KFormat(const QLocale &locale = QLocale())](#KFormat)
 - [QString formatByteSize(double size, int precision = 1, KFormat::BinaryUnitDialect dialect = KFormat::DefaultBinaryDialect, KFormat::BinarySizeUnits units = KFormat::DefaultBinaryUnits) const](#formatByteSize)
+- [QString formatByteSize(double size, int precision, KFormat::BinaryUnitDialect dialect, KFormat::BinarySizeUnits units, KFormat::ByteSizeFormatOptions options) const](#formatByteSize-1) (since 6.33)
 - [QString formatDateTime(const QDateTime &dateTime, QLocale::FormatType format, KFormat::TimeFormatOptions options = KFormat::DoNotAddTimeZone) const](#formatDateTime) (since 6.32)
 - [QString formatDecimalDuration(quint64 msecs, int decimalPlaces = 2) const](#formatDecimalDuration)
 - [QString formatDistance(double distance, KFormat::DistanceFormatOptions = LocaleDistanceUnits) const](#formatDistance) (since 6.11)
@@ -86,6 +88,21 @@ Normally choosing DefaultBinaryDialect is the best option as that uses the user'
 | `KFormat::MetricBinaryDialect` | `2` | SI Units, kB, MB, etc. 10^(3\*n) |
 
 *See also* [BinarySizeUnits](kformat.md#BinarySizeUnits-enum), [formatByteSize](kformat.md#formatByteSize)
+
+### \[since 6.33\] enum KFormat::ByteSizeFormatOption {#ByteSizeFormatOption-enum}
+
+**flags KFormat::ByteSizeFormatOptions**
+
+Format flags for [formatByteSize](kformat.md#formatByteSize)()
+
+| Constant | Value | Description |
+| --- | --- | --- |
+| `KFormat::DefaultByteSizeFormat` | `0x0` | Show the fractional part with the given precision, e.g. "4.0 KiB" |
+| `KFormat::OmitZeroFraction` | `0x1` | Leave out the fractional part when the size is a whole number of the unit, e.g. "4 KiB", so that "4.0 KiB" only shows a size that was rounded |
+
+This enum was introduced in Qt 6.33.
+
+The `ByteSizeFormatOptions` type is a typedef for `QFlags<ByteSizeFormatOption>. `It stores an OR combination of `ByteSizeFormatOption` values.
 
 ### \[since 6.11\] enum KFormat::DistanceFormatOption {#DistanceFormatOption-enum}
 
@@ -216,6 +233,21 @@ small  = formatByteSize(100);
 Returns converted size as a translated string including the units. E.g. "1.23 KiB", "2 GB" (JEDEC), "4.2 kB" (Metric).
 
 *See also* [BinarySizeUnits](kformat.md#BinarySizeUnits-enum), [BinaryUnitDialect](kformat.md#BinaryUnitDialect-enum)
+
+### \[since 6.33\] QString KFormat::formatByteSize(double *size*, int *precision*, KFormat::BinaryUnitDialect *dialect*, KFormat::BinarySizeUnits *units*, KFormat::ByteSizeFormatOptions *options*) const {#formatByteSize-1}
+
+Converts `size` from bytes to the appropriate string representation, as [formatByteSize](kformat.md#formatByteSize)() above, with the format `options`.
+
+Example:
+
+```cpp
+QString whole, rounded;
+whole   = formatByteSize(4096, 1, KFormat::IECBinaryDialect, KFormat::DefaultBinaryUnits, KFormat::OmitZeroFraction);
+rounded = formatByteSize(4097, 1, KFormat::IECBinaryDialect, KFormat::DefaultBinaryUnits, KFormat::OmitZeroFraction);
+// whole == "4 KiB", rounded == "4.0 KiB"
+```
+
+This function was introduced in Qt 6.33.
 
 ### \[since 6.32\] QString KFormat::formatDateTime(const QDateTime &*dateTime*, QLocale::FormatType *format*, KFormat::TimeFormatOptions *options* = KFormat::DoNotAddTimeZone) const {#formatDateTime}
 

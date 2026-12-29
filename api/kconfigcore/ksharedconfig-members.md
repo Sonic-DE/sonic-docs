@@ -37,6 +37,9 @@ This is the complete list of members for [KSharedConfig](ksharedconfig.md), incl
 - [setLocale(const QString &) : bool](kconfig.md#setLocale)
 - [setMainConfigName(const QString &)](kconfig.md#setMainConfigName)
 - [setReadDefaults(bool)](kconfig.md#setReadDefaults)
-- [sync() : bool](kconfigbase.md#sync)
+- [syncLater()](kconfig.md#syncLater)
+- [syncLater()](kconfigbase.md#syncLater)
+- [syncNow() : bool](kconfig.md#syncNow)
+- [syncNow() : bool](kconfigbase.md#syncNow)
 
 KSharedConfig also inherits the members of [QSharedData](https://doc.qt.io/qt-6/qshareddata-members.html).

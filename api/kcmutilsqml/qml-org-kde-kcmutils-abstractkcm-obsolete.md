@@ -18,7 +18,7 @@ parent: "kcmutilsqml/qml-org-kde-kcmutils-abstractkcm"
 
 This property is deprecated. We strongly advise against using it in new code.
 
-\* Use [forceFooterSeparator](qml-org-kde-kcmutils-abstractkcm.md#forceFooterSeparator-prop) and/or [footerPaddingEnabled](qml-org-kde-kcmutils-abstractkcm.md#footerPaddingEnabled-prop) instead
+Use [forceFooterSeparator](qml-org-kde-kcmutils-abstractkcm.md#forceFooterSeparator-prop) and/or [footerPaddingEnabled](qml-org-kde-kcmutils-abstractkcm.md#footerPaddingEnabled-prop) instead
 
 Whether the footer should have extra space and a separator line drawn above it.
 

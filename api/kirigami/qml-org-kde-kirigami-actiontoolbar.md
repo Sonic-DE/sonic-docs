@@ -14,7 +14,7 @@ A toolbar built from a list of actions. [More...](#details)
 
 Creates a toolbar out of a list of [actions](qml-org-kde-kirigami-actiontoolbar.md#actions-prop). Each item is a [QtQuick](https://doc.qt.io/qt-6/qtquick-qmlmodule.html).Controls.[ToolButton](https://doc.qt.io/qt-6/qml-qtquick-controls-toolbutton.html) by default, but this can be overridden by setting the Action.displayComponent property on that item's Action.
 
-The default behavior of [ActionToolBar](qml-org-kde-kirigami-actiontoolbar.md) is to display as many items as possible, placing the ones that don't fit into an overflow menu. You can control this behavior by setting the displayHint property on an item's Action. For example, when setting the [DisplayHint](qml-org-kde-kirigami-layouts-displayhint.md).KeepVisible display hint, [ActionToolBar](qml-org-kde-kirigami-actiontoolbar.md) will try to keep that action's item in view as long as possible, transforming it into an icon-only button if a button with an icon and text doesn't fit.
+The default behavior of [ActionToolBar](qml-org-kde-kirigami-actiontoolbar.md) is to display as many items as possible, placing the ones that don't fit into an overflow menu. You can control this behavior by setting the displayHint property on an item's Action. For example, when setting the [DisplayHint](qml-org-kde-kirigami-layouts-displayhint.md).KeepVisible display hint, [ActionToolBar](qml-org-kde-kirigami-actiontoolbar.md) will try to keep that action's item in view as long as possible. It moves ordinary actions into the overflow menu before falling back to an icon-only button.
 
 ## Property Documentation {#property-documentation}
 

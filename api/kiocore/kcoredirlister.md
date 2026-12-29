@@ -28,6 +28,7 @@ Helper class for the kiojob used to list and update a directory. [More...](#deta
 - [mimeFilter : QStringList](#mimeFilter-prop)
 - [nameFilter : QString](#nameFilter-prop)
 - [requestMimeTypeWhileListing : bool](#requestMimeTypeWhileListing-prop)
+- [requestSizeOnDiskWhileListing : bool](#requestSizeOnDiskWhileListing-prop)
 - [showHiddenFiles : bool](#showHiddenFiles-prop)
 
 ## Public Functions
@@ -51,6 +52,7 @@ Helper class for the kiojob used to list and update a directory. [More...](#deta
 - [bool openUrl(const QUrl &dirUrl, KCoreDirLister::OpenUrlFlags flags = NoFlags)](#openUrl)
 - [bool quickFilterMode() const](#quickFilterMode) (since 6.14)
 - [bool requestMimeTypeWhileListing() const](#requestMimeTypeWhileListing)
+- [bool requestSizeOnDiskWhileListing() const](#requestSizeOnDiskWhileListing) (since 6.33)
 - [KFileItem rootItem() const](#rootItem)
 - [void setAutoErrorHandlingEnabled(bool enable)](#setAutoErrorHandlingEnabled)
 - [void setAutoUpdate(bool enable)](#setAutoUpdate)
@@ -61,6 +63,7 @@ Helper class for the kiojob used to list and update a directory. [More...](#deta
 - [void setNameFilter(const QString &filter)](#setNameFilter)
 - [void setQuickFilterMode(bool quickFilterMode)](#setQuickFilterMode) (since 6.14)
 - [void setRequestMimeTypeWhileListing(bool request)](#setRequestMimeTypeWhileListing)
+- [void setRequestSizeOnDiskWhileListing(bool request)](#setRequestSizeOnDiskWhileListing) (since 6.33)
 - [void setShowHiddenFiles(bool showHiddenFiles)](#setShowHiddenFiles)
 - [bool showHiddenFiles() const](#showHiddenFiles)
 - [void stop()](#stop)
@@ -85,7 +88,7 @@ Helper class for the kiojob used to list and update a directory. [More...](#deta
 - [void percent(int percent)](#percent)
 - [void processedSize(KIO::filesize\_t size)](#processedSize)
 - [void redirection(const QUrl &oldUrl, const QUrl &newUrl)](#redirection)
-- [void refreshItems(const QList\<QPair\<KFileItem, KFileItem\>\> &items)](#refreshItems)
+- [void refreshItems(const QList\<std::pair\<KFileItem, KFileItem\>\> &items)](#refreshItems)
 - [void speed(int bytes\_per\_second)](#speed)
 - [void started(const QUrl &dirUrl)](#started)
 - [void totalSize(KIO::filesize\_t size)](#totalSize)
@@ -188,6 +191,13 @@ Used by [items](kcoredirlister.md#items)() and [itemsForDir](kcoredirlister.md#i
 
 - `bool` **[requestMimeTypeWhileListing](kcoredirlister.md#requestMimeTypeWhileListing)**() const
 - `void` **[setRequestMimeTypeWhileListing](kcoredirlister.md#setRequestMimeTypeWhileListing)**(`bool` *request*)
+
+### requestSizeOnDiskWhileListing : bool {#requestSizeOnDiskWhileListing-prop}
+
+**Access functions:**
+
+- `bool` **[requestSizeOnDiskWhileListing](kcoredirlister.md#requestSizeOnDiskWhileListing)**() const
+- `void` **[setRequestSizeOnDiskWhileListing](kcoredirlister.md#setRequestSizeOnDiskWhileListing)**(`bool` *request*)
 
 ### showHiddenFiles : bool {#showHiddenFiles-prop}
 
@@ -460,7 +470,7 @@ Signals a redirection.
 
 `newUrl` the new URL
 
-### \[signal\] void KCoreDirLister::refreshItems(const QList\<QPair\<KFileItem, KFileItem\>\> &*items*) {#refreshItems}
+### \[signal\] void KCoreDirLister::refreshItems(const QList\<std::pair\<KFileItem, KFileItem\>\> &*items*) {#refreshItems}
 
 Signal an item to refresh (its MIME-type/icon/name has changed).
 
@@ -481,6 +491,18 @@ Returns `true` if the worker is asked for MIME types, `false` otherwise.
 > **Note:** Getter function for property [requestMimeTypeWhileListing](kcoredirlister.md#requestMimeTypeWhileListing-prop).
 
 *See also* [setRequestMimeTypeWhileListing](kcoredirlister.md#setRequestMimeTypeWhileListing)()
+
+### \[since 6.33\] bool KCoreDirLister::requestSizeOnDiskWhileListing() const {#requestSizeOnDiskWhileListing}
+
+Returns `true` if the worker is asked for how much room each entry takes up on its storage, `false` otherwise.
+
+When this is on, [KFileItem::sizeOnDisk](kfileitem.md#sizeOnDisk)() has an answer for the entries of a listing, on the protocols that can tell. A listing then carries one more number per entry, which is why it is off by default.
+
+> **Note:** Getter function for property [requestSizeOnDiskWhileListing](kcoredirlister.md#requestSizeOnDiskWhileListing-prop).
+
+This function was introduced in Qt 6.33.
+
+*See also* [setRequestSizeOnDiskWhileListing](kcoredirlister.md#setRequestSizeOnDiskWhileListing)()
 
 ### KFileItem KCoreDirLister::rootItem() const {#rootItem}
 
@@ -599,6 +621,20 @@ Toggles whether to request MIME types from the worker or in-process.
 > **Note:** Setter function for property [requestMimeTypeWhileListing](kcoredirlister.md#requestMimeTypeWhileListing-prop).
 
 *See also* [requestMimeTypeWhileListing](kcoredirlister.md#requestMimeTypeWhileListing)()
+
+### \[since 6.33\] void KCoreDirLister::setRequestSizeOnDiskWhileListing(bool *request*) {#setRequestSizeOnDiskWhileListing}
+
+Toggles whether to ask the worker for how much room each entry takes up on its storage.
+
+`request` set to `true` to ask for it.
+
+> **Note:** If this is changed while the lister is already listing a directory, it will only have an effect the next time [openUrl](kcoredirlister.md#openUrl)() is called.
+
+> **Note:** Setter function for property [requestSizeOnDiskWhileListing](kcoredirlister.md#requestSizeOnDiskWhileListing-prop).
+
+This function was introduced in Qt 6.33.
+
+*See also* [requestSizeOnDiskWhileListing](kcoredirlister.md#requestSizeOnDiskWhileListing)()
 
 ### void KCoreDirLister::setShowHiddenFiles(bool *showHiddenFiles*) {#setShowHiddenFiles}
 

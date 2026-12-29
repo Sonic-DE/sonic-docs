@@ -65,7 +65,7 @@ Let kpasswdserver ask the user for authentication information.
 
 `usertime` the X11 user time from the calling application, so that the dialog (e.g. wallet password) respects focus-prevention rules. Use KUserTimestamp::userTimestamp in the GUI application from which the request originates.
 
-Returns a KIO error code: [KJob::NoError](../kcoreaddons/kjob.md#anonymous-kjob-h-307-enum) (0) on success, otherwise ERR\_USER\_CANCELED if the user canceled, or ERR\_PASSWD\_SERVER if we couldn't communicate with kpasswdserver.
+Returns a KIO error code: [KJob::NoError](../kcoreaddons/kjob.md#anonymous-kjob-h-312-enum) (0) on success, otherwise ERR\_USER\_CANCELED if the user canceled, or ERR\_PASSWD\_SERVER if we couldn't communicate with kpasswdserver.
 
 If [NoError](https://doc.qt.io/qt-6/qdtls.html#QDtlsError-enum) is returned, then `info` will contain the authentication information that was retrieved.
 

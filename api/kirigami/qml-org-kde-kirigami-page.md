@@ -15,6 +15,8 @@ A container for all the app pages. [More...](#details)
 
 Everything pushed to the [ApplicationWindow](qml-org-kde-kirigami-applicationwindow.md)'s pageStack should be a Page.
 
+The background of the Page is provided by the style in use. It can be any Item, so don't assume it is a Rectangle or that it has a color. You can test various background styles with 'tests/PageBackgroundTest.qml'
+
 For content that should be scrollable, such as ListViews, use [ScrollablePage](qml-org-kde-kirigami-scrollablepage.md) instead.
 
 *See also* [ScrollablePage](qml-org-kde-kirigami-scrollablepage.md)

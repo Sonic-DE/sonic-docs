@@ -71,7 +71,7 @@ Reference documentation for the SonicDE libraries, generated from their source c
 - [KService C++ Classes](kservice/kservice-module.md): KService allows to query information about installed applications and their associated file types.
 - [KStatusNotifierItem C++ Classes](kstatusnotifieritem/kstatusnotifieritem-module.md): Components to make a tray icon available over D-Bus.
 - [KStyle C++ Classes](kstyle/kstyle-module.md): Integration of Qt application with KDE workspaces.
-- [KSvg C++ Classes](ksvg/ksvg-module.md): A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.
+- [KSvg C++ Classes](ksvg/ksvg-module.md): A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching.
 - [KSyntaxHighlighting C++ Classes](ksyntaxhighlighting/ksyntaxhighlighting-module.md): KSyntaxHighlighting is a stand-alone implementation of the Kate syntax highlighting engine.
 - [KTextEditor C++ Classes](ktexteditor/ktexteditor-module.md): KTextEditor is a full text editor component.
 - [KTextWidgets C++ Classes](ktextwidgets/ktextwidgets-module.md): KTextWidgets is a collection of text editing widgets.
@@ -139,7 +139,7 @@ Reference documentation for the SonicDE libraries, generated from their source c
 - [KQuickControls QML Types](kquickcontrols/org-kde-kquickcontrols-qmlmodule.md): Extensions to Qt Quick Controls.
 - [KQuickControlsAddons QML Types](kquickcontrolsaddons/org-kde-kquickcontrolsaddons-qmlmodule.md): Extensions to Qt Quick Controls.
 - [KQuickImageEditor QML Types](kquickimageeditor/org-kde-kquickimageeditor-qmlmodule.md): QML components providing basic image editing capabilities.
-- [KSvg QML Types](ksvgqml/org-kde-ksvg-qmlmodule.md): A QML module for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.
+- [KSvg QML Types](ksvgqml/org-kde-ksvg-qmlmodule.md): A QML module for rendering SVG-based themes with stylesheet re-coloring and in-process caching.
 - [KSyntaxHighlighting QML Types](ksyntaxhighlightingqml/org-kde-syntaxhighlighting-qmlmodule.md): Syntax highlighting engine for Kate syntax definitions.
 - [KUserFeedback QML Types](kuserfeedbackqml/org-kde-userfeedback-qmlmodule.md): Framework for collecting feedback from application users via telemetry and targeted surveys.
 - [KWindowSystem QML Types](kwindowsystem/org-kde-kwindowsystem-qmlmodule.md): Access to the windowing system.

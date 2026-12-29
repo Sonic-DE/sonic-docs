@@ -23,7 +23,7 @@ Object for saving and restoring state in QTreeViews and QItemSelectionModels. [M
 - [void restoreExpanded(const QStringList &indexStrings)](#restoreExpanded)
 - [void restoreScrollState(int verticalScoll, int horizontalScroll)](#restoreScrollState)
 - [void restoreSelection(const QStringList &indexStrings)](#restoreSelection)
-- [QPair\<int, int\> scrollState() const](#scrollState)
+- [std::pair\<int, int\> scrollState() const](#scrollState)
 - [QStringList selectionKeys() const](#selectionKeys)
 - [QItemSelectionModel \*selectionModel() const](#selectionModel)
 - [void setSelectionModel(QItemSelectionModel \*selectionModel)](#setSelectionModel)
@@ -193,7 +193,7 @@ Restores the scroll state of the [QAbstractScrollArea](https://doc.qt.io/qt-6/qa
 
 Select the indexes described by `indexStrings`
 
-### QPair\<int, int\> KViewStateSerializer::scrollState() const {#scrollState}
+### std::pair\<int, int\> KViewStateSerializer::scrollState() const {#scrollState}
 
 Returns the vertical and horizontal scroll of the [QAbstractScrollArea](https://doc.qt.io/qt-6/qabstractscrollarea.html).
 

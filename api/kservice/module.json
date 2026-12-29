@@ -176,9 +176,19 @@
                     "substituteUid"
                 ],
                 [
+                    "supportedIntents",
+                    "supportedIntents() const : QStringList",
+                    "supportedIntents"
+                ],
+                [
                     "supportedProtocols",
                     "supportedProtocols() const : QStringList",
                     "supportedProtocols"
+                ],
+                [
+                    "supportedScopesForIntent",
+                    "supportedScopesForIntent(const QString &) const : QStringList",
+                    "supportedScopesForIntent"
                 ],
                 [
                     "terminal",

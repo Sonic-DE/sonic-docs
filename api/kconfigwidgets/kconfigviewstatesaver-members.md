@@ -18,7 +18,7 @@ This is the complete list of members for [KConfigViewStateSaver](kconfigviewstat
 - [restoreSelection(const QStringList &)](../kwidgetsaddons/kviewstateserializer.md#restoreSelection)
 - [restoreState(const KConfigGroup &)](kconfigviewstatesaver.md#restoreState)
 - [saveState(KConfigGroup &)](kconfigviewstatesaver.md#saveState)
-- [scrollState() const : QPair\<int, int\>](../kwidgetsaddons/kviewstateserializer.md#scrollState)
+- [scrollState() const : std::pair\<int, int\>](../kwidgetsaddons/kviewstateserializer.md#scrollState)
 - [selectionKeys() const : QStringList](../kwidgetsaddons/kviewstateserializer.md#selectionKeys)
 - [selectionModel() const : QItemSelectionModel \*](../kwidgetsaddons/kviewstateserializer.md#selectionModel)
 - [setSelectionModel(QItemSelectionModel \*)](../kwidgetsaddons/kviewstateserializer.md#setSelectionModel)

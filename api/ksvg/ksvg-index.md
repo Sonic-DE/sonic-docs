@@ -1,13 +1,13 @@
 ---
 title: "KSvg"
-description: "A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.."
+description: "A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching.."
 ---
 
 # KSvg
 
-A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching..
+A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching..
 
-A library for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.
+A library for rendering SVG-based themes with stylesheet re-coloring and in-process caching.
 
 ## Using the Module {#using-the-module}
 

@@ -4,7 +4,7 @@
     "module": "ksvgqml",
     "sections": [
         {
-            "description": "A QML module for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.",
+            "description": "A QML module for rendering SVG-based themes with stylesheet re-coloring and in-process caching.",
             "page": "ksvgqml/org-kde-ksvg-qmlmodule",
             "pages": [
                 [

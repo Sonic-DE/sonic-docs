@@ -1,11 +1,11 @@
 ---
 title: "KSvg QML Types"
-description: "A QML module for rendering SVG-based themes with stylesheet re-coloring and on-disk caching."
+description: "A QML module for rendering SVG-based themes with stylesheet re-coloring and in-process caching."
 ---
 
 # KSvg QML Types
 
-A QML module for rendering SVG-based themes with stylesheet re-coloring and on-disk caching.
+A QML module for rendering SVG-based themes with stylesheet re-coloring and in-process caching.
 
 - [FrameSvg](qml-org-kde-ksvg-framesvg.md)
 - [FrameSvgItem](qml-org-kde-ksvg-framesvgitem.md): An SVG Item with borders.

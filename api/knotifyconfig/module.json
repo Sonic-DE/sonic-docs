@@ -20,6 +20,11 @@
                     "configure"
                 ],
                 [
+                    "createDialog",
+                    "createDialog(QWidget *, const QString &) : QDialog *",
+                    "createDialog"
+                ],
+                [
                     "disableAllSounds",
                     "disableAllSounds()",
                     "disableAllSounds"

@@ -11,6 +11,7 @@ This is the complete list of members for [KNotifyConfigWidget](knotifyconfigwidg
 - [KNotifyConfigWidget(QWidget \*)](knotifyconfigwidget.md#KNotifyConfigWidget)
 - [changed(bool)](knotifyconfigwidget.md#changed)
 - [configure(QWidget \*, const QString &) : KNotifyConfigWidget \*](knotifyconfigwidget.md#configure)
+- [createDialog(QWidget \*, const QString &) : QDialog \*](knotifyconfigwidget.md#createDialog)
 - [disableAllSounds()](knotifyconfigwidget.md#disableAllSounds)
 - [revertToDefaults()](knotifyconfigwidget.md#revertToDefaults)
 - [save()](knotifyconfigwidget.md#save)

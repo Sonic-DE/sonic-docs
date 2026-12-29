@@ -11,7 +11,7 @@ QML types for creating config modules.
 - [GridDelegate](qml-org-kde-kcmutils-griddelegate.md): Base delegate for KControlmodules based on Grid views of thumbnails.
 - [GridView](qml-org-kde-kcmutils-gridview.md): A ScrollView containing a GridView, with the default behavior about sizing and background as recommended by the user interface guidelines.
 - [GridViewKCM](qml-org-kde-kcmutils-gridviewkcm.md): This component is intended to be used as the root item for KCMs that are based upon a grid view of thumbnails, such as the theme or wallpaper selectors.
-- [KCMLauncher](qml-org-kde-kcmutils-kcmlauncher.md)
+- [KCMLauncher](qml-org-kde-kcmutils-kcmlauncher.md): Interface for opening Systems Settings.
 - [PluginDelegate](qml-org-kde-kcmutils-plugindelegate.md)
 - [PluginSelector](qml-org-kde-kcmutils-pluginselector.md): ListView for showing plugins with their info and configuration.
 - [ScrollView](qml-org-kde-kcmutils-scrollview.md): A ScrollView containing a GridView, with the default behavior about sizing and background as recommended by the user interface guidelines.

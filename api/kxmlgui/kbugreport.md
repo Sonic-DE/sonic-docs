@@ -20,10 +20,6 @@ A dialog box for sending bug reports. [More...](#details)
 - [~KBugReport()](#dtor.KBugReport)
 - [void accept()](#accept)
 
-## Protected Functions
-
-- [bool sendBugReport()](#sendBugReport)
-
 ## Detailed Description {#details}
 
 All the information needed by the dialog box (program name, version, bug-report address, etc.) comes from the [KAboutData](../kcoreaddons/kaboutdata.md) class. Make sure you create an instance of [KAboutData](../kcoreaddons/kaboutdata.md) and call [KAboutData::setApplicationData](../kcoreaddons/kaboutdata.md#setApplicationData)(\<aboutData\>).
@@ -45,9 +41,3 @@ Destructor.
 Reimplements: [QDialog::accept()](https://doc.qt.io/qt-6/qdialog.html#accept).
 
 OK has been clicked.
-
-### \[protected\] bool KBugReport::sendBugReport() {#sendBugReport}
-
-Attempt to e-mail the bug report.
-
-Returns true on success.

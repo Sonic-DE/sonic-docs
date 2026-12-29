@@ -579,9 +579,9 @@ Find a new NetworkInterface object given its UNI. This pointer is owned by the S
 
 `uni` the identifier of the network interface to find Returns a valid NetworkInterface object if there's a device having the given UNI, an invalid one otherwise
 
-### QList\<QPair\<int, int\>\> NetworkManager::getAFreqs() {#getAFreqs}
+### QList\<std::pair\<int, int\>\> NetworkManager::getAFreqs() {#getAFreqs}
 
-### QList\<QPair\<int, int\>\> NetworkManager::getBFreqs() {#getBFreqs}
+### QList\<std::pair\<int, int\>\> NetworkManager::getBFreqs() {#getBFreqs}
 
 ### QDBusPendingReply\<QString, QString\> NetworkManager::getLogging() {#getLogging}
 

@@ -99,10 +99,12 @@ A [KFileItem](kfileitem.md) is a generic class to handle a file, local or remote
 - [void refresh()](#refresh)
 - [void refreshMimeType()](#refreshMimeType)
 - [void setDelayedMimeTypes(bool b)](#setDelayedMimeTypes)
+- [void setDeterminedMimeType(const QMimeType &mimeType)](#setDeterminedMimeType) (since 6.33)
 - [void setLocalPath(const QString &path)](#setLocalPath)
 - [void setName(const QString &name)](#setName)
 - [void setUrl(const QUrl &url)](#setUrl)
 - [KIO::filesize\_t size() const](#size)
+- [std::optional\<KIO::filesize\_t\> sizeOnDisk() const](#sizeOnDisk) (since 6.33)
 - [QString suffix() const](#suffix) (since 6.0)
 - [QUrl targetUrl() const](#targetUrl)
 - [QString text() const](#text)
@@ -645,6 +647,12 @@ Re-reads MIME type information. This is called when the MIME type database chang
 
 Sets MIME type determination to be immediate or on demand. Call this after the constructor, and before using any MIME-type-related method. 5.0
 
+### \[since 6.33\] void KFileItem::setDeterminedMimeType(const QMimeType &*mimeType*) {#setDeterminedMimeType}
+
+Sets the MIME type found for the file item, for example by content in another thread. The MIME type and the icon are then final, as after [determineMimeType](kfileitem.md#determineMimeType)(). An invalid type is ignored.
+
+This function was introduced in Qt 6.33.
+
 ### void KFileItem::setLocalPath(const QString &*path*) {#setLocalPath}
 
 Sets the item's local path (UDS\_LOCAL\_PATH). Do not call unless you know what you are doing! This won't change the item's name or URL. (used for example when an item got renamed).
@@ -680,6 +688,14 @@ Sets the item's URL. Do not call unless you know what you are doing! (used for e
 Returns the size of the file, if known.
 
 Returns 0 otherwise.
+
+### \[since 6.33\] std::optional\<KIO::filesize\_t\> KFileItem::sizeOnDisk() const {#sizeOnDisk}
+
+Returns the space the file takes up on the storage it lives on, which is what the filesystem has allocated to it rather than how many bytes of data it holds. Larger than [size](kfileitem.md#size)() for a file whose last block is partly unused, smaller for one that is sparse or compressed, and a folder takes up room for its own list of entries.
+
+Empty unless the listing was asked for [KIO::StatSizeOnDisk](kio.md#StatDetail-enum), and unless the protocol has an answer, which so far means local files.
+
+This function was introduced in Qt 6.33.
 
 ### \[since 6.0\] QString KFileItem::suffix() const {#suffix}
 

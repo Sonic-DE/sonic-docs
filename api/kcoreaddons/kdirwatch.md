@@ -111,13 +111,17 @@ Stops scanning and cleans up.
 
 ### void KDirWatch::addDir(const QString &*path*, KDirWatch::WatchModes *watchModes* = WatchDirOnly) {#addDir}
 
-Adds a directory to be watched.
+Adds a directory `path` to be watched.
 
-The directory does not have to exist. When `watchModes` is set to [WatchDirOnly](kdirwatch.md#WatchMode-enum) (the default), the signals [dirty](kdirwatch.md#dirty)(), [created](kdirwatch.md#created)(), [deleted](kdirwatch.md#deleted)() can be emitted, all for the watched directory. When `watchModes` is set to [WatchFiles](kdirwatch.md#WatchMode-enum), all files in the watched directory are watched for changes, too. Thus, the signals [dirty](kdirwatch.md#dirty)(), [created](kdirwatch.md#created)(), [deleted](kdirwatch.md#deleted)() can be emitted. When `watchModes` is set to [WatchSubDirs](kdirwatch.md#WatchMode-enum), all subdirs are watched using the same flags specified in `watchModes` (symlinks aren't followed). If the `path` points to a symlink to a directory, the target directory is watched instead. If you want to watch the link, use `addFile()`.
+The directory does not have to exist.
 
-`path` the path to watch
+When `watchModes` is set to [WatchDirOnly](kdirwatch.md#WatchMode-enum) (the default), the signals [dirty](kdirwatch.md#dirty)(), [created](kdirwatch.md#created)(), [deleted](kdirwatch.md#deleted)() can be emitted, all for the watched directory.
 
-`watchModes` watch modes
+When `watchModes` is set to [WatchFiles](kdirwatch.md#WatchMode-enum), all files in the watched directory are watched for changes, too. Thus, the signals [dirty](kdirwatch.md#dirty)(), [created](kdirwatch.md#created)(), [deleted](kdirwatch.md#deleted)() can be emitted.
+
+When `watchModes` is set to [WatchSubDirs](kdirwatch.md#WatchMode-enum), all subdirs are watched using the same flags specified in `watchModes` (symlinks aren't followed).
+
+If the `path` points to a symlink to a directory, the target directory is watched instead. If you want to watch the link, use `addFile()`.
 
 *See also* [KDirWatch::WatchMode](kdirwatch.md#WatchMode-enum)
 
@@ -144,8 +148,6 @@ Emitted when a file or directory (being watched explicitly) is created. This is 
 Returns the time the directory/file was last changed.
 
 `path` the file to check
-
-Returns the date of the last modification
 
 ### \[signal\] void KDirWatch::deleted(const QString &*path*) {#deleted}
 

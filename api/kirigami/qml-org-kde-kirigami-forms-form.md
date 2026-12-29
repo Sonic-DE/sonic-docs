@@ -55,3 +55,13 @@ Kirigami.Form {
 ```
 
 *See also* [FormGroup](qml-org-kde-kirigami-forms-formgroup.md), [FormEntry](qml-org-kde-kirigami-forms-formentry.md)
+
+## Property Documentation {#property-documentation}
+
+### \[read-only, since 6.33\] wideMode : bool {#wideMode-prop}
+
+true if this Form is using a 'wide screen' layout.
+
+If the width of this Form is not sufficient to display each [FormEntry](qml-org-kde-kirigami-forms-formentry.md) title and contentItem together on a single line, then this property will be false and the title (if one is set) will be displayed above the contentItem as if the [FormEntry](qml-org-kde-kirigami-forms-formentry.md) fullWidth property was set for all entries in the Form.
+
+This property was introduced in Qt 6.33.

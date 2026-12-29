@@ -38,6 +38,7 @@ Iconloader for KDE. [More...](#details)
 - [QPixmap loadMimeTypeIcon(const QString &iconName, KIconLoader::Group group, int size = 0, int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr) const](#loadMimeTypeIcon)
 - [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, const QSize &size = QSize(0, 0), int state = KIconLoader::DefaultState, const QStringList &overlays = QStringList(), QString \*path\_store = nullptr, bool canReturnNull = false) const](#loadScaledIcon)
 - [QPixmap loadScaledIcon(const QString &name, KIconLoader::Group group, qreal scale, const QSize &size, int state, const QStringList &overlays, QString \*path\_store, bool canReturnNull, const std::optional\<KIconColors\> &colorScheme) const](#loadScaledIcon-2)
+- [QSet\<QString\> queryIconNames() const](#queryIconNames) (since 6.33)
 - [QStringList queryIcons() const](#queryIcons) (since 6.11)
 - [QStringList queryIcons(int group\_or\_size, KIconLoader::Context context = KIconLoader::Any) const](#queryIcons-1)
 - [QStringList queryIconsByContext(int group\_or\_size, KIconLoader::Context context = KIconLoader::Any) const](#queryIconsByContext)
@@ -353,9 +354,17 @@ Returns the [QPixmap](https://doc.qt.io/qt-6/qpixmap.html). Can be null when not
 
 *See also* [drawOverlays](kiconloader-obsolete.md#drawOverlays)()
 
+### \[since 6.33\] QSet\<QString\> KIconLoader::queryIconNames() const {#queryIconNames}
+
+Query all available icons.
+
+Returns the list of icon names
+
+This function was introduced in Qt 6.33.
+
 ### \[since 6.11\] QStringList KIconLoader::queryIcons() const {#queryIcons}
 
-Queries all available icons.
+Queries all available icon paths.
 
 This function was introduced in Qt 6.11.
 

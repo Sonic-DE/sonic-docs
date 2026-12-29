@@ -17,4 +17,5 @@ This is the complete list of members for [KConfigBase](kconfigbase.md), includin
 - [isGroupImmutable(const QString &) const : bool](kconfigbase.md#isGroupImmutable)
 - [isImmutable() const : bool](kconfigbase.md#isImmutable)
 - [markAsClean()](kconfigbase.md#markAsClean)
-- [sync() : bool](kconfigbase.md#sync)
+- [syncLater()](kconfigbase.md#syncLater)
+- [syncNow() : bool](kconfigbase.md#syncNow)

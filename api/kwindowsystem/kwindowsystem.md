@@ -54,7 +54,7 @@ Enum describing the windowing system platform used by the [QGuiApplication](http
 | --- | --- | --- |
 | `KWindowSystem::Platform::Unknown` | `0` | A platform unknown to the application is used |
 | `KWindowSystem::Platform::X11` | `1` | The X11 window system. |
-| `KWindowSystem::Platform::Wayland` | ? | The Wayland window system. |
+| `KWindowSystem::Platform::Wayland` | `2` | The Wayland window system. Only here so applications that name it compile; SonicDE never reports it. |
 
 *See also* [platform](kwindowsystem.md#platform)()
 

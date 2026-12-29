@@ -6842,7 +6842,7 @@
                 ],
                 [
                     "scrollState",
-                    "scrollState() const : QPair<int, int>",
+                    "scrollState() const : std::pair<int, int>",
                     "scrollState"
                 ],
                 [

@@ -175,6 +175,11 @@
                     "requestMimeTypeWhileListing-prop"
                 ],
                 [
+                    "requestSizeOnDiskWhileListing",
+                    "requestSizeOnDiskWhileListing : bool",
+                    "requestSizeOnDiskWhileListing-prop"
+                ],
+                [
                     "showHiddenFiles",
                     "showHiddenFiles : bool",
                     "showHiddenFiles-prop"
@@ -356,13 +361,18 @@
                 ],
                 [
                     "refreshItems",
-                    "refreshItems(const QList<QPair<KFileItem, KFileItem>> &)",
+                    "refreshItems(const QList<std::pair<KFileItem, KFileItem>> &)",
                     "refreshItems"
                 ],
                 [
                     "requestMimeTypeWhileListing",
                     "requestMimeTypeWhileListing() const : bool",
                     "requestMimeTypeWhileListing"
+                ],
+                [
+                    "requestSizeOnDiskWhileListing",
+                    "requestSizeOnDiskWhileListing() const : bool",
+                    "requestSizeOnDiskWhileListing"
                 ],
                 [
                     "rootItem",
@@ -413,6 +423,11 @@
                     "setRequestMimeTypeWhileListing",
                     "setRequestMimeTypeWhileListing(bool)",
                     "setRequestMimeTypeWhileListing"
+                ],
+                [
+                    "setRequestSizeOnDiskWhileListing",
+                    "setRequestSizeOnDiskWhileListing(bool)",
+                    "setRequestSizeOnDiskWhileListing"
                 ],
                 [
                     "setShowHiddenFiles",
@@ -914,6 +929,11 @@
                     "setDelayedMimeTypes"
                 ],
                 [
+                    "setDeterminedMimeType",
+                    "setDeterminedMimeType(const QMimeType &)",
+                    "setDeterminedMimeType"
+                ],
+                [
                     "setLocalPath",
                     "setLocalPath(const QString &)",
                     "setLocalPath"
@@ -932,6 +952,11 @@
                     "size",
                     "size() const : KIO::filesize_t",
                     "size"
+                ],
+                [
+                    "sizeOnDisk",
+                    "sizeOnDisk() const : std::optional<KIO::filesize_t>",
+                    "sizeOnDisk"
                 ],
                 [
                     "suffix",
@@ -1795,6 +1820,42 @@
                     "QObject",
                     "https://doc.qt.io/qt-6/qobject-members.html"
                 ]
+            ]
+        },
+        {
+            "bases": [
+                "kcoreaddons/kjob"
+            ],
+            "members": [
+                [
+                    "FuseMountJob",
+                    "FuseMountJob(const QUrl &, QObject *)",
+                    "FuseMountJob"
+                ],
+                [
+                    "localPath",
+                    "localPath() const : QString",
+                    "localPath"
+                ],
+                [
+                    "setTimeout",
+                    "setTimeout(int)",
+                    "setTimeout"
+                ],
+                [
+                    "start",
+                    "start()",
+                    "start"
+                ],
+                [
+                    "url",
+                    "url() const : QUrl",
+                    "url"
+                ]
+            ],
+            "name": "KIO::FuseMountJob",
+            "page": "kiocore/kio-fusemountjob",
+            "qtBases": [
             ]
         },
         {
@@ -2685,8 +2746,13 @@
                 ],
                 [
                     "listEntry",
-                    "listEntry(const KIO::UDSEntry &)",
+                    "listEntry(KIO::UDSEntry &&)",
                     "listEntry"
+                ],
+                [
+                    "listEntry",
+                    "listEntry(const KIO::UDSEntry &)",
+                    "listEntry-1"
                 ],
                 [
                     "mapConfig",
@@ -3874,6 +3940,10 @@
                 [
                     "kiocore/kio-forwardingworkerbase",
                     "KIO::ForwardingWorkerBase"
+                ],
+                [
+                    "kiocore/kio-fusemountjob",
+                    "KIO::FuseMountJob"
                 ],
                 [
                     "kiocore/kio-job",

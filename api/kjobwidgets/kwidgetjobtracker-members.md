@@ -10,7 +10,7 @@ This is the complete list of members for [KWidgetJobTracker](kwidgetjobtracker.m
 
 - [KWidgetJobTracker(QWidget \*)](kwidgetjobtracker.md#KWidgetJobTracker)
 - [autoDelete(KJob \*) const : bool](kabstractwidgetjobtracker.md#autoDelete)
-- [description(KJob \*, const QString &, const QPair\<QString, QString\> &, const QPair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
+- [description(KJob \*, const QString &, const std::pair\<QString, QString\> &, const std::pair\<QString, QString\> &)](../kcoreaddons/kjobtrackerinterface.md#description)
 - [finished(KJob \*)](../kcoreaddons/kjobtrackerinterface.md#finished)
 - [infoMessage(KJob \*, const QString &)](../kcoreaddons/kjobtrackerinterface.md#infoMessage)
 - [keepOpen(KJob \*) const : bool](kwidgetjobtracker.md#keepOpen)

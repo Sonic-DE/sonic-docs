@@ -12,7 +12,8 @@ Interface to interact with configuration. [More...](#details)
   `target_link_libraries(mytarget PRIVATE KF6::ConfigCore)`
 - **Inherited By:** [KConfig](kconfig.md) and [KConfigGroup](kconfiggroup.md)
 
-[List of all members, including inherited members](kconfigbase-members.md)
+[List of all members, including inherited members](kconfigbase-members.md)  
+[Deprecated members](kconfigbase-obsolete.md)
 
 ## Public Types
 
@@ -30,7 +31,8 @@ Interface to interact with configuration. [More...](#details)
 - [bool isGroupImmutable(const QString &group) const](#isGroupImmutable)
 - [bool isImmutable() const](#isImmutable)
 - [void markAsClean()](#markAsClean)
-- [bool sync()](#sync)
+- [void syncLater()](#syncLater) (since 6.33)
+- [bool syncNow()](#syncNow) (since 6.33)
 
 ## Detailed Description {#details}
 
@@ -116,10 +118,18 @@ Checks whether this configuration object can be modified.
 
 ### \[pure virtual\] void KConfigBase::markAsClean() {#markAsClean}
 
-Reset the dirty flags of all entries in the entry map, so the values will not be written to disk on a later call to [sync](kconfigbase.md#sync)().
+Reset the dirty flags of all entries in the entry map, so the values will not be written to disk on a later call to [syncNow](kconfigbase.md#syncNow)() or [syncLater](kconfigbase.md#syncLater)().
 
-### \[pure virtual\] bool KConfigBase::sync() {#sync}
+### \[since 6.33\] void KConfigBase::syncLater() {#syncLater}
 
-Syncs the configuration object that this group belongs to.
+Writes all pending changes to disk on a background thread and returns immediately.
 
-Unrelated concurrent changes to the same file are merged and thus not overwritten. Note however, that this object is not automatically updated with those changes.
+See [KConfig::syncLater](kconfig.md#syncLater)() for details.
+
+This function was introduced in Qt 6.33.
+
+### \[since 6.33\] bool KConfigBase::syncNow() {#syncNow}
+
+Writes all pending config changes to disk synchronously and returns whether it succeeded.
+
+This function was introduced in Qt 6.33.

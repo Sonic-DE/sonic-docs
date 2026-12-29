@@ -43,7 +43,7 @@ If not explicitly set, this defaults to generating a color from the name.
 
 ### icon.width : int {#icon.width-prop}
 
-This holds the icon that represents this page.
+This holds the placeholder icon to be shown in this Avatar when there is neither `name` nor `source` set.
 
 ### name : string {#name-prop}
 

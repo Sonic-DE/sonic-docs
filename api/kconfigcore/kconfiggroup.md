@@ -58,16 +58,24 @@ A class for one specific group in a [KConfig](kconfig.md) object. [More...](#det
 - [QString readEntry(const char \*key, const char \*aDefault = nullptr) const](#readEntry-14)
 - [template \<typename Rep, typename Period\> std::chrono::duration\<Rep, Period\> readEntry(const char \*key, std::chrono::duration\<Rep, Period\> defaultValue) const](#readEntry-15) (since 6.22)
 - [QString readEntryUntranslated(const QString &pKey, const QString &aDefault = QString()) const](#readEntryUntranslated)
-- [QString readEntryUntranslated(const char \*key, const QString &aDefault = QString()) const](#readEntryUntranslated-1)
+- [QVariant readEntryUntranslated(const QString &key, const QVariant &aDefault) const](#readEntryUntranslated-1) (since 6.33)
+- [template \<typename T\> T readEntryUntranslated(const QString &key, const T &aDefault) const](#readEntryUntranslated-2) (since 6.33)
+- [QString readEntryUntranslated(const char \*key, const QString &aDefault = QString()) const](#readEntryUntranslated-3)
+- [QVariant readEntryUntranslated(const char \*key, const QVariant &aDefault) const](#readEntryUntranslated-4) (since 6.33)
+- [template \<typename T\> T readEntryUntranslated(const char \*key, const T &aDefault) const](#readEntryUntranslated-5) (since 6.33)
 - [QString readPathEntry(const QString &pKey, const QString &aDefault) const](#readPathEntry)
 - [QStringList readPathEntry(const QString &pKey, const QStringList &aDefault) const](#readPathEntry-1)
 - [QString readPathEntry(const char \*key, const QString &aDefault) const](#readPathEntry-2)
 - [QStringList readPathEntry(const char \*key, const QStringList &aDefault) const](#readPathEntry-3)
 - [QStringList readXdgListEntry(const QString &pKey, const QStringList &aDefault = QStringList()) const](#readXdgListEntry)
 - [QStringList readXdgListEntry(const char \*key, const QStringList &aDefault = QStringList()) const](#readXdgListEntry-1)
+- [QStringList readXdgListEntryUntranslated(const QString &pKey, const QStringList &aDefault = QStringList()) const](#readXdgListEntryUntranslated) (since 6.33)
+- [QStringList readXdgListEntryUntranslated(const char \*key, const QStringList &aDefault = QStringList()) const](#readXdgListEntryUntranslated-1) (since 6.33)
 - [void reparent(KConfigBase \*parent, KConfigBase::WriteConfigFlags pFlags = Normal)](#reparent)
 - [void revertToDefault(const QString &key, KConfigBase::WriteConfigFlags pFlag = WriteConfigFlags())](#revertToDefault)
 - [void revertToDefault(const char \*key, KConfigBase::WriteConfigFlags pFlag = WriteConfigFlags())](#revertToDefault-1)
+- [void syncLater()](#syncLater) (since 6.33)
+- [bool syncNow()](#syncNow) (since 6.33)
 - [void writeEntry(const QString &key, const QVariant &value, KConfigBase::WriteConfigFlags pFlags = Normal)](#writeEntry)
 - [void writeEntry(const QString &key, const QByteArray &value, KConfigBase::WriteConfigFlags pFlags = Normal)](#writeEntry-1)
 - [template \<typename T\> void writeEntry(const QString &key, const QList\<T\> &value, KConfigBase::WriteConfigFlags pFlags = Normal)](#writeEntry-2)
@@ -403,11 +411,45 @@ This function was introduced in Qt 6.22.
 
 Reads the untranslated string for an entry specified by `pKey` in the current group, returning `aDefault` value if the key is not found.
 
-### QString KConfigGroup::readEntryUntranslated(const char \**key*, const QString &*aDefault* = QString()) const {#readEntryUntranslated-1}
+### \[since 6.33\] QVariant KConfigGroup::readEntryUntranslated(const QString &*key*, const QVariant &*aDefault*) const {#readEntryUntranslated-1}
+
+Reads the untranslated value of an entry specified by `key` in the current group, returning `aDefault` value if the key is not found.
+
+This function was introduced in Qt 6.33.
+
+*See also* [writeEntry](kconfiggroup.md#writeEntry)(), [deleteEntry](kconfiggroup.md#deleteEntry)(), [hasKey](kconfiggroup.md#hasKey)()
+
+### \[since 6.33\] template \<typename T\> T KConfigGroup::readEntryUntranslated(const QString &*key*, const T &*aDefault*) const {#readEntryUntranslated-2}
+
+Reads the untranslated value of an entry specified by `key` in the current group, returning `aDefault` value if the key is not found.
+
+This does the same as [readEntry](kconfiggroup.md#readEntry) function template but without localization support.
+
+This function was introduced in Qt 6.33.
+
+*See also* [readEntryUntranslated](kconfiggroup.md#readEntryUntranslated), [readEntry](kconfiggroup.md#readEntry)
+
+### QString KConfigGroup::readEntryUntranslated(const char \**key*, const QString &*aDefault* = QString()) const {#readEntryUntranslated-3}
 
 The `key` name will be encoded in UTF-8.
 
 This function overloads KConfigGroup::readEntryUntranslated(const QString&, const QString&) const.
+
+### \[since 6.33\] QVariant KConfigGroup::readEntryUntranslated(const char \**key*, const QVariant &*aDefault*) const {#readEntryUntranslated-4}
+
+The `key` name will be encoded in UTF-8.
+
+This function overloads KConfigGroup::readEntryUntranslated(const QString &key, const QVariant &aDefault) const.
+
+This function was introduced in Qt 6.33.
+
+### \[since 6.33\] template \<typename T\> T KConfigGroup::readEntryUntranslated(const char \**key*, const T &*aDefault*) const {#readEntryUntranslated-5}
+
+The `key` name will be encoded in UTF-8.
+
+This function overloads KConfigGroup::readEntryUntranslated\<T\>(const QString&, const T&) const.
+
+This function was introduced in Qt 6.33.
 
 ### QString KConfigGroup::readPathEntry(const QString &*pKey*, const QString &*aDefault*) const {#readPathEntry}
 
@@ -445,6 +487,22 @@ The `key` name will be encoded in UTF-8.
 
 This function overloads KConfigGroup::readXdgListEntry(const QString&, const QStringList&) const.
 
+### \[since 6.33\] QStringList KConfigGroup::readXdgListEntryUntranslated(const QString &*pKey*, const QStringList &*aDefault* = QStringList()) const {#readXdgListEntryUntranslated}
+
+Reads the untranslated list of strings of an entry specified by `pKey` in the current group, returning `aDefault` value if the key is not found.
+
+This function was introduced in Qt 6.33.
+
+*See also* readEntryUntranslated(const QString&, const QStringList&)
+
+### \[since 6.33\] QStringList KConfigGroup::readXdgListEntryUntranslated(const char \**key*, const QStringList &*aDefault* = QStringList()) const {#readXdgListEntryUntranslated-1}
+
+The `key` name will be encoded in UTF-8.
+
+This function overloads KConfigGroup::readXdgListEntryUntranslated(const QString&, const QStringList&) const.
+
+This function was introduced in Qt 6.33.
+
 ### void KConfigGroup::reparent(KConfigBase \**parent*, KConfigBase::WriteConfigFlags *pFlags* = Normal) {#reparent}
 
 Changes the configuration object that this group belongs to to `parent` with the given `pFlags`.
@@ -467,11 +525,25 @@ The `key` will be encoded in UTF-8.
 
 This function overloads KConfigGroup::revertToDefault(const QString&, WriteConfigFlags).
 
+### \[since 6.33\] void KConfigGroup::syncLater() {#syncLater}
+
+Writes all pending changes in the containing config to disk on a background thread and returns immediately.
+
+Without a running event loop, this writes synchronously. See [KConfig::syncLater](kconfig.md#syncLater)() for details.
+
+This function was introduced in Qt 6.33.
+
+### \[since 6.33\] bool KConfigGroup::syncNow() {#syncNow}
+
+Writes all pending changes in the containing config to disk synchronously and returns whether it succeeded.
+
+This function was introduced in Qt 6.33.
+
 ### void KConfigGroup::writeEntry(const QString &*key*, const QVariant &*value*, KConfigBase::WriteConfigFlags *pFlags* = Normal) {#writeEntry}
 
 Writes `key` and `value` to the configuration object with the given `pFlags`.
 
-Changes to the file will only be synced with [KConfig::reparseConfiguration](kconfig.md#reparseConfiguration)() or [KConfigBase::sync](kconfigbase.md#sync)().
+Changes to the file will only be synced with [KConfig::reparseConfiguration](kconfig.md#reparseConfiguration)() or [syncNow](kconfiggroup.md#syncNow)().
 
 *See also* [readEntry](kconfiggroup.md#readEntry)(), [writeXdgListEntry](kconfiggroup.md#writeXdgListEntry)(), [deleteEntry](kconfiggroup.md#deleteEntry)()
 

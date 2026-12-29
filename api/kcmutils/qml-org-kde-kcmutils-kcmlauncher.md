@@ -1,19 +1,17 @@
 ---
 title: "KCMLauncher QML Type (Singleton)"
-description: "Utilities for KDE System Settings modules."
+description: "Interface for opening Systems Settings."
 ---
 
 # KCMLauncher QML Type (Singleton)
 
-Utilities for KDE System Settings modules. [More...](#details)
+Interface for opening Systems Settings. [More...](#details)
 
 - Import Statement: import org.kde.kcmutils
 
 > **Note:** **Note:** This type is a QML singleton. There is only one instance of this type in the QML engine.
 
 ## Detailed Description {#details}
-
-This is a QML singleton.
 
 ## Method Documentation {#method-documentation}
 
